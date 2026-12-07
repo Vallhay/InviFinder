@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:10:45.152Z",
+  "lastUpdated": "2026-12-07T18:21:47.882Z",
   "owners": [
     {
       "name": "Fausto",
@@ -39,7 +39,7 @@
     {
       "name": "Rodrigo Deganutti",
       "hasPhone": true,
-      "cardCount": 1845
+      "cardCount": 1837
     },
     {
       "name": "Guille A.",
@@ -39878,7 +39878,7 @@
         ],
         "Rodrigo Deganutti": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "tdm",
             "setName": "Tarkir: Dragonstorm",
             "isFoil": false,
@@ -96010,16 +96010,6 @@
             "collectorNumber": "353",
             "scryfallId": "7c8cf348-7db8-4f93-8f83-8b1f2035ed4e"
           }
-        ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tdm",
-            "setName": "Tarkir: Dragonstorm",
-            "isFoil": false,
-            "collectorNumber": "172",
-            "scryfallId": "b475b071-5545-483e-a397-89451f258602"
-          }
         ]
       }
     },
@@ -131723,16 +131713,6 @@
           }
         ],
         "Lucho": [
-          {
-            "qty": 1,
-            "set": "woe",
-            "setName": "Wilds of Eldraine",
-            "isFoil": false,
-            "collectorNumber": "174",
-            "scryfallId": "0ad345b6-7077-4dd2-b515-c774a3185fe4"
-          }
-        ],
-        "Rodrigo Deganutti": [
           {
             "qty": 1,
             "set": "woe",
@@ -239560,21 +239540,6 @@
         ]
       }
     },
-    "deafening silence": {
-      "name": "Deafening Silence",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "eld",
-            "setName": "Throne of Eldraine",
-            "isFoil": false,
-            "collectorNumber": "10",
-            "scryfallId": "6072d9b0-d3c7-46f4-bd24-095bb13c4dea"
-          }
-        ]
-      }
-    },
     "kenrith, the returned king": {
       "name": "Kenrith, the Returned King",
       "owners": {
@@ -240254,21 +240219,6 @@
         ]
       }
     },
-    "angel of despair": {
-      "name": "Angel of Despair",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "uma",
-            "setName": "Ultimate Masters",
-            "isFoil": false,
-            "collectorNumber": "196",
-            "scryfallId": "a07809b2-dabe-4242-84c3-fd640d7d5998"
-          }
-        ]
-      }
-    },
     "duergar hedge-mage": {
       "name": "Duergar Hedge-Mage",
       "owners": {
@@ -240350,21 +240300,6 @@
             "isFoil": false,
             "collectorNumber": "69",
             "scryfallId": "0a11ee0d-ff8d-4648-8b4e-29440c135c30"
-          }
-        ]
-      }
-    },
-    "jaddi offshoot": {
-      "name": "Jaddi Offshoot",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "ima",
-            "setName": "Iconic Masters",
-            "isFoil": false,
-            "collectorNumber": "171",
-            "scryfallId": "88e69772-50b7-496e-a7b1-702f57a66d64"
           }
         ]
       }
@@ -242014,21 +241949,6 @@
         ]
       }
     },
-    "brimaz, blight of oreskos": {
-      "name": "Brimaz, Blight of Oreskos",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "moc",
-            "setName": "March of the Machine Commander",
-            "isFoil": false,
-            "collectorNumber": "89",
-            "scryfallId": "653294a2-e023-4142-96d8-29568315649f"
-          }
-        ]
-      }
-    },
     "hoarding broodlord": {
       "name": "Hoarding Broodlord",
       "owners": {
@@ -242040,6 +241960,21 @@
             "isFoil": false,
             "collectorNumber": "110",
             "scryfallId": "386ce3c9-869d-461c-a3de-c8add3786f73"
+          }
+        ]
+      }
+    },
+    "corrupted conviction": {
+      "name": "Corrupted Conviction",
+      "owners": {
+        "Rodrigo Deganutti": [
+          {
+            "qty": 1,
+            "set": "mom",
+            "setName": "March of the Machine",
+            "isFoil": false,
+            "collectorNumber": "98",
+            "scryfallId": "ce133ad5-8748-4a3d-ae8c-7b2a5938927d"
           }
         ]
       }
@@ -244629,21 +244564,6 @@
         ]
       }
     },
-    "subterranean cavern": {
-      "name": "Subterranean Cavern",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "msh",
-            "setName": "Marvel Super Heroes",
-            "isFoil": false,
-            "collectorNumber": "273",
-            "scryfallId": "038bf500-e23a-4d38-9312-db1909e20353"
-          }
-        ]
-      }
-    },
     "gollum, riddle master": {
       "name": "Gollum, Riddle Master",
       "owners": {
@@ -245377,21 +245297,6 @@
             "isFoil": false,
             "collectorNumber": "446",
             "scryfallId": "e5c6efa9-f198-4d8c-8a30-36a620679477"
-          }
-        ]
-      }
-    },
-    "corrupted conviction": {
-      "name": "Corrupted Conviction",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 2,
-            "set": "mom",
-            "setName": "March of the Machine",
-            "isFoil": false,
-            "collectorNumber": "98",
-            "scryfallId": "ce133ad5-8748-4a3d-ae8c-7b2a5938927d"
           }
         ]
       }

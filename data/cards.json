@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:28:46.628Z",
+  "lastUpdated": "2026-12-20T11:36:54.046Z",
   "owners": [
     {
       "name": "Fausto",
@@ -44,7 +44,7 @@
     {
       "name": "Guille A.",
       "hasPhone": true,
-      "cardCount": 466
+      "cardCount": 464
     },
     {
       "name": "Franco Fatala",
@@ -16004,16 +16004,6 @@
       "name": "Creeping Renaissance",
       "owners": {
         "Fausto": [
-          {
-            "qty": 1,
-            "set": "isd",
-            "setName": "Innistrad",
-            "isFoil": false,
-            "collectorNumber": "174",
-            "scryfallId": "b965069d-8513-41ab-98f6-3fbd46c19e2d"
-          }
-        ],
-        "Guille A.": [
           {
             "qty": 1,
             "set": "isd",
@@ -113413,6 +113403,16 @@
             "collectorNumber": "3",
             "scryfallId": "8e2fae80-60af-44cf-95b4-177837435d1a"
           }
+        ],
+        "Guille A.": [
+          {
+            "qty": 1,
+            "set": "plst",
+            "setName": "The List",
+            "isFoil": false,
+            "collectorNumber": "DSK-3",
+            "scryfallId": "1b8e0e7a-a37b-4b20-a843-413a6da740f0"
+          }
         ]
       }
     },
@@ -142678,16 +142678,6 @@
             "isFoil": false,
             "collectorNumber": "154",
             "scryfallId": "0b1a84b6-4202-4413-80ed-4142c51e619a"
-          }
-        ],
-        "Guille A.": [
-          {
-            "qty": 1,
-            "set": "fic",
-            "setName": "Final Fantasy Commander",
-            "isFoil": false,
-            "collectorNumber": "406",
-            "scryfallId": "cf5f5ffc-fad0-4f7b-b2a3-cc10ca445d40"
           }
         ],
         "Ruso": [
@@ -179472,16 +179462,6 @@
             "scryfallId": "18e3ebe5-9350-4781-a30d-4fcad034e7a9"
           }
         ],
-        "Guille A.": [
-          {
-            "qty": 1,
-            "set": "afc",
-            "setName": "Forgotten Realms Commander",
-            "isFoil": false,
-            "collectorNumber": "110",
-            "scryfallId": "18e3ebe5-9350-4781-a30d-4fcad034e7a9"
-          }
-        ],
         "Ruso": [
           {
             "qty": 1,
@@ -193816,6 +193796,16 @@
             "isFoil": false,
             "collectorNumber": "414",
             "scryfallId": "4bfc5847-c3b4-41e7-8087-73ac4850bc1b"
+          }
+        ],
+        "Guille A.": [
+          {
+            "qty": 1,
+            "set": "trc",
+            "setName": "Star Trek Commander",
+            "isFoil": false,
+            "collectorNumber": "509",
+            "scryfallId": "df44b703-e025-480d-9c7b-55873407bdf4"
           }
         ]
       }
@@ -212986,16 +212976,6 @@
           }
         ],
         "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "lci",
-            "setName": "The Lost Caverns of Ixalan",
-            "isFoil": false,
-            "collectorNumber": "125",
-            "scryfallId": "efeb22a4-37bf-487a-9cf4-74de4cbbc0a3"
-          }
-        ],
-        "Guille A.": [
           {
             "qty": 1,
             "set": "lci",
@@ -233508,6 +233488,16 @@
             "scryfallId": "487116ab-b885-406b-aa54-56cb67eb3ca5"
           }
         ],
+        "Guille A.": [
+          {
+            "qty": 1,
+            "set": "c16",
+            "setName": "Commander 2016",
+            "isFoil": false,
+            "collectorNumber": "166",
+            "scryfallId": "4ad5310b-8756-4644-adc1-9503c6950142"
+          }
+        ],
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
@@ -236857,16 +236847,6 @@
             "isFoil": false,
             "collectorNumber": "335",
             "scryfallId": "4b9c92f0-4242-4a3e-9ede-6a4935f5c75d"
-          }
-        ],
-        "Guille A.": [
-          {
-            "qty": 1,
-            "set": "fdc",
-            "setName": "Foundations Commander",
-            "isFoil": false,
-            "collectorNumber": "303",
-            "scryfallId": "6f5b3931-580a-4471-9b5d-25bcf5803a73"
           }
         ],
         "Manuel Venturini (Sta Fe)": [
@@ -256100,6 +256080,21 @@
         ]
       }
     },
+    "savra, queen of the golgari": {
+      "name": "Savra, Queen of the Golgari",
+      "owners": {
+        "Guille A.": [
+          {
+            "qty": 1,
+            "set": "rvr",
+            "setName": "Ravnica Remastered",
+            "isFoil": false,
+            "collectorNumber": "381",
+            "scryfallId": "33f06cf9-6270-499a-b616-223968344dc4"
+          }
+        ]
+      }
+    },
     "hatchery spider": {
       "name": "Hatchery Spider",
       "owners": {
@@ -256111,21 +256106,6 @@
             "isFoil": false,
             "collectorNumber": "132",
             "scryfallId": "0b841904-202c-4b42-869a-e345112ab1c8"
-          }
-        ]
-      }
-    },
-    "mausoleum secrets": {
-      "name": "Mausoleum Secrets",
-      "owners": {
-        "Guille A.": [
-          {
-            "qty": 1,
-            "set": "grn",
-            "setName": "Guilds of Ravnica",
-            "isFoil": false,
-            "collectorNumber": "75",
-            "scryfallId": "26f7cf38-78cc-4139-9f2a-4dd0be7d9da8"
           }
         ]
       }
@@ -256339,6 +256319,21 @@
             "isFoil": false,
             "collectorNumber": "707",
             "scryfallId": "6d33f025-9c5f-4437-8415-397126d1227d"
+          }
+        ]
+      }
+    },
+    "elspeth, knight-errant": {
+      "name": "Elspeth, Knight-Errant",
+      "owners": {
+        "Guille A.": [
+          {
+            "qty": 1,
+            "set": "sld",
+            "setName": "Secret Lair Drop",
+            "isFoil": false,
+            "collectorNumber": "701",
+            "scryfallId": "41f40636-6899-4ea8-adda-9b60bcde18a0"
           }
         ]
       }
@@ -256844,6 +256839,21 @@
             "isFoil": false,
             "collectorNumber": "285",
             "scryfallId": "72cc64b9-f5b9-42d3-9921-564c4c9f2c77"
+          }
+        ]
+      }
+    },
+    "archetype of aggression": {
+      "name": "Archetype of Aggression",
+      "owners": {
+        "Guille A.": [
+          {
+            "qty": 1,
+            "set": "bng",
+            "setName": "Born of the Gods",
+            "isFoil": false,
+            "collectorNumber": "88",
+            "scryfallId": "13946413-c76d-41a8-a699-404fd56b2067"
           }
         ]
       }
@@ -257452,21 +257462,6 @@
             "isFoil": false,
             "collectorNumber": "636",
             "scryfallId": "f700972f-2c26-443b-9af0-72a4b5d4d723"
-          }
-        ]
-      }
-    },
-    "tlincalli hunter // retrieve prey": {
-      "name": "Tlincalli Hunter // Retrieve Prey",
-      "owners": {
-        "Guille A.": [
-          {
-            "qty": 1,
-            "set": "clb",
-            "setName": "Commander Legends: Battle for Baldur's Gate",
-            "isFoil": false,
-            "collectorNumber": "638",
-            "scryfallId": "d7ebbbf7-8ece-41ba-b9be-cbd62f0ca473"
           }
         ]
       }
@@ -258537,21 +258532,6 @@
             "isFoil": false,
             "collectorNumber": "42",
             "scryfallId": "30db372e-0b4c-4e16-9667-bf3fda666f72"
-          }
-        ]
-      }
-    },
-    "reno and rude": {
-      "name": "Reno and Rude",
-      "owners": {
-        "Guille A.": [
-          {
-            "qty": 1,
-            "set": "fin",
-            "setName": "Final Fantasy",
-            "isFoil": false,
-            "collectorNumber": "113",
-            "scryfallId": "b5eb0064-c7c4-4e3e-add2-b86269de3fb9"
           }
         ]
       }

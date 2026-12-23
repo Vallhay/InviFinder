@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T13:27:42.383Z",
+  "lastUpdated": "2026-12-23T13:04:56.290Z",
   "owners": [
     {
       "name": "Fausto",
@@ -79,12 +79,12 @@
     {
       "name": "Manuel Venturini (Sta Fe)",
       "hasPhone": true,
-      "cardCount": 1024
+      "cardCount": 1036
     },
     {
       "name": "Bruno (Sta Fe)",
       "hasPhone": true,
-      "cardCount": 3114
+      "cardCount": 3093
     }
   ],
   "cards": {
@@ -228,20 +228,20 @@
         ],
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 5,
-            "set": "a25",
-            "setName": "Masters 25",
-            "isFoil": false,
-            "collectorNumber": "40",
-            "scryfallId": "ad88e5ee-0eee-47af-a7b4-9bac044e1c8c"
-          },
-          {
             "qty": 6,
             "set": "nem",
             "setName": "Nemesis",
             "isFoil": false,
             "collectorNumber": "26",
             "scryfallId": "ab061406-38f4-40e7-a9ea-e3cbcaabc127"
+          },
+          {
+            "qty": 5,
+            "set": "a25",
+            "setName": "Masters 25",
+            "isFoil": false,
+            "collectorNumber": "40",
+            "scryfallId": "ad88e5ee-0eee-47af-a7b4-9bac044e1c8c"
           }
         ]
       }
@@ -3006,6 +3006,24 @@
             "collectorNumber": "348",
             "scryfallId": "e2d917dd-243e-4df2-9a44-1c2eae6ff859"
           }
+        ],
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "5ed",
+            "setName": "Fifth Edition",
+            "isFoil": false,
+            "collectorNumber": "348",
+            "scryfallId": "e2d917dd-243e-4df2-9a44-1c2eae6ff859"
+          },
+          {
+            "qty": 1,
+            "set": "4ed",
+            "setName": "Fourth Edition",
+            "isFoil": false,
+            "collectorNumber": "294",
+            "scryfallId": "44135b17-69e7-4002-a6e0-d76f4c0c423b"
+          }
         ]
       }
     },
@@ -5029,22 +5047,6 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 5,
-            "set": "rtr",
-            "setName": "Return to Ravnica",
-            "isFoil": false,
-            "collectorNumber": "237",
-            "scryfallId": "984e37df-0734-493a-a958-f519a0c98580"
-          },
-          {
-            "qty": 1,
-            "set": "mm3",
-            "setName": "Modern Masters 2017",
-            "isFoil": false,
-            "collectorNumber": "230",
-            "scryfallId": "27addb51-f447-458a-8b3d-89de0a4c542a"
-          },
-          {
             "qty": 2,
             "set": "rna",
             "setName": "Ravnica Allegiance",
@@ -5053,12 +5055,28 @@
             "scryfallId": "93cf5412-c711-41b4-ab3b-7788a0a22228"
           },
           {
+            "qty": 5,
+            "set": "rtr",
+            "setName": "Return to Ravnica",
+            "isFoil": false,
+            "collectorNumber": "237",
+            "scryfallId": "984e37df-0734-493a-a958-f519a0c98580"
+          },
+          {
             "qty": 2,
             "set": "dgm",
             "setName": "Dragon's Maze",
             "isFoil": false,
             "collectorNumber": "146",
             "scryfallId": "65bbe27d-c92a-4c65-a997-b21536d7667e"
+          },
+          {
+            "qty": 1,
+            "set": "mm3",
+            "setName": "Modern Masters 2017",
+            "isFoil": false,
+            "collectorNumber": "230",
+            "scryfallId": "27addb51-f447-458a-8b3d-89de0a4c542a"
           }
         ]
       }
@@ -6994,7 +7012,7 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "gtc",
             "setName": "Gatecrash",
             "isFoil": false,
@@ -8623,18 +8641,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": true,
-            "collectorNumber": "177",
-            "scryfallId": "7a42f51a-3377-47bb-b6fb-c0515bf1dcfb"
-          },
-          {
             "qty": 3,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": false,
+            "collectorNumber": "177",
+            "scryfallId": "7a42f51a-3377-47bb-b6fb-c0515bf1dcfb"
+          },
+          {
+            "qty": 1,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": true,
             "collectorNumber": "177",
             "scryfallId": "7a42f51a-3377-47bb-b6fb-c0515bf1dcfb"
           }
@@ -9486,7 +9504,7 @@
             "qty": 1,
             "set": "dgm",
             "setName": "Dragon's Maze",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "147",
             "scryfallId": "e94cc167-a6da-4404-88aa-61eee8b4b9e8"
           },
@@ -9494,7 +9512,7 @@
             "qty": 1,
             "set": "dgm",
             "setName": "Dragon's Maze",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "147",
             "scryfallId": "e94cc167-a6da-4404-88aa-61eee8b4b9e8"
           }
@@ -10990,19 +11008,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "7ed",
-            "setName": "Seventh Edition",
-            "isFoil": false,
-            "collectorNumber": "288",
-            "scryfallId": "8769b55a-a0a1-4b6f-8c80-669385a34425"
-          },
-          {
-            "qty": 1,
             "set": "uds",
             "setName": "Urza's Destiny",
             "isFoil": false,
             "collectorNumber": "129",
             "scryfallId": "a9cf74e4-31d2-4cd2-8f3a-b2141301f686"
+          },
+          {
+            "qty": 1,
+            "set": "7ed",
+            "setName": "Seventh Edition",
+            "isFoil": false,
+            "collectorNumber": "288",
+            "scryfallId": "8769b55a-a0a1-4b6f-8c80-669385a34425"
           }
         ]
       }
@@ -11734,20 +11752,20 @@
             "scryfallId": "116ce944-6871-4f51-a889-d9c4a5d7cff2"
           },
           {
-            "qty": 1,
-            "set": "2xm",
-            "setName": "Double Masters",
-            "isFoil": false,
-            "collectorNumber": "79",
-            "scryfallId": "480fecdd-5978-47e6-9c25-7a04cdf616db"
-          },
-          {
             "qty": 3,
             "set": "pdom",
             "setName": "Dominaria Promos",
             "isFoil": true,
             "collectorNumber": "81",
             "scryfallId": "a41150b2-44a6-4e80-8b32-afc6ea744fb3"
+          },
+          {
+            "qty": 1,
+            "set": "2xm",
+            "setName": "Double Masters",
+            "isFoil": false,
+            "collectorNumber": "79",
+            "scryfallId": "480fecdd-5978-47e6-9c25-7a04cdf616db"
           }
         ]
       }
@@ -14179,7 +14197,7 @@
             "qty": 1,
             "set": "ecl",
             "setName": "Lorwyn Eclipsed",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "363",
             "scryfallId": "7250001d-a170-4b23-8290-6fdad48b4ac8"
           },
@@ -14187,7 +14205,7 @@
             "qty": 1,
             "set": "ecl",
             "setName": "Lorwyn Eclipsed",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "363",
             "scryfallId": "7250001d-a170-4b23-8290-6fdad48b4ac8"
           }
@@ -15526,6 +15544,14 @@
             "isFoil": false,
             "collectorNumber": "50",
             "scryfallId": "cca8eb95-d071-46a4-885c-3da25b401806"
+          },
+          {
+            "qty": 1,
+            "set": "fca",
+            "setName": "Final Fantasy: Through the Ages",
+            "isFoil": false,
+            "collectorNumber": "4",
+            "scryfallId": "e1e48b21-1a4f-4708-a4b4-e2e296df924c"
           }
         ]
       }
@@ -28076,6 +28102,14 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
+            "set": "akh",
+            "setName": "Amonkhet",
+            "isFoil": false,
+            "collectorNumber": "132",
+            "scryfallId": "f02363a7-4455-4571-bfff-4ce94c7c1e3b"
+          },
+          {
+            "qty": 1,
             "set": "sth",
             "setName": "Stronghold",
             "isFoil": false,
@@ -28089,14 +28123,6 @@
             "isFoil": false,
             "collectorNumber": "134",
             "scryfallId": "3a439015-0c1c-4322-a6f1-a34040162ac4"
-          },
-          {
-            "qty": 1,
-            "set": "akh",
-            "setName": "Amonkhet",
-            "isFoil": false,
-            "collectorNumber": "132",
-            "scryfallId": "f02363a7-4455-4571-bfff-4ce94c7c1e3b"
           }
         ]
       }
@@ -32865,20 +32891,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "dgm",
-            "setName": "Dragon's Maze",
-            "isFoil": false,
-            "collectorNumber": "149",
-            "scryfallId": "0248cc88-e95c-4667-82a2-40e881acabc2"
-          },
-          {
             "qty": 3,
             "set": "rtr",
             "setName": "Return to Ravnica",
             "isFoil": false,
             "collectorNumber": "239",
             "scryfallId": "8fe2fd1a-f7d3-48b4-bad8-be5ee45d6121"
+          },
+          {
+            "qty": 2,
+            "set": "dgm",
+            "setName": "Dragon's Maze",
+            "isFoil": false,
+            "collectorNumber": "149",
+            "scryfallId": "0248cc88-e95c-4667-82a2-40e881acabc2"
           }
         ]
       }
@@ -40159,20 +40185,20 @@
             "scryfallId": "6951d84f-2d3c-4203-8d31-e08f4bc707f0"
           },
           {
-            "qty": 8,
-            "set": "dgm",
-            "setName": "Dragon's Maze",
-            "isFoil": false,
-            "collectorNumber": "151",
-            "scryfallId": "165ee8d7-d509-41d4-abd2-298b3db3ca46"
-          },
-          {
             "qty": 1,
             "set": "c13",
             "setName": "Commander 2013",
             "isFoil": false,
             "collectorNumber": "297",
             "scryfallId": "65caef6e-70f9-4841-8c4d-457748d292fa"
+          },
+          {
+            "qty": 8,
+            "set": "dgm",
+            "setName": "Dragon's Maze",
+            "isFoil": false,
+            "collectorNumber": "151",
+            "scryfallId": "165ee8d7-d509-41d4-abd2-298b3db3ca46"
           }
         ]
       }
@@ -44281,7 +44307,7 @@
             "qty": 1,
             "set": "fra",
             "setName": "Reality Fracture",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "293",
             "scryfallId": "9a8ee54c-7b03-42d5-9143-f40c1016a67a"
           },
@@ -44289,7 +44315,7 @@
             "qty": 1,
             "set": "fra",
             "setName": "Reality Fracture",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "293",
             "scryfallId": "9a8ee54c-7b03-42d5-9143-f40c1016a67a"
           }
@@ -53486,18 +53512,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "gtc",
-            "setName": "Gatecrash",
-            "isFoil": true,
-            "collectorNumber": "244",
-            "scryfallId": "000d609c-deb7-4bd7-9c1d-e20fb3ed4f5f"
-          },
-          {
             "qty": 3,
             "set": "gtc",
             "setName": "Gatecrash",
             "isFoil": false,
+            "collectorNumber": "244",
+            "scryfallId": "000d609c-deb7-4bd7-9c1d-e20fb3ed4f5f"
+          },
+          {
+            "qty": 1,
+            "set": "gtc",
+            "setName": "Gatecrash",
+            "isFoil": true,
             "collectorNumber": "244",
             "scryfallId": "000d609c-deb7-4bd7-9c1d-e20fb3ed4f5f"
           }
@@ -54217,18 +54243,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": false,
-            "collectorNumber": "258",
-            "scryfallId": "dbc3447e-1329-4ea1-b4ca-b321b0ffec8f"
-          },
-          {
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": true,
+            "collectorNumber": "258",
+            "scryfallId": "dbc3447e-1329-4ea1-b4ca-b321b0ffec8f"
+          },
+          {
+            "qty": 2,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": false,
             "collectorNumber": "258",
             "scryfallId": "dbc3447e-1329-4ea1-b4ca-b321b0ffec8f"
           }
@@ -57367,18 +57393,18 @@
         ],
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "tsp",
-            "setName": "Time Spiral",
-            "isFoil": true,
-            "collectorNumber": "35",
-            "scryfallId": "3d218091-d218-41ad-b666-c8ab3de7160a"
-          },
-          {
             "qty": 2,
             "set": "tsp",
             "setName": "Time Spiral",
             "isFoil": false,
+            "collectorNumber": "35",
+            "scryfallId": "3d218091-d218-41ad-b666-c8ab3de7160a"
+          },
+          {
+            "qty": 1,
+            "set": "tsp",
+            "setName": "Time Spiral",
+            "isFoil": true,
             "collectorNumber": "35",
             "scryfallId": "3d218091-d218-41ad-b666-c8ab3de7160a"
           }
@@ -64472,7 +64498,7 @@
             "qty": 1,
             "set": "m19",
             "setName": "Core Set 2019",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "223",
             "scryfallId": "e31c544f-a748-4180-8366-9bb1622bb99d"
           },
@@ -64480,7 +64506,7 @@
             "qty": 1,
             "set": "m19",
             "setName": "Core Set 2019",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "223",
             "scryfallId": "e31c544f-a748-4180-8366-9bb1622bb99d"
           }
@@ -66397,19 +66423,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "wwk",
-            "setName": "Worldwake",
-            "isFoil": false,
-            "collectorNumber": "130",
-            "scryfallId": "314cb009-bd0e-40eb-98ea-c6dea8d83dcf"
-          },
-          {
-            "qty": 1,
             "set": "c13",
             "setName": "Commander 2013",
             "isFoil": false,
             "collectorNumber": "256",
             "scryfallId": "4f6a4a8c-0b3e-4acf-8345-6ca73f3b675f"
+          },
+          {
+            "qty": 1,
+            "set": "wwk",
+            "setName": "Worldwake",
+            "isFoil": false,
+            "collectorNumber": "130",
+            "scryfallId": "314cb009-bd0e-40eb-98ea-c6dea8d83dcf"
           }
         ]
       }
@@ -72813,7 +72839,7 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": false,
@@ -73413,19 +73439,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 4,
-            "set": "m14",
-            "setName": "Magic 2014",
-            "isFoil": false,
-            "collectorNumber": "219",
-            "scryfallId": "624fe171-8bd8-4156-b40e-74e2a847d380"
-          },
-          {
-            "qty": 4,
             "set": "m15",
             "setName": "Magic 2015",
             "isFoil": false,
             "collectorNumber": "232",
             "scryfallId": "84a341a4-8177-41cd-a3bc-eff5dee48c94"
+          },
+          {
+            "qty": 4,
+            "set": "m14",
+            "setName": "Magic 2014",
+            "isFoil": false,
+            "collectorNumber": "219",
+            "scryfallId": "624fe171-8bd8-4156-b40e-74e2a847d380"
           }
         ]
       }
@@ -75174,18 +75200,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": true,
-            "collectorNumber": "131",
-            "scryfallId": "8de79312-2046-425e-9919-49afe19be81b"
-          },
-          {
             "qty": 2,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": false,
+            "collectorNumber": "131",
+            "scryfallId": "8de79312-2046-425e-9919-49afe19be81b"
+          },
+          {
+            "qty": 1,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": true,
             "collectorNumber": "131",
             "scryfallId": "8de79312-2046-425e-9919-49afe19be81b"
           }
@@ -75769,6 +75795,16 @@
             "isFoil": false,
             "collectorNumber": "74",
             "scryfallId": "e5b6221e-cb22-45e4-bb98-2b960afc614c"
+          }
+        ],
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "ecl",
+            "setName": "Lorwyn Eclipsed",
+            "isFoil": true,
+            "collectorNumber": "309",
+            "scryfallId": "ee7486fc-844d-4515-9028-8d53ba396a61"
           }
         ]
       }
@@ -77459,20 +77495,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 4,
-            "set": "f11",
-            "setName": "Friday Night Magic 2011",
-            "isFoil": true,
-            "collectorNumber": "9",
-            "scryfallId": "ce85799d-f8f1-43d6-b8f5-0759723ebd1a"
-          },
-          {
             "qty": 12,
             "set": "zen",
             "setName": "Zendikar",
             "isFoil": false,
             "collectorNumber": "226",
             "scryfallId": "e56aca36-bb51-45e3-9ef9-9f9f2aa1e088"
+          },
+          {
+            "qty": 4,
+            "set": "f11",
+            "setName": "Friday Night Magic 2011",
+            "isFoil": true,
+            "collectorNumber": "9",
+            "scryfallId": "ce85799d-f8f1-43d6-b8f5-0759723ebd1a"
           }
         ]
       }
@@ -78682,6 +78718,16 @@
       "name": "Thada Adel, Acquisitor",
       "owners": {
         "Fausto": [
+          {
+            "qty": 1,
+            "set": "wwk",
+            "setName": "Worldwake",
+            "isFoil": false,
+            "collectorNumber": "40",
+            "scryfallId": "3bfcbeab-7a1e-4dcf-99bf-98f42c2b6a6f"
+          }
+        ],
+        "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
             "set": "wwk",
@@ -86387,19 +86433,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "10e",
-            "setName": "Tenth Edition",
-            "isFoil": false,
-            "collectorNumber": "248",
-            "scryfallId": "c0df0a08-7f62-4b8a-a37d-c778c07076c6"
-          },
-          {
-            "qty": 1,
             "set": "m10",
             "setName": "Magic 2010",
             "isFoil": false,
             "collectorNumber": "163",
             "scryfallId": "aa6e1fb5-a06b-4e10-8cc7-785e0f0b298e"
+          },
+          {
+            "qty": 1,
+            "set": "10e",
+            "setName": "Tenth Edition",
+            "isFoil": false,
+            "collectorNumber": "248",
+            "scryfallId": "c0df0a08-7f62-4b8a-a37d-c778c07076c6"
           }
         ]
       }
@@ -90872,6 +90918,16 @@
             "collectorNumber": "253",
             "scryfallId": "038710ca-c756-4e66-a9de-278e676c9f5b"
           }
+        ],
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "fin",
+            "setName": "Final Fantasy",
+            "isFoil": false,
+            "collectorNumber": "253",
+            "scryfallId": "038710ca-c756-4e66-a9de-278e676c9f5b"
+          }
         ]
       }
     },
@@ -93666,12 +93722,12 @@
         ],
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "mm3",
-            "setName": "Modern Masters 2017",
+            "qty": 9,
+            "set": "ala",
+            "setName": "Shards of Alara",
             "isFoil": false,
-            "collectorNumber": "228",
-            "scryfallId": "a929bfef-7e6d-483d-9605-f4ba7d104656"
+            "collectorNumber": "220",
+            "scryfallId": "6edc0681-4252-4d3d-baf3-f03c22af1208"
           },
           {
             "qty": 2,
@@ -93682,12 +93738,12 @@
             "scryfallId": "d15c35b2-ecec-4b63-afd5-25392bf58486"
           },
           {
-            "qty": 9,
-            "set": "ala",
-            "setName": "Shards of Alara",
+            "qty": 3,
+            "set": "mm3",
+            "setName": "Modern Masters 2017",
             "isFoil": false,
-            "collectorNumber": "220",
-            "scryfallId": "6edc0681-4252-4d3d-baf3-f03c22af1208"
+            "collectorNumber": "228",
+            "scryfallId": "a929bfef-7e6d-483d-9605-f4ba7d104656"
           }
         ]
       }
@@ -103079,16 +103135,6 @@
             "collectorNumber": "108",
             "scryfallId": "6f054978-446c-4565-b51e-8f1f0e0f01e2"
           }
-        ],
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 3,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": false,
-            "collectorNumber": "108",
-            "scryfallId": "6f054978-446c-4565-b51e-8f1f0e0f01e2"
-          }
         ]
       }
     },
@@ -109878,20 +109924,20 @@
             "scryfallId": "7fafcefa-d33c-4d73-b3b7-2930f28b845e"
           },
           {
-            "qty": 2,
-            "set": "f11",
-            "setName": "Friday Night Magic 2011",
-            "isFoil": true,
-            "collectorNumber": "10",
-            "scryfallId": "6d5b3a2a-123a-4044-bec6-d186bb2427a6"
-          },
-          {
             "qty": 1,
             "set": "som",
             "setName": "Scars of Mirrodin",
             "isFoil": true,
             "collectorNumber": "144",
             "scryfallId": "7fafcefa-d33c-4d73-b3b7-2930f28b845e"
+          },
+          {
+            "qty": 2,
+            "set": "f11",
+            "setName": "Friday Night Magic 2011",
+            "isFoil": true,
+            "collectorNumber": "10",
+            "scryfallId": "6d5b3a2a-123a-4044-bec6-d186bb2427a6"
           }
         ]
       }
@@ -110365,18 +110411,18 @@
         ],
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "shm",
-            "setName": "Shadowmoor",
-            "isFoil": true,
-            "collectorNumber": "61",
-            "scryfallId": "140457ff-ee7d-48ec-8b91-ef5c2cc1ed74"
-          },
-          {
             "qty": 2,
             "set": "shm",
             "setName": "Shadowmoor",
             "isFoil": false,
+            "collectorNumber": "61",
+            "scryfallId": "140457ff-ee7d-48ec-8b91-ef5c2cc1ed74"
+          },
+          {
+            "qty": 1,
+            "set": "shm",
+            "setName": "Shadowmoor",
+            "isFoil": true,
             "collectorNumber": "61",
             "scryfallId": "140457ff-ee7d-48ec-8b91-ef5c2cc1ed74"
           }
@@ -116756,18 +116802,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
+            "qty": 3,
             "set": "hob",
             "setName": "The Hobbit",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "94",
             "scryfallId": "d2f60ad0-c887-4585-85f8-afcf72fb80d0"
           },
           {
-            "qty": 7,
+            "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "94",
             "scryfallId": "d2f60ad0-c887-4585-85f8-afcf72fb80d0"
           }
@@ -117129,22 +117175,6 @@
             "isFoil": false,
             "collectorNumber": "140",
             "scryfallId": "b19fc806-f1b7-4f82-be0e-b960699f9a36"
-          },
-          {
-            "qty": 1,
-            "set": "ala",
-            "setName": "Shards of Alara",
-            "isFoil": false,
-            "collectorNumber": "97",
-            "scryfallId": "9eab4120-e7d8-4132-a304-30b88e3175e2"
-          },
-          {
-            "qty": 3,
-            "set": "ptkdf",
-            "setName": "Tarkir Dragonfury",
-            "isFoil": false,
-            "collectorNumber": "135",
-            "scryfallId": "47202d15-cb80-496f-84fb-8e3998c3d27b"
           }
         ]
       }
@@ -120812,19 +120842,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "m14",
-            "setName": "Magic 2014",
-            "isFoil": false,
-            "collectorNumber": "227",
-            "scryfallId": "1ad5a84b-ae9b-4ed1-a4de-b91bbf8ed0a5"
-          },
-          {
-            "qty": 1,
             "set": "f14",
             "setName": "Friday Night Magic 2014",
             "isFoil": true,
             "collectorNumber": "4",
             "scryfallId": "e3727c95-e411-4a98-95b5-cc4064f60ed2"
+          },
+          {
+            "qty": 1,
+            "set": "m14",
+            "setName": "Magic 2014",
+            "isFoil": false,
+            "collectorNumber": "227",
+            "scryfallId": "1ad5a84b-ae9b-4ed1-a4de-b91bbf8ed0a5"
           }
         ]
       }
@@ -120945,16 +120975,6 @@
         "Nacho": [
           {
             "qty": 1,
-            "set": "tor",
-            "setName": "Torment",
-            "isFoil": false,
-            "collectorNumber": "96",
-            "scryfallId": "da5003a6-211e-43d3-9a3c-756496357163"
-          }
-        ],
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 3,
             "set": "tor",
             "setName": "Torment",
             "isFoil": false,
@@ -122175,16 +122195,6 @@
             "isFoil": false,
             "collectorNumber": "142",
             "scryfallId": "6aae6480-4e71-4d94-a648-f80d3849d792"
-          }
-        ],
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "tdc",
-            "setName": "Tarkir: Dragonstorm Commander",
-            "isFoil": false,
-            "collectorNumber": "360",
-            "scryfallId": "c2ea2395-4518-4683-8eed-59c43fb3328a"
           }
         ]
       }
@@ -123745,12 +123755,12 @@
         ],
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "m13",
-            "setName": "Magic 2013",
-            "isFoil": false,
-            "collectorNumber": "170",
-            "scryfallId": "f9b69d33-96dd-4844-aefa-27a885cb2ffc"
+            "qty": 2,
+            "set": "f13",
+            "setName": "Friday Night Magic 2013",
+            "isFoil": true,
+            "collectorNumber": "3",
+            "scryfallId": "8b4708fb-864a-459c-9126-c9b9c17bd8a9"
           },
           {
             "qty": 3,
@@ -123761,12 +123771,12 @@
             "scryfallId": "8180abec-9459-4b81-987e-b1794e45d543"
           },
           {
-            "qty": 2,
-            "set": "f13",
-            "setName": "Friday Night Magic 2013",
-            "isFoil": true,
-            "collectorNumber": "3",
-            "scryfallId": "8b4708fb-864a-459c-9126-c9b9c17bd8a9"
+            "qty": 1,
+            "set": "m13",
+            "setName": "Magic 2013",
+            "isFoil": false,
+            "collectorNumber": "170",
+            "scryfallId": "f9b69d33-96dd-4844-aefa-27a885cb2ffc"
           }
         ],
         "Bruno (Sta Fe)": [
@@ -124802,18 +124812,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": true,
-            "collectorNumber": "255",
-            "scryfallId": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
-          },
-          {
             "qty": 3,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": false,
+            "collectorNumber": "255",
+            "scryfallId": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
+          },
+          {
+            "qty": 1,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": true,
             "collectorNumber": "255",
             "scryfallId": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
           }
@@ -139580,19 +139590,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "fic",
-            "setName": "Final Fantasy Commander",
-            "isFoil": false,
-            "collectorNumber": "309",
-            "scryfallId": "348d4546-3da5-4f78-82f3-9a79d2f9b0d1"
-          },
-          {
-            "qty": 1,
             "set": "rna",
             "setName": "Ravnica Allegiance",
             "isFoil": false,
             "collectorNumber": "131",
             "scryfallId": "075bbe5d-d0f3-4be3-a3a6-072d5d3d614c"
+          },
+          {
+            "qty": 1,
+            "set": "fic",
+            "setName": "Final Fantasy Commander",
+            "isFoil": false,
+            "collectorNumber": "309",
+            "scryfallId": "348d4546-3da5-4f78-82f3-9a79d2f9b0d1"
           }
         ]
       }
@@ -141146,18 +141156,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": true,
-            "collectorNumber": "102",
-            "scryfallId": "46daa9ac-0ac7-4df9-b9d2-e03ab5b56c72"
-          },
-          {
             "qty": 8,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
+            "collectorNumber": "102",
+            "scryfallId": "46daa9ac-0ac7-4df9-b9d2-e03ab5b56c72"
+          },
+          {
+            "qty": 1,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": true,
             "collectorNumber": "102",
             "scryfallId": "46daa9ac-0ac7-4df9-b9d2-e03ab5b56c72"
           }
@@ -141512,11 +141522,11 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "pal04",
-            "setName": "Arena League 2004",
-            "isFoil": false,
-            "collectorNumber": "2",
-            "scryfallId": "dd43b070-6a10-44b9-8501-0c2c8ef1f135"
+            "set": "lrw",
+            "setName": "Lorwyn",
+            "isFoil": true,
+            "collectorNumber": "287",
+            "scryfallId": "24ffadeb-cf20-4da9-a140-1fdcc7484c7a"
           },
           {
             "qty": 1,
@@ -141528,11 +141538,11 @@
           },
           {
             "qty": 1,
-            "set": "lrw",
-            "setName": "Lorwyn",
-            "isFoil": true,
-            "collectorNumber": "287",
-            "scryfallId": "24ffadeb-cf20-4da9-a140-1fdcc7484c7a"
+            "set": "pal04",
+            "setName": "Arena League 2004",
+            "isFoil": false,
+            "collectorNumber": "2",
+            "scryfallId": "dd43b070-6a10-44b9-8501-0c2c8ef1f135"
           }
         ]
       }
@@ -148668,16 +148678,6 @@
             "collectorNumber": "200",
             "scryfallId": "5fe70295-e550-4577-a341-dab6c25aabfd"
           }
-        ],
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": false,
-            "collectorNumber": "200",
-            "scryfallId": "5fe70295-e550-4577-a341-dab6c25aabfd"
-          }
         ]
       }
     },
@@ -153359,18 +153359,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 5,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "188",
-            "scryfallId": "612cf954-f86c-4629-99df-4874d56fded3"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "188",
+            "scryfallId": "612cf954-f86c-4629-99df-4874d56fded3"
+          },
+          {
+            "qty": 5,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "188",
             "scryfallId": "612cf954-f86c-4629-99df-4874d56fded3"
           }
@@ -154753,20 +154753,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "avr",
-            "setName": "Avacyn Restored",
-            "isFoil": false,
-            "collectorNumber": "217",
-            "scryfallId": "0b5efb85-1e5f-40ba-97b1-0ef6ac680330"
-          },
-          {
             "qty": 6,
             "set": "pavr",
             "setName": "Avacyn Restored Promos",
             "isFoil": true,
             "collectorNumber": "217★",
             "scryfallId": "3f37ac81-6656-4929-a979-9d2ad5f90feb"
+          },
+          {
+            "qty": 2,
+            "set": "avr",
+            "setName": "Avacyn Restored",
+            "isFoil": false,
+            "collectorNumber": "217",
+            "scryfallId": "0b5efb85-1e5f-40ba-97b1-0ef6ac680330"
           }
         ]
       }
@@ -155436,6 +155436,14 @@
           },
           {
             "qty": 1,
+            "set": "hou",
+            "setName": "Hour of Devastation",
+            "isFoil": true,
+            "collectorNumber": "197",
+            "scryfallId": "b26e7306-df23-4339-b3af-faf9effe0140"
+          },
+          {
+            "qty": 1,
             "set": "m10",
             "setName": "Magic 2010",
             "isFoil": true,
@@ -155449,14 +155457,6 @@
             "isFoil": true,
             "collectorNumber": "A04",
             "scryfallId": "ae56dace-544c-4fb9-9442-5daca6f4a1ff"
-          },
-          {
-            "qty": 1,
-            "set": "hou",
-            "setName": "Hour of Devastation",
-            "isFoil": true,
-            "collectorNumber": "197",
-            "scryfallId": "b26e7306-df23-4339-b3af-faf9effe0140"
           }
         ]
       }
@@ -158383,7 +158383,7 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 7,
+            "qty": 6,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
@@ -163223,19 +163223,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 2,
-            "set": "nph",
-            "setName": "New Phyrexia",
-            "isFoil": false,
-            "collectorNumber": "165",
-            "scryfallId": "db36c8e7-0c13-4f0d-9947-68cb0e9ea239"
-          },
-          {
-            "qty": 2,
             "set": "c14",
             "setName": "Commander 2014",
             "isFoil": false,
             "collectorNumber": "306",
             "scryfallId": "4e12bfa5-1740-4caa-9265-c28af8d052a0"
+          },
+          {
+            "qty": 2,
+            "set": "nph",
+            "setName": "New Phyrexia",
+            "isFoil": false,
+            "collectorNumber": "165",
+            "scryfallId": "db36c8e7-0c13-4f0d-9947-68cb0e9ea239"
           }
         ]
       }
@@ -166240,16 +166240,6 @@
             "collectorNumber": "124",
             "scryfallId": "1e355b88-a73d-430b-95eb-8ba646f2e406"
           }
-        ],
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "p06",
-            "setName": "Magic Player Rewards 2006",
-            "isFoil": false,
-            "collectorNumber": "5",
-            "scryfallId": "236f46d9-276b-4418-a959-39b0963fc525"
-          }
         ]
       }
     },
@@ -167067,20 +167057,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "pbfz",
-            "setName": "Battle for Zendikar Promos",
-            "isFoil": true,
-            "collectorNumber": "151",
-            "scryfallId": "2548487e-a355-4a05-acbc-3031d98f4289"
-          },
-          {
             "qty": 1,
             "set": "bfz",
             "setName": "Battle for Zendikar",
             "isFoil": false,
             "collectorNumber": "151",
             "scryfallId": "70f4fe69-c541-4320-9074-9c6a3bc70ea3"
+          },
+          {
+            "qty": 2,
+            "set": "pbfz",
+            "setName": "Battle for Zendikar Promos",
+            "isFoil": true,
+            "collectorNumber": "151",
+            "scryfallId": "2548487e-a355-4a05-acbc-3031d98f4289"
           }
         ]
       }
@@ -173199,19 +173189,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "h09",
-            "setName": "Premium Deck Series: Slivers",
-            "isFoil": true,
-            "collectorNumber": "33",
-            "scryfallId": "c6dbe3ae-b48d-4186-afdd-95cd7d65a84e"
-          },
-          {
-            "qty": 1,
             "set": "con",
             "setName": "Conflux",
             "isFoil": false,
             "collectorNumber": "144",
             "scryfallId": "568df642-3ad7-401c-a133-edb56970c3a1"
+          },
+          {
+            "qty": 1,
+            "set": "h09",
+            "setName": "Premium Deck Series: Slivers",
+            "isFoil": true,
+            "collectorNumber": "33",
+            "scryfallId": "c6dbe3ae-b48d-4186-afdd-95cd7d65a84e"
           }
         ]
       }
@@ -173927,19 +173917,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 2,
-            "set": "cmd",
-            "setName": "Commander 2011",
-            "isFoil": false,
-            "collectorNumber": "169",
-            "scryfallId": "b9fa85f6-2a97-470e-88bb-b5ada6d64e80"
-          },
-          {
-            "qty": 2,
             "set": "chk",
             "setName": "Champions of Kamigawa",
             "isFoil": false,
             "collectorNumber": "239",
             "scryfallId": "91c7707a-bae0-4196-bf26-d276f57b7369"
+          },
+          {
+            "qty": 2,
+            "set": "cmd",
+            "setName": "Commander 2011",
+            "isFoil": false,
+            "collectorNumber": "169",
+            "scryfallId": "b9fa85f6-2a97-470e-88bb-b5ada6d64e80"
           },
           {
             "qty": 1,
@@ -178992,6 +178982,14 @@
         ],
         "Bruno (Sta Fe)": [
           {
+            "qty": 5,
+            "set": "isd",
+            "setName": "Innistrad",
+            "isFoil": false,
+            "collectorNumber": "246",
+            "scryfallId": "a48e7a7a-574f-4850-9697-8cb276a5812c"
+          },
+          {
             "qty": 3,
             "set": "ima",
             "setName": "Iconic Masters",
@@ -179006,14 +179004,6 @@
             "isFoil": false,
             "collectorNumber": "273",
             "scryfallId": "b5e85acc-ed12-4036-8193-739721c3e178"
-          },
-          {
-            "qty": 5,
-            "set": "isd",
-            "setName": "Innistrad",
-            "isFoil": false,
-            "collectorNumber": "246",
-            "scryfallId": "a48e7a7a-574f-4850-9697-8cb276a5812c"
           }
         ]
       }
@@ -180059,16 +180049,6 @@
         "Nacho": [
           {
             "qty": 3,
-            "set": "mbs",
-            "setName": "Mirrodin Besieged",
-            "isFoil": false,
-            "collectorNumber": "131",
-            "scryfallId": "be065962-f2ed-4ab9-be6b-bfc66d63ff4e"
-          }
-        ],
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
             "set": "mbs",
             "setName": "Mirrodin Besieged",
             "isFoil": false,
@@ -183141,19 +183121,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "ecc",
-            "setName": "Lorwyn Eclipsed Commander",
-            "isFoil": false,
-            "collectorNumber": "44",
-            "scryfallId": "9030440a-a049-4152-afcf-b19648b20ce6"
-          },
-          {
-            "qty": 1,
             "set": "msc",
             "setName": "Marvel Super Heroes Commander",
             "isFoil": false,
             "collectorNumber": "494",
             "scryfallId": "b47a3986-e051-4918-a135-58168a1f19cd"
+          },
+          {
+            "qty": 1,
+            "set": "ecc",
+            "setName": "Lorwyn Eclipsed Commander",
+            "isFoil": false,
+            "collectorNumber": "44",
+            "scryfallId": "9030440a-a049-4152-afcf-b19648b20ce6"
           }
         ]
       }
@@ -191730,20 +191710,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "wwk",
-            "setName": "Worldwake",
-            "isFoil": false,
-            "collectorNumber": "145",
-            "scryfallId": "fdcf5c0f-9d18-406d-a930-c179a781264f"
-          },
-          {
             "qty": 1,
             "set": "f12",
             "setName": "Friday Night Magic 2012",
             "isFoil": true,
             "collectorNumber": "3",
             "scryfallId": "f8442521-57b8-4353-b6d0-61f1837567e1"
+          },
+          {
+            "qty": 3,
+            "set": "wwk",
+            "setName": "Worldwake",
+            "isFoil": false,
+            "collectorNumber": "145",
+            "scryfallId": "fdcf5c0f-9d18-406d-a930-c179a781264f"
           }
         ]
       }
@@ -202226,20 +202206,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 6,
-            "set": "con",
-            "setName": "Conflux",
-            "isFoil": false,
-            "collectorNumber": "74",
-            "scryfallId": "65536d12-e75c-42b5-b592-a3ad4f550a71"
-          },
-          {
             "qty": 4,
             "set": "p10",
             "setName": "Magic Player Rewards 2010",
             "isFoil": false,
             "collectorNumber": "5",
             "scryfallId": "8d3a69d2-518d-4b70-a03e-6d02a525f9ad"
+          },
+          {
+            "qty": 6,
+            "set": "con",
+            "setName": "Conflux",
+            "isFoil": false,
+            "collectorNumber": "74",
+            "scryfallId": "65536d12-e75c-42b5-b592-a3ad4f550a71"
           }
         ]
       }
@@ -207097,16 +207077,6 @@
             "collectorNumber": "853",
             "scryfallId": "edfd90ee-a142-4a80-b383-802bbee2cef1"
           }
-        ],
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "ths",
-            "setName": "Theros",
-            "isFoil": true,
-            "collectorNumber": "209",
-            "scryfallId": "3aecfe99-9c4b-4087-84ee-fb208fd22820"
-          }
         ]
       }
     },
@@ -208744,20 +208714,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 4,
-            "set": "rtr",
-            "setName": "Return to Ravnica",
-            "isFoil": false,
-            "collectorNumber": "212",
-            "scryfallId": "8ffd77d7-3fe6-4493-96eb-f62183c0358d"
-          },
-          {
             "qty": 1,
             "set": "prtr",
             "setName": "Return to Ravnica Promos",
             "isFoil": true,
             "collectorNumber": "212",
             "scryfallId": "d0b9097b-e2c8-4d9f-abb3-1cb410888988"
+          },
+          {
+            "qty": 4,
+            "set": "rtr",
+            "setName": "Return to Ravnica",
+            "isFoil": false,
+            "collectorNumber": "212",
+            "scryfallId": "8ffd77d7-3fe6-4493-96eb-f62183c0358d"
           }
         ]
       }
@@ -209085,20 +209055,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "pbfz",
-            "setName": "Battle for Zendikar Promos",
-            "isFoil": true,
-            "collectorNumber": "203s",
-            "scryfallId": "89923289-0f62-444e-a781-d9948f32eedd"
-          },
-          {
             "qty": 5,
             "set": "bfz",
             "setName": "Battle for Zendikar",
             "isFoil": false,
             "collectorNumber": "203",
             "scryfallId": "b080ed31-db68-4e3c-8bf6-48b53d3ba622"
+          },
+          {
+            "qty": 1,
+            "set": "pbfz",
+            "setName": "Battle for Zendikar Promos",
+            "isFoil": true,
+            "collectorNumber": "203s",
+            "scryfallId": "89923289-0f62-444e-a781-d9948f32eedd"
           }
         ]
       }
@@ -209551,20 +209521,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": false,
-            "collectorNumber": "204",
-            "scryfallId": "f956dedc-2cf4-4039-8302-feab94b78426"
-          },
-          {
             "qty": 1,
             "set": "pkld",
             "setName": "Kaladesh Promos",
             "isFoil": true,
             "collectorNumber": "204s",
             "scryfallId": "245610ce-0733-4acd-904b-2912dc480b81"
+          },
+          {
+            "qty": 3,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": false,
+            "collectorNumber": "204",
+            "scryfallId": "f956dedc-2cf4-4039-8302-feab94b78426"
           }
         ]
       }
@@ -210573,7 +210543,7 @@
             "qty": 1,
             "set": "ktk",
             "setName": "Khans of Tarkir",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "182",
             "scryfallId": "e7fbca8d-34a3-4df1-986a-36fca142a758"
           },
@@ -210581,7 +210551,7 @@
             "qty": 1,
             "set": "ktk",
             "setName": "Khans of Tarkir",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "182",
             "scryfallId": "e7fbca8d-34a3-4df1-986a-36fca142a758"
           }
@@ -223105,20 +223075,20 @@
         ],
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "spg",
-            "setName": "Special Guests",
-            "isFoil": true,
-            "collectorNumber": "162",
-            "scryfallId": "ec9ffeac-ae49-465e-9dc5-976db8252fe6"
-          },
-          {
             "qty": 2,
             "set": "mh3",
             "setName": "Modern Horizons 3",
             "isFoil": false,
             "collectorNumber": "54",
             "scryfallId": "bc95af55-d1dd-4fe6-adb0-3ad6db20d986"
+          },
+          {
+            "qty": 1,
+            "set": "spg",
+            "setName": "Special Guests",
+            "isFoil": true,
+            "collectorNumber": "162",
+            "scryfallId": "ec9ffeac-ae49-465e-9dc5-976db8252fe6"
           }
         ]
       }
@@ -226134,17 +226104,17 @@
             "qty": 1,
             "set": "fra",
             "setName": "Reality Fracture",
-            "isFoil": false,
-            "collectorNumber": "375",
-            "scryfallId": "decca9e3-5ca8-4b48-8ec9-23b26ca683cb"
+            "isFoil": true,
+            "collectorNumber": "118",
+            "scryfallId": "2bb7a8eb-227f-410b-859f-750ef0aea2f0"
           },
           {
             "qty": 1,
             "set": "fra",
             "setName": "Reality Fracture",
-            "isFoil": true,
-            "collectorNumber": "118",
-            "scryfallId": "2bb7a8eb-227f-410b-859f-750ef0aea2f0"
+            "isFoil": false,
+            "collectorNumber": "375",
+            "scryfallId": "decca9e3-5ca8-4b48-8ec9-23b26ca683cb"
           }
         ]
       }
@@ -227806,20 +227776,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "pbfz",
-            "setName": "Battle for Zendikar Promos",
-            "isFoil": true,
-            "collectorNumber": "215s",
-            "scryfallId": "863af3aa-8127-48c2-bb2a-386efeb904bb"
-          },
-          {
             "qty": 2,
             "set": "bfz",
             "setName": "Battle for Zendikar",
             "isFoil": false,
             "collectorNumber": "215",
             "scryfallId": "d8ee09fe-46d7-492b-a2f3-3fb0c3f83f07"
+          },
+          {
+            "qty": 1,
+            "set": "pbfz",
+            "setName": "Battle for Zendikar Promos",
+            "isFoil": true,
+            "collectorNumber": "215s",
+            "scryfallId": "863af3aa-8127-48c2-bb2a-386efeb904bb"
           }
         ]
       }
@@ -228264,14 +228234,6 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": true,
-            "collectorNumber": "136",
-            "scryfallId": "b3525ad1-3c17-4959-ab61-ae0e784c526a"
-          },
-          {
             "qty": 3,
             "set": "kld",
             "setName": "Kaladesh",
@@ -228286,6 +228248,14 @@
             "isFoil": true,
             "collectorNumber": "136s",
             "scryfallId": "eb895f4d-8d3a-450a-9611-c5704decd444"
+          },
+          {
+            "qty": 1,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": true,
+            "collectorNumber": "136",
+            "scryfallId": "b3525ad1-3c17-4959-ab61-ae0e784c526a"
           }
         ]
       }
@@ -229753,7 +229723,7 @@
             "qty": 1,
             "set": "xln",
             "setName": "Ixalan",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "227",
             "scryfallId": "d6a322c5-aa4c-4a99-a3ca-48c1353104f0"
           },
@@ -229761,7 +229731,7 @@
             "qty": 1,
             "set": "xln",
             "setName": "Ixalan",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "227",
             "scryfallId": "d6a322c5-aa4c-4a99-a3ca-48c1353104f0"
           }
@@ -229918,18 +229888,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "isd",
-            "setName": "Innistrad",
-            "isFoil": true,
-            "collectorNumber": "147",
-            "scryfallId": "d2c9e963-bb0c-4490-8238-9476b924abf7"
-          },
-          {
             "qty": 5,
             "set": "isd",
             "setName": "Innistrad",
             "isFoil": false,
+            "collectorNumber": "147",
+            "scryfallId": "d2c9e963-bb0c-4490-8238-9476b924abf7"
+          },
+          {
+            "qty": 1,
+            "set": "isd",
+            "setName": "Innistrad",
+            "isFoil": true,
             "collectorNumber": "147",
             "scryfallId": "d2c9e963-bb0c-4490-8238-9476b924abf7"
           }
@@ -232891,15 +232861,15 @@
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "216",
             "scryfallId": "4584d5f7-b1f1-4c8e-80c5-ad35e44a968e"
           },
           {
-            "qty": 2,
+            "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "216",
             "scryfallId": "4584d5f7-b1f1-4c8e-80c5-ad35e44a968e"
           }
@@ -233346,20 +233316,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "m11",
-            "setName": "Magic 2011",
-            "isFoil": false,
-            "collectorNumber": "146",
-            "scryfallId": "f1e4a028-6462-4373-9864-a8adfc78d52b"
-          },
-          {
             "qty": 1,
             "set": "m12",
             "setName": "Magic 2012",
             "isFoil": true,
             "collectorNumber": "147",
             "scryfallId": "e04c24cb-3c3b-4a35-9694-db512bf394fa"
+          },
+          {
+            "qty": 3,
+            "set": "m11",
+            "setName": "Magic 2011",
+            "isFoil": false,
+            "collectorNumber": "146",
+            "scryfallId": "f1e4a028-6462-4373-9864-a8adfc78d52b"
           },
           {
             "qty": 1,
@@ -233435,17 +233405,17 @@
             "qty": 1,
             "set": "ecl",
             "setName": "Lorwyn Eclipsed",
-            "isFoil": true,
-            "collectorNumber": "7",
-            "scryfallId": "cb7d5bbb-4f68-4e38-8bb0-a95af21b24c8"
+            "isFoil": false,
+            "collectorNumber": "285",
+            "scryfallId": "887002ae-794b-427c-9f98-e909b22313d9"
           },
           {
             "qty": 1,
             "set": "ecl",
             "setName": "Lorwyn Eclipsed",
-            "isFoil": false,
-            "collectorNumber": "285",
-            "scryfallId": "887002ae-794b-427c-9f98-e909b22313d9"
+            "isFoil": true,
+            "collectorNumber": "7",
+            "scryfallId": "cb7d5bbb-4f68-4e38-8bb0-a95af21b24c8"
           }
         ]
       }
@@ -233504,16 +233474,6 @@
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": true,
-            "collectorNumber": "115",
-            "scryfallId": "1b832fda-d7c4-4566-884c-2a8b6da15488"
-          }
-        ],
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": false,
             "collectorNumber": "115",
             "scryfallId": "1b832fda-d7c4-4566-884c-2a8b6da15488"
           }
@@ -242158,19 +242118,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "spg",
-            "setName": "Special Guests",
-            "isFoil": true,
-            "collectorNumber": "129",
-            "scryfallId": "034fb5f8-a121-4145-9650-75c278a4bb19"
-          },
-          {
-            "qty": 1,
             "set": "mor",
             "setName": "Morningtide",
             "isFoil": false,
             "collectorNumber": "12",
             "scryfallId": "0a5e7a59-7322-46eb-9903-00131234b310"
+          },
+          {
+            "qty": 1,
+            "set": "spg",
+            "setName": "Special Guests",
+            "isFoil": true,
+            "collectorNumber": "129",
+            "scryfallId": "034fb5f8-a121-4145-9650-75c278a4bb19"
           }
         ]
       }
@@ -249130,19 +249090,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "ice",
-            "setName": "Ice Age",
-            "isFoil": false,
-            "collectorNumber": "379",
-            "scryfallId": "ccd3afb3-5574-4f2d-adbe-969a428f1c63"
-          },
-          {
-            "qty": 1,
             "set": "mb2",
             "setName": "Mystery Booster 2",
             "isFoil": false,
             "collectorNumber": "119",
             "scryfallId": "c55fd65e-7701-447f-a42b-942eadccae3d"
+          },
+          {
+            "qty": 1,
+            "set": "ice",
+            "setName": "Ice Age",
+            "isFoil": false,
+            "collectorNumber": "379",
+            "scryfallId": "ccd3afb3-5574-4f2d-adbe-969a428f1c63"
           },
           {
             "qty": 6,
@@ -253734,18 +253694,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": true,
-            "collectorNumber": "105",
-            "scryfallId": "6dff14cd-b60b-48f4-9d9f-c9019b55df4c"
-          },
-          {
             "qty": 3,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
+            "collectorNumber": "105",
+            "scryfallId": "6dff14cd-b60b-48f4-9d9f-c9019b55df4c"
+          },
+          {
+            "qty": 1,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": true,
             "collectorNumber": "105",
             "scryfallId": "6dff14cd-b60b-48f4-9d9f-c9019b55df4c"
           }
@@ -254457,18 +254417,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "90",
-            "scryfallId": "fceb1a2d-121e-49ad-acf2-1bb5aebec116"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "90",
+            "scryfallId": "fceb1a2d-121e-49ad-acf2-1bb5aebec116"
+          },
+          {
+            "qty": 3,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "90",
             "scryfallId": "fceb1a2d-121e-49ad-acf2-1bb5aebec116"
           }
@@ -254540,18 +254500,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": true,
-            "collectorNumber": "182",
-            "scryfallId": "cd477096-41b1-4907-9cb3-852cb22c9ba2"
-          },
-          {
             "qty": 4,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
+            "collectorNumber": "182",
+            "scryfallId": "cd477096-41b1-4907-9cb3-852cb22c9ba2"
+          },
+          {
+            "qty": 1,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": true,
             "collectorNumber": "182",
             "scryfallId": "cd477096-41b1-4907-9cb3-852cb22c9ba2"
           }
@@ -254583,18 +254543,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 7,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "162",
-            "scryfallId": "e4800508-8bb9-41bb-8712-b55fba7a80a5"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "162",
+            "scryfallId": "e4800508-8bb9-41bb-8712-b55fba7a80a5"
+          },
+          {
+            "qty": 7,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "162",
             "scryfallId": "e4800508-8bb9-41bb-8712-b55fba7a80a5"
           }
@@ -254996,20 +254956,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "dgm",
-            "setName": "Dragon's Maze",
-            "isFoil": true,
-            "collectorNumber": "103",
-            "scryfallId": "305a3feb-df49-486c-a3b4-ff2721d60019"
-          },
-          {
             "qty": 2,
             "set": "mm3",
             "setName": "Modern Masters 2017",
             "isFoil": true,
             "collectorNumber": "183",
             "scryfallId": "8cad9de8-91fc-435f-9b56-66210813aebd"
+          },
+          {
+            "qty": 1,
+            "set": "dgm",
+            "setName": "Dragon's Maze",
+            "isFoil": true,
+            "collectorNumber": "103",
+            "scryfallId": "305a3feb-df49-486c-a3b4-ff2721d60019"
           }
         ]
       }
@@ -256082,20 +256042,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "gpt",
-            "setName": "Guildpact",
-            "isFoil": false,
-            "collectorNumber": "142",
-            "scryfallId": "eafc3bb4-657c-46fa-9ad5-c924fdaefc83"
-          },
-          {
             "qty": 2,
             "set": "pgpt",
             "setName": "Guildpact Promos",
             "isFoil": true,
             "collectorNumber": "142★",
             "scryfallId": "86af4d62-d0c3-4bad-ae3c-4568a80253b3"
+          },
+          {
+            "qty": 1,
+            "set": "gpt",
+            "setName": "Guildpact",
+            "isFoil": false,
+            "collectorNumber": "142",
+            "scryfallId": "eafc3bb4-657c-46fa-9ad5-c924fdaefc83"
           }
         ]
       }
@@ -260742,20 +260702,20 @@
             "scryfallId": "f09dd696-8dff-41dd-b510-b2ad4c5d6c36"
           },
           {
-            "qty": 2,
-            "set": "dd2",
-            "setName": "Duel Decks: Jace vs. Chandra",
-            "isFoil": false,
-            "collectorNumber": "51",
-            "scryfallId": "8503210d-be78-4271-a050-53caa94f735d"
-          },
-          {
             "qty": 4,
             "set": "jvc",
             "setName": "Duel Decks Anthology: Jace vs. Chandra",
             "isFoil": false,
             "collectorNumber": "51",
             "scryfallId": "f23dff46-e040-4cba-890a-97c2899701f2"
+          },
+          {
+            "qty": 2,
+            "set": "dd2",
+            "setName": "Duel Decks: Jace vs. Chandra",
+            "isFoil": false,
+            "collectorNumber": "51",
+            "scryfallId": "8503210d-be78-4271-a050-53caa94f735d"
           }
         ]
       }
@@ -263564,19 +263524,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "sld",
-            "setName": "Secret Lair Drop",
-            "isFoil": true,
-            "collectorNumber": "2659",
-            "scryfallId": "a6ebb0c9-59d7-4c27-83a5-16dac9a890e6"
-          },
-          {
-            "qty": 1,
             "set": "hou",
             "setName": "Hour of Devastation",
             "isFoil": false,
             "collectorNumber": "129",
             "scryfallId": "90a54d18-8403-441d-a115-ee462fabdabb"
+          },
+          {
+            "qty": 1,
+            "set": "sld",
+            "setName": "Secret Lair Drop",
+            "isFoil": true,
+            "collectorNumber": "2659",
+            "scryfallId": "a6ebb0c9-59d7-4c27-83a5-16dac9a890e6"
           }
         ]
       }
@@ -265644,20 +265604,20 @@
         ],
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "lrw",
-            "setName": "Lorwyn",
-            "isFoil": false,
-            "collectorNumber": "167",
-            "scryfallId": "f330c0f4-13d2-4432-9ced-f044bef98ec8"
-          },
-          {
             "qty": 3,
             "set": "hop",
             "setName": "Planechase",
             "isFoil": false,
             "collectorNumber": "53",
             "scryfallId": "2796424c-f6c5-4851-87fb-145a58fe1f60"
+          },
+          {
+            "qty": 1,
+            "set": "lrw",
+            "setName": "Lorwyn",
+            "isFoil": false,
+            "collectorNumber": "167",
+            "scryfallId": "f330c0f4-13d2-4432-9ced-f044bef98ec8"
           }
         ]
       }
@@ -269383,19 +269343,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "mrd",
-            "setName": "Mirrodin",
-            "isFoil": false,
-            "collectorNumber": "104",
-            "scryfallId": "9213d580-7953-455f-abbe-99d3db2705cf"
-          },
-          {
-            "qty": 1,
             "set": "9ed",
             "setName": "Ninth Edition",
             "isFoil": true,
             "collectorNumber": "216★",
             "scryfallId": "fe4d8327-49ed-40d0-ade3-459c9f9c4832"
+          },
+          {
+            "qty": 1,
+            "set": "mrd",
+            "setName": "Mirrodin",
+            "isFoil": false,
+            "collectorNumber": "104",
+            "scryfallId": "9213d580-7953-455f-abbe-99d3db2705cf"
           }
         ]
       }
@@ -270557,7 +270517,7 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": false,
@@ -273515,19 +273475,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "6ed",
-            "setName": "Classic Sixth Edition",
-            "isFoil": false,
-            "collectorNumber": "317",
-            "scryfallId": "f6f37dd8-87d6-432f-a60d-a7a699da3080"
-          },
-          {
-            "qty": 1,
             "set": "vis",
             "setName": "Visions",
             "isFoil": false,
             "collectorNumber": "159",
             "scryfallId": "0b1c856f-6d29-4bfc-976e-7875d60abd52"
+          },
+          {
+            "qty": 1,
+            "set": "6ed",
+            "setName": "Classic Sixth Edition",
+            "isFoil": false,
+            "collectorNumber": "317",
+            "scryfallId": "f6f37dd8-87d6-432f-a60d-a7a699da3080"
           }
         ]
       }
@@ -273680,7 +273640,7 @@
             "qty": 1,
             "set": "tdm",
             "setName": "Tarkir: Dragonstorm",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "33",
             "scryfallId": "ec3de5f4-bb55-4ab9-995f-f3e0dc22c1bb"
           },
@@ -273688,9 +273648,24 @@
             "qty": 1,
             "set": "tdm",
             "setName": "Tarkir: Dragonstorm",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "33",
             "scryfallId": "ec3de5f4-bb55-4ab9-995f-f3e0dc22c1bb"
+          }
+        ]
+      }
+    },
+    "vito, thorn of the dusk rose": {
+      "name": "Vito, Thorn of the Dusk Rose",
+      "owners": {
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "m21",
+            "setName": "Core Set 2021",
+            "isFoil": true,
+            "collectorNumber": "127",
+            "scryfallId": "0fe79ee4-c3f3-4a6b-a967-203ca3b70ee5"
           }
         ]
       }
@@ -274358,8 +274333,8 @@
             "set": "fra",
             "setName": "Reality Fracture",
             "isFoil": true,
-            "collectorNumber": "405",
-            "scryfallId": "326894e1-469d-4586-b823-9d5038315078"
+            "collectorNumber": "363",
+            "scryfallId": "707f6fbb-94f6-459b-8a21-bec360b7b668"
           }
         ]
       }
@@ -274473,19 +274448,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 2,
-            "set": "jvc",
-            "setName": "Duel Decks Anthology: Jace vs. Chandra",
-            "isFoil": false,
-            "collectorNumber": "29",
-            "scryfallId": "8c953463-6c26-4adf-a089-00514af200c5"
-          },
-          {
-            "qty": 2,
             "set": "nem",
             "setName": "Nemesis",
             "isFoil": false,
             "collectorNumber": "143",
             "scryfallId": "e6fe66a2-8e70-414f-bedb-8f1f85f1d2d9"
+          },
+          {
+            "qty": 2,
+            "set": "jvc",
+            "setName": "Duel Decks Anthology: Jace vs. Chandra",
+            "isFoil": false,
+            "collectorNumber": "29",
+            "scryfallId": "8c953463-6c26-4adf-a089-00514af200c5"
           }
         ]
       }
@@ -274603,7 +274578,7 @@
             "qty": 1,
             "set": "eoe",
             "setName": "Edge of Eternities",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "233",
             "scryfallId": "52498b7b-0389-4e7b-b29f-7ac86aab9229"
           },
@@ -274611,7 +274586,7 @@
             "qty": 1,
             "set": "eoe",
             "setName": "Edge of Eternities",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "233",
             "scryfallId": "52498b7b-0389-4e7b-b29f-7ac86aab9229"
           }
@@ -274903,18 +274878,25 @@
         ]
       }
     },
-    "standstill": {
-      "name": "Standstill",
+    "star of extinction": {
+      "name": "Star of Extinction",
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "ody",
-            "setName": "Odyssey",
+            "set": "xln",
+            "setName": "Ixalan",
             "isFoil": false,
-            "collectorNumber": "102",
-            "scryfallId": "3ede3f6f-e642-4fe4-aa37-0f01cdf4d149"
-          },
+            "collectorNumber": "161",
+            "scryfallId": "021f57dc-80f3-4ede-99d5-4a44aade44e2"
+          }
+        ]
+      }
+    },
+    "standstill": {
+      "name": "Standstill",
+      "owners": {
+        "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
             "set": "mb2",
@@ -274922,6 +274904,14 @@
             "isFoil": false,
             "collectorNumber": "172",
             "scryfallId": "95f92488-7a7b-48ad-a3b9-8eb83cef1c48"
+          },
+          {
+            "qty": 1,
+            "set": "ody",
+            "setName": "Odyssey",
+            "isFoil": false,
+            "collectorNumber": "102",
+            "scryfallId": "3ede3f6f-e642-4fe4-aa37-0f01cdf4d149"
           }
         ]
       }
@@ -275112,6 +275102,21 @@
             "isFoil": false,
             "collectorNumber": "307",
             "scryfallId": "8798bdb6-a04e-4dce-bd4a-f54b907b9f36"
+          }
+        ]
+      }
+    },
+    "soul immolation": {
+      "name": "Soul Immolation",
+      "owners": {
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "ecl",
+            "setName": "Lorwyn Eclipsed",
+            "isFoil": false,
+            "collectorNumber": "321",
+            "scryfallId": "c79d97c0-76aa-439c-b47d-dc4b00ffda96"
           }
         ]
       }
@@ -275506,18 +275511,18 @@
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "dom",
-            "setName": "Dominaria",
-            "isFoil": false,
-            "collectorNumber": "35",
-            "scryfallId": "db827ee7-6f2e-4e10-aac0-120fc2b69fbd"
-          },
-          {
             "qty": 1,
             "set": "dom",
             "setName": "Dominaria",
             "isFoil": true,
+            "collectorNumber": "35",
+            "scryfallId": "db827ee7-6f2e-4e10-aac0-120fc2b69fbd"
+          },
+          {
+            "qty": 2,
+            "set": "dom",
+            "setName": "Dominaria",
+            "isFoil": false,
             "collectorNumber": "35",
             "scryfallId": "db827ee7-6f2e-4e10-aac0-120fc2b69fbd"
           }
@@ -275560,19 +275565,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "wth",
-            "setName": "Weatherlight",
-            "isFoil": false,
-            "collectorNumber": "25",
-            "scryfallId": "2794cca9-3df0-4864-8a98-4de71a2bcf17"
-          },
-          {
-            "qty": 1,
             "set": "6ed",
             "setName": "Classic Sixth Edition",
             "isFoil": false,
             "collectorNumber": "42",
             "scryfallId": "c6751671-9ef9-45f2-8e27-8c896936929a"
+          },
+          {
+            "qty": 1,
+            "set": "wth",
+            "setName": "Weatherlight",
+            "isFoil": false,
+            "collectorNumber": "25",
+            "scryfallId": "2794cca9-3df0-4864-8a98-4de71a2bcf17"
           }
         ]
       }
@@ -276298,20 +276303,20 @@
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "m11",
-            "setName": "Magic 2011",
-            "isFoil": false,
-            "collectorNumber": "194",
-            "scryfallId": "f63d54c1-1b20-48c4-871d-0bb15e608996"
-          },
-          {
             "qty": 1,
             "set": "m10",
             "setName": "Magic 2010",
             "isFoil": false,
             "collectorNumber": "200",
             "scryfallId": "8a530d1e-2aff-4684-8f21-743a73f285ff"
+          },
+          {
+            "qty": 2,
+            "set": "m11",
+            "setName": "Magic 2011",
+            "isFoil": false,
+            "collectorNumber": "194",
+            "scryfallId": "f63d54c1-1b20-48c4-871d-0bb15e608996"
           }
         ],
         "Bruno (Sta Fe)": [
@@ -276431,20 +276436,20 @@
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "m10",
-            "setName": "Magic 2010",
-            "isFoil": false,
-            "collectorNumber": "67",
-            "scryfallId": "83d274f4-452b-4ff2-b026-83667e9ba98f"
-          },
-          {
             "qty": 1,
             "set": "6ed",
             "setName": "Classic Sixth Edition",
             "isFoil": false,
             "collectorNumber": "86",
             "scryfallId": "e35b8c9b-40d0-4986-9457-ef1263fdfae1"
+          },
+          {
+            "qty": 3,
+            "set": "m10",
+            "setName": "Magic 2010",
+            "isFoil": false,
+            "collectorNumber": "67",
+            "scryfallId": "83d274f4-452b-4ff2-b026-83667e9ba98f"
           }
         ]
       }
@@ -276547,17 +276552,17 @@
             "qty": 1,
             "set": "eoe",
             "setName": "Edge of Eternities",
-            "isFoil": false,
-            "collectorNumber": "349",
-            "scryfallId": "2b755ebd-a194-4b78-b1e8-606a7d231598"
+            "isFoil": true,
+            "collectorNumber": "223",
+            "scryfallId": "3c922347-f05f-40a4-bbee-6bc02a1e0de5"
           },
           {
             "qty": 1,
             "set": "eoe",
             "setName": "Edge of Eternities",
-            "isFoil": true,
-            "collectorNumber": "223",
-            "scryfallId": "3c922347-f05f-40a4-bbee-6bc02a1e0de5"
+            "isFoil": false,
+            "collectorNumber": "349",
+            "scryfallId": "2b755ebd-a194-4b78-b1e8-606a7d231598"
           }
         ]
       }
@@ -277260,6 +277265,31 @@
         ]
       }
     },
+    "natural affinity": {
+      "name": "Natural Affinity",
+      "owners": {
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "8ed",
+            "setName": "Eighth Edition",
+            "isFoil": false,
+            "collectorNumber": "269",
+            "scryfallId": "b9d782c5-1462-4533-8004-672450bf5c07"
+          }
+        ],
+        "Bruno (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "mmq",
+            "setName": "Mercadian Masques",
+            "isFoil": false,
+            "collectorNumber": "260",
+            "scryfallId": "69c6f647-f71b-4f61-9b16-774884ed52e2"
+          }
+        ]
+      }
+    },
     "narset, parter of veils": {
       "name": "Narset, Parter of Veils",
       "owners": {
@@ -277281,19 +277311,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "ss1",
-            "setName": "Signature Spellbook: Jace",
-            "isFoil": true,
-            "collectorNumber": "6",
-            "scryfallId": "7dd7dd7c-872d-44b6-8ce6-0b05c6f98e69"
-          },
-          {
-            "qty": 1,
             "set": "mir",
             "setName": "Mirage",
             "isFoil": false,
             "collectorNumber": "80",
             "scryfallId": "5d98101f-e32a-4a4a-a649-faa920d111ee"
+          },
+          {
+            "qty": 1,
+            "set": "ss1",
+            "setName": "Signature Spellbook: Jace",
+            "isFoil": true,
+            "collectorNumber": "6",
+            "scryfallId": "7dd7dd7c-872d-44b6-8ce6-0b05c6f98e69"
           }
         ]
       }
@@ -277539,17 +277569,17 @@
             "qty": 1,
             "set": "ltr",
             "setName": "The Lord of the Rings: Tales of Middle-earth",
-            "isFoil": true,
-            "collectorNumber": "420",
-            "scryfallId": "3baa1dea-e74f-44c4-bfed-7dfaa3ecd332"
+            "isFoil": false,
+            "collectorNumber": "256",
+            "scryfallId": "b38b6760-616f-4b11-8ce7-ac1223c7fd53"
           },
           {
             "qty": 1,
             "set": "ltr",
             "setName": "The Lord of the Rings: Tales of Middle-earth",
-            "isFoil": false,
-            "collectorNumber": "256",
-            "scryfallId": "b38b6760-616f-4b11-8ce7-ac1223c7fd53"
+            "isFoil": true,
+            "collectorNumber": "420",
+            "scryfallId": "3baa1dea-e74f-44c4-bfed-7dfaa3ecd332"
           }
         ]
       }
@@ -277983,6 +278013,21 @@
             "isFoil": false,
             "collectorNumber": "228",
             "scryfallId": "264fd6c5-8d73-4928-aed7-5ed637426780"
+          }
+        ]
+      }
+    },
+    "lightning, army of one": {
+      "name": "Lightning, Army of One",
+      "owners": {
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "fin",
+            "setName": "Final Fantasy",
+            "isFoil": false,
+            "collectorNumber": "233",
+            "scryfallId": "1103da9c-300c-406b-997d-9e5bb7cd02d6"
           }
         ]
       }
@@ -279121,19 +279166,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "7ed",
-            "setName": "Seventh Edition",
-            "isFoil": false,
-            "collectorNumber": "298",
-            "scryfallId": "3ff78a37-c321-4f02-bd10-e73823b954cf"
-          },
-          {
-            "qty": 1,
             "set": "usg",
             "setName": "Urza's Saga",
             "isFoil": false,
             "collectorNumber": "296",
             "scryfallId": "3b8424e6-4a92-4be3-b69e-49ac9a736f94"
+          },
+          {
+            "qty": 1,
+            "set": "7ed",
+            "setName": "Seventh Edition",
+            "isFoil": false,
+            "collectorNumber": "298",
+            "scryfallId": "3ff78a37-c321-4f02-bd10-e73823b954cf"
           }
         ]
       }
@@ -279478,6 +279523,21 @@
         ]
       }
     },
+    "geist of saint thalia": {
+      "name": "Geist of Saint Thalia",
+      "owners": {
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "fra",
+            "setName": "Reality Fracture",
+            "isFoil": false,
+            "collectorNumber": "214",
+            "scryfallId": "9c334530-0880-46b5-a358-9603eee3cecf"
+          }
+        ]
+      }
+    },
     "gathering stone": {
       "name": "Gathering Stone",
       "owners": {
@@ -279709,19 +279769,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "mh3",
-            "setName": "Modern Horizons 3",
-            "isFoil": false,
-            "collectorNumber": "353",
-            "scryfallId": "7996ab8e-5fa4-4d39-8c7b-12e4258bf8a9"
-          },
-          {
-            "qty": 1,
             "set": "ktk",
             "setName": "Khans of Tarkir",
             "isFoil": false,
             "collectorNumber": "233",
             "scryfallId": "8c2996d9-3287-4480-8c04-7a378e37e3cf"
+          },
+          {
+            "qty": 1,
+            "set": "mh3",
+            "setName": "Modern Horizons 3",
+            "isFoil": false,
+            "collectorNumber": "353",
+            "scryfallId": "7996ab8e-5fa4-4d39-8c7b-12e4258bf8a9"
           }
         ]
       }
@@ -279911,20 +279971,20 @@
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "zen",
-            "setName": "Zendikar",
-            "isFoil": false,
-            "collectorNumber": "201",
-            "scryfallId": "c55bee97-593f-441f-b96c-a998d5212a55"
-          },
-          {
             "qty": 2,
             "set": "plst",
             "setName": "The List",
             "isFoil": false,
             "collectorNumber": "2XM-255",
             "scryfallId": "618eff8e-c1e6-488e-897c-891533608eab"
+          },
+          {
+            "qty": 1,
+            "set": "zen",
+            "setName": "Zendikar",
+            "isFoil": false,
+            "collectorNumber": "201",
+            "scryfallId": "c55bee97-593f-441f-b96c-a998d5212a55"
           }
         ]
       }
@@ -280702,18 +280762,18 @@
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "90",
-            "scryfallId": "c9699446-b6f5-4e6a-a263-059cbf6e4b7e"
-          },
-          {
             "qty": 1,
             "set": "m19",
             "setName": "Core Set 2019",
             "isFoil": true,
+            "collectorNumber": "90",
+            "scryfallId": "c9699446-b6f5-4e6a-a263-059cbf6e4b7e"
+          },
+          {
+            "qty": 3,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
             "collectorNumber": "90",
             "scryfallId": "c9699446-b6f5-4e6a-a263-059cbf6e4b7e"
           }
@@ -280801,19 +280861,19 @@
         "Manuel Venturini (Sta Fe)": [
           {
             "qty": 1,
-            "set": "mmq",
-            "setName": "Mercadian Masques",
-            "isFoil": false,
-            "collectorNumber": "129",
-            "scryfallId": "a6aacc3e-fe37-4a08-83e6-7ee8c0c0af74"
-          },
-          {
-            "qty": 1,
             "set": "usg",
             "setName": "Urza's Saga",
             "isFoil": false,
             "collectorNumber": "127",
             "scryfallId": "3f0e9d0d-e1a3-4e0a-bf39-e9aaf4d36d67"
+          },
+          {
+            "qty": 1,
+            "set": "mmq",
+            "setName": "Mercadian Masques",
+            "isFoil": false,
+            "collectorNumber": "129",
+            "scryfallId": "a6aacc3e-fe37-4a08-83e6-7ee8c0c0af74"
           },
           {
             "qty": 1,
@@ -281229,20 +281289,20 @@
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "mb2",
-            "setName": "Mystery Booster 2",
-            "isFoil": false,
-            "collectorNumber": "156",
-            "scryfallId": "ca7d8d4a-76bb-473b-80a4-d4c1a2f435bc"
-          },
-          {
             "qty": 2,
             "set": "ons",
             "setName": "Onslaught",
             "isFoil": false,
             "collectorNumber": "73",
             "scryfallId": "30f6b4a2-5780-46e9-b239-459d2cf37743"
+          },
+          {
+            "qty": 1,
+            "set": "mb2",
+            "setName": "Mystery Booster 2",
+            "isFoil": false,
+            "collectorNumber": "156",
+            "scryfallId": "ca7d8d4a-76bb-473b-80a4-d4c1a2f435bc"
           }
         ]
       }
@@ -281477,20 +281537,20 @@
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "dpa",
-            "setName": "Duels of the Planeswalkers",
-            "isFoil": false,
-            "collectorNumber": "40",
-            "scryfallId": "b51595ba-b783-42ca-85a4-0e31f8ec8def"
-          },
-          {
             "qty": 3,
             "set": "shm",
             "setName": "Shadowmoor",
             "isFoil": false,
             "collectorNumber": "83",
             "scryfallId": "6322a389-44cc-4a3d-bd39-93c156640f8e"
+          },
+          {
+            "qty": 1,
+            "set": "dpa",
+            "setName": "Duels of the Planeswalkers",
+            "isFoil": false,
+            "collectorNumber": "40",
+            "scryfallId": "b51595ba-b783-42ca-85a4-0e31f8ec8def"
           }
         ]
       }
@@ -282040,18 +282100,18 @@
       "owners": {
         "Manuel Venturini (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "shm",
-            "setName": "Shadowmoor",
-            "isFoil": true,
-            "collectorNumber": "55",
-            "scryfallId": "52fd47e7-02c5-4f91-bb3b-697c4c53232a"
-          },
-          {
             "qty": 11,
             "set": "shm",
             "setName": "Shadowmoor",
             "isFoil": false,
+            "collectorNumber": "55",
+            "scryfallId": "52fd47e7-02c5-4f91-bb3b-697c4c53232a"
+          },
+          {
+            "qty": 1,
+            "set": "shm",
+            "setName": "Shadowmoor",
+            "isFoil": true,
             "collectorNumber": "55",
             "scryfallId": "52fd47e7-02c5-4f91-bb3b-697c4c53232a"
           }
@@ -283672,7 +283732,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "avr",
             "setName": "Avacyn Restored",
             "isFoil": false,
@@ -290059,8 +290119,8 @@
             "set": "pdtk",
             "setName": "Dragons of Tarkir Promos",
             "isFoil": true,
-            "collectorNumber": "162",
-            "scryfallId": "06287e93-0da9-4526-88a9-7dda7662e777"
+            "collectorNumber": "162s",
+            "scryfallId": "0b0f5ee8-9ee3-45d6-8028-77d9a8c1a401"
           }
         ]
       }
@@ -290475,20 +290535,20 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "usg",
-            "setName": "Urza's Saga",
-            "isFoil": false,
-            "collectorNumber": "212",
-            "scryfallId": "4175d6e4-98fc-46f6-b549-c13e9f647eef"
-          },
-          {
             "qty": 3,
             "set": "10e",
             "setName": "Tenth Edition",
             "isFoil": false,
             "collectorNumber": "227",
             "scryfallId": "406f7fef-00f0-4ca5-ada4-c4a760e68467"
+          },
+          {
+            "qty": 1,
+            "set": "usg",
+            "setName": "Urza's Saga",
+            "isFoil": false,
+            "collectorNumber": "212",
+            "scryfallId": "4175d6e4-98fc-46f6-b549-c13e9f647eef"
           }
         ]
       }
@@ -290866,18 +290926,18 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "emn",
-            "setName": "Eldritch Moon",
-            "isFoil": true,
-            "collectorNumber": "137",
-            "scryfallId": "1e6cb8b0-e3a5-4a94-845d-3b286aa392ac"
-          },
-          {
             "qty": 2,
             "set": "emn",
             "setName": "Eldritch Moon",
             "isFoil": false,
+            "collectorNumber": "137",
+            "scryfallId": "1e6cb8b0-e3a5-4a94-845d-3b286aa392ac"
+          },
+          {
+            "qty": 1,
+            "set": "emn",
+            "setName": "Eldritch Moon",
+            "isFoil": true,
             "collectorNumber": "137",
             "scryfallId": "1e6cb8b0-e3a5-4a94-845d-3b286aa392ac"
           }
@@ -291159,20 +291219,20 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "p02",
-            "setName": "Portal Second Age",
-            "isFoil": false,
-            "collectorNumber": "108",
-            "scryfallId": "92bec2e0-a016-42bd-85d9-fbb262998110"
-          },
-          {
             "qty": 2,
             "set": "5dn",
             "setName": "Fifth Dawn",
             "isFoil": false,
             "collectorNumber": "72",
             "scryfallId": "57670afe-cc40-44f5-b97c-a8f0377c710a"
+          },
+          {
+            "qty": 1,
+            "set": "p02",
+            "setName": "Portal Second Age",
+            "isFoil": false,
+            "collectorNumber": "108",
+            "scryfallId": "92bec2e0-a016-42bd-85d9-fbb262998110"
           }
         ]
       }
@@ -291198,19 +291258,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "roe",
-            "setName": "Rise of the Eldrazi",
-            "isFoil": false,
-            "collectorNumber": "156",
-            "scryfallId": "b2159a7d-e37a-4c43-a7b9-1e7179a7e43b"
-          },
-          {
-            "qty": 1,
             "set": "proe",
             "setName": "Rise of the Eldrazi Promos",
             "isFoil": true,
             "collectorNumber": "156★",
             "scryfallId": "72c0427d-4666-407d-b5f6-03836dff52ae"
+          },
+          {
+            "qty": 1,
+            "set": "roe",
+            "setName": "Rise of the Eldrazi",
+            "isFoil": false,
+            "collectorNumber": "156",
+            "scryfallId": "b2159a7d-e37a-4c43-a7b9-1e7179a7e43b"
           }
         ]
       }
@@ -291763,21 +291823,6 @@
         ]
       }
     },
-    "flashfires": {
-      "name": "Flashfires",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "por",
-            "setName": "Portal",
-            "isFoil": false,
-            "collectorNumber": "129",
-            "scryfallId": "a9e88867-6acb-43f8-806b-21480aaa1afc"
-          }
-        ]
-      }
-    },
     "flame javelin": {
       "name": "Flame Javelin",
       "owners": {
@@ -291789,21 +291834,6 @@
             "isFoil": false,
             "collectorNumber": "92",
             "scryfallId": "a567b570-81e4-4068-929c-9ce406fe7474"
-          }
-        ]
-      }
-    },
-    "flame burst": {
-      "name": "Flame Burst",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 4,
-            "set": "ody",
-            "setName": "Odyssey",
-            "isFoil": false,
-            "collectorNumber": "194",
-            "scryfallId": "64bbd438-7df2-4d7b-88ad-4531ebaf3931"
           }
         ]
       }
@@ -291872,21 +291902,6 @@
             "isFoil": true,
             "collectorNumber": "94★",
             "scryfallId": "9cf2cea6-0356-4036-9472-cf45ee225702"
-          }
-        ]
-      }
-    },
-    "falkenrath reaver": {
-      "name": "Falkenrath Reaver",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "emn",
-            "setName": "Eldritch Moon",
-            "isFoil": true,
-            "collectorNumber": "127",
-            "scryfallId": "cd2023b3-5999-44b1-a67f-3f2a76cb2d14"
           }
         ]
       }
@@ -291971,18 +291986,18 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "95",
-            "scryfallId": "bd0f0415-43af-4f5d-8999-853c5d42780d"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "95",
+            "scryfallId": "bd0f0415-43af-4f5d-8999-853c5d42780d"
+          },
+          {
+            "qty": 3,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "95",
             "scryfallId": "bd0f0415-43af-4f5d-8999-853c5d42780d"
           }
@@ -291994,7 +292009,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "ody",
             "setName": "Odyssey",
             "isFoil": false,
@@ -292072,7 +292087,7 @@
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "93",
             "scryfallId": "2462358b-52c8-49b2-8d97-d65a9188f8f7"
           },
@@ -292080,7 +292095,7 @@
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "93",
             "scryfallId": "2462358b-52c8-49b2-8d97-d65a9188f8f7"
           }
@@ -292358,21 +292373,6 @@
         ]
       }
     },
-    "chandra, pyromaster": {
-      "name": "Chandra, Pyromaster",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "m14",
-            "setName": "Magic 2014",
-            "isFoil": false,
-            "collectorNumber": "132",
-            "scryfallId": "bcb4f983-a4b4-46df-830d-ab3d892c93bb"
-          }
-        ]
-      }
-    },
     "cave-in": {
       "name": "Cave-In",
       "owners": {
@@ -292536,7 +292536,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "con",
             "setName": "Conflux",
             "isFoil": false,
@@ -292572,21 +292572,6 @@
             "isFoil": false,
             "collectorNumber": "157",
             "scryfallId": "d7c015a6-4d7d-421b-84fa-30bf070cff83"
-          }
-        ]
-      }
-    },
-    "bazaar trader": {
-      "name": "Bazaar Trader",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "wwk",
-            "setName": "Worldwake",
-            "isFoil": false,
-            "collectorNumber": "72",
-            "scryfallId": "9235ef13-a363-4cab-b69d-39093a621a5c"
           }
         ]
       }
@@ -292641,7 +292626,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
+            "qty": 2,
             "set": "mmq",
             "setName": "Mercadian Masques",
             "isFoil": false,
@@ -292715,21 +292700,6 @@
             "isFoil": false,
             "collectorNumber": "138",
             "scryfallId": "304a2e4c-da2c-43fb-b44d-9db55ff94f04"
-          }
-        ]
-      }
-    },
-    "akki underling": {
-      "name": "Akki Underling",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "sok",
-            "setName": "Saviors of Kamigawa",
-            "isFoil": true,
-            "collectorNumber": "93",
-            "scryfallId": "106382db-56aa-4061-9d1e-17821937f1de"
           }
         ]
       }
@@ -294260,21 +294230,6 @@
             "isFoil": false,
             "collectorNumber": "191",
             "scryfallId": "71143665-012f-4723-a58b-d5cfdbe82e8f"
-          }
-        ]
-      }
-    },
-    "natural affinity": {
-      "name": "Natural Affinity",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "mmq",
-            "setName": "Mercadian Masques",
-            "isFoil": false,
-            "collectorNumber": "260",
-            "scryfallId": "69c6f647-f71b-4f61-9b16-774884ed52e2"
           }
         ]
       }
@@ -295885,7 +295840,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
@@ -296241,21 +296196,6 @@
         ]
       }
     },
-    "reclamation": {
-      "name": "Reclamation",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "ice",
-            "setName": "Ice Age",
-            "isFoil": false,
-            "collectorNumber": "300",
-            "scryfallId": "ca335f4f-d345-4eb9-9bc6-74595c501078"
-          }
-        ]
-      }
-    },
     "reckless assault": {
       "name": "Reckless Assault",
       "owners": {
@@ -296276,7 +296216,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 4,
+            "qty": 3,
             "set": "arb",
             "setName": "Alara Reborn",
             "isFoil": false,
@@ -296515,21 +296455,6 @@
             "isFoil": false,
             "collectorNumber": "234",
             "scryfallId": "8893842f-aa3f-45f6-8139-ca775d33792b"
-          }
-        ]
-      }
-    },
-    "overgrown estate": {
-      "name": "Overgrown Estate",
-      "owners": {
-        "Bruno (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "apc",
-            "setName": "Apocalypse",
-            "isFoil": false,
-            "collectorNumber": "113",
-            "scryfallId": "c1c48c58-3532-4022-9eec-1a870385cbf3"
           }
         ]
       }
@@ -297081,20 +297006,20 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 6,
-            "set": "shm",
-            "setName": "Shadowmoor",
-            "isFoil": false,
-            "collectorNumber": "205",
-            "scryfallId": "13454f69-1458-4c03-ab02-bd697a32eb17"
-          },
-          {
             "qty": 1,
             "set": "cmd",
             "setName": "Commander 2011",
             "isFoil": false,
             "collectorNumber": "199",
             "scryfallId": "02e7f54e-268d-4390-b9d7-3a815f1048b5"
+          },
+          {
+            "qty": 6,
+            "set": "shm",
+            "setName": "Shadowmoor",
+            "isFoil": false,
+            "collectorNumber": "205",
+            "scryfallId": "13454f69-1458-4c03-ab02-bd697a32eb17"
           }
         ]
       }
@@ -297359,18 +297284,18 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "148",
-            "scryfallId": "7b2d2a7f-88e0-45a9-8579-a6736bcd66eb"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "148",
+            "scryfallId": "7b2d2a7f-88e0-45a9-8579-a6736bcd66eb"
+          },
+          {
+            "qty": 3,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "148",
             "scryfallId": "7b2d2a7f-88e0-45a9-8579-a6736bcd66eb"
           }
@@ -297804,18 +297729,18 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "3",
-            "scryfallId": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "3",
+            "scryfallId": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
+          },
+          {
+            "qty": 2,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "3",
             "scryfallId": "0b4b1c59-bcec-4779-9e27-0e6f9feb4e11"
           }
@@ -297970,20 +297895,20 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "5ed",
-            "setName": "Fifth Edition",
-            "isFoil": false,
-            "collectorNumber": "402",
-            "scryfallId": "885c72d8-cee1-4a67-a394-b7dfe89bbd2e"
-          },
-          {
             "qty": 3,
             "set": "6ed",
             "setName": "Classic Sixth Edition",
             "isFoil": false,
             "collectorNumber": "289",
             "scryfallId": "fa3aa493-3801-400e-965e-e518c38eb770"
+          },
+          {
+            "qty": 1,
+            "set": "5ed",
+            "setName": "Fifth Edition",
+            "isFoil": false,
+            "collectorNumber": "402",
+            "scryfallId": "885c72d8-cee1-4a67-a394-b7dfe89bbd2e"
           }
         ]
       }
@@ -297993,18 +297918,18 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": true,
-            "collectorNumber": "171",
-            "scryfallId": "ab181190-d53d-4972-8cd5-8e54b45f2276"
-          },
-          {
             "qty": 3,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
+            "collectorNumber": "171",
+            "scryfallId": "ab181190-d53d-4972-8cd5-8e54b45f2276"
+          },
+          {
+            "qty": 1,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": true,
             "collectorNumber": "171",
             "scryfallId": "ab181190-d53d-4972-8cd5-8e54b45f2276"
           }
@@ -298121,18 +298046,18 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "pls",
-            "setName": "Planeshift",
-            "isFoil": false,
-            "collectorNumber": "135",
-            "scryfallId": "324bc757-9942-4862-b691-5af42e07f682"
-          },
-          {
             "qty": 1,
             "set": "pls",
             "setName": "Planeshift",
             "isFoil": true,
+            "collectorNumber": "135",
+            "scryfallId": "324bc757-9942-4862-b691-5af42e07f682"
+          },
+          {
+            "qty": 3,
+            "set": "pls",
+            "setName": "Planeshift",
+            "isFoil": false,
             "collectorNumber": "135",
             "scryfallId": "324bc757-9942-4862-b691-5af42e07f682"
           }
@@ -298858,19 +298783,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "ice",
-            "setName": "Ice Age",
-            "isFoil": false,
-            "collectorNumber": "324",
-            "scryfallId": "47ac44d0-8090-4e7b-ac47-c567294f185e"
-          },
-          {
-            "qty": 1,
             "set": "9ed",
             "setName": "Ninth Edition",
             "isFoil": false,
             "collectorNumber": "301",
             "scryfallId": "2ede9d6b-3c7c-4a5f-a09b-80ec471692b6"
+          },
+          {
+            "qty": 1,
+            "set": "ice",
+            "setName": "Ice Age",
+            "isFoil": false,
+            "collectorNumber": "324",
+            "scryfallId": "47ac44d0-8090-4e7b-ac47-c567294f185e"
           }
         ]
       }
@@ -298903,6 +298828,14 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
+            "qty": 2,
+            "set": "6ed",
+            "setName": "Classic Sixth Edition",
+            "isFoil": false,
+            "collectorNumber": "294",
+            "scryfallId": "a0489c2d-bcf9-4179-b07a-781c6ac07980"
+          },
+          {
             "qty": 1,
             "set": "5ed",
             "setName": "Fifth Edition",
@@ -298917,14 +298850,6 @@
             "isFoil": false,
             "collectorNumber": "242",
             "scryfallId": "dbf531e2-9a4f-4e8b-836e-065c49f58a31"
-          },
-          {
-            "qty": 2,
-            "set": "6ed",
-            "setName": "Classic Sixth Edition",
-            "isFoil": false,
-            "collectorNumber": "294",
-            "scryfallId": "a0489c2d-bcf9-4179-b07a-781c6ac07980"
           }
         ]
       }
@@ -299336,7 +299261,7 @@
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "248",
             "scryfallId": "ee1e0a96-af80-444e-a456-5b256cf60625"
           },
@@ -299344,7 +299269,7 @@
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "248",
             "scryfallId": "ee1e0a96-af80-444e-a456-5b256cf60625"
           }
@@ -299836,7 +299761,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "pcy",
             "setName": "Prophecy",
             "isFoil": false,
@@ -299896,7 +299821,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
+            "qty": 2,
             "set": "ody",
             "setName": "Odyssey",
             "isFoil": false,
@@ -300009,7 +299934,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "6ed",
             "setName": "Classic Sixth Edition",
             "isFoil": false,
@@ -300280,7 +300205,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
+            "qty": 2,
             "set": "ody",
             "setName": "Odyssey",
             "isFoil": false,

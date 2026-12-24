@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-23T13:04:56.290Z",
+  "lastUpdated": "2026-12-24T13:12:44.380Z",
   "owners": [
     {
       "name": "Fausto",
       "hasPhone": true,
-      "cardCount": 3497
+      "cardCount": 3496
     },
     {
       "name": "Nacho",
@@ -84,7 +84,7 @@
     {
       "name": "Bruno (Sta Fe)",
       "hasPhone": true,
-      "cardCount": 3093
+      "cardCount": 3090
     }
   ],
   "cards": {
@@ -384,20 +384,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 3,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "127",
-            "scryfallId": "9160dde8-cd77-4967-a5f3-a676376c58f7"
-          },
-          {
             "qty": 4,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "124",
             "scryfallId": "20234668-53ce-4cc8-892f-30ee3ecfc34c"
+          },
+          {
+            "qty": 3,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "127",
+            "scryfallId": "9160dde8-cd77-4967-a5f3-a676376c58f7"
           },
           {
             "qty": 1,
@@ -1277,6 +1277,14 @@
       "owners": {
         "Fausto": [
           {
+            "qty": 2,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "44",
+            "scryfallId": "a27efec0-40c4-48bc-a21a-3af28a6529b5"
+          },
+          {
             "qty": 1,
             "set": "m20",
             "setName": "Core Set 2020",
@@ -1291,14 +1299,6 @@
             "isFoil": false,
             "collectorNumber": "7",
             "scryfallId": "d8ecd6f4-d48f-4427-9ca4-bf414283a583"
-          },
-          {
-            "qty": 2,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "44",
-            "scryfallId": "a27efec0-40c4-48bc-a21a-3af28a6529b5"
           }
         ],
         "Nacho": [
@@ -4997,8 +4997,8 @@
             "set": "rna",
             "setName": "Ravnica Allegiance",
             "isFoil": false,
-            "collectorNumber": "244",
-            "scryfallId": "e52013ba-9b17-497b-a844-1e7eb5607019"
+            "collectorNumber": "243",
+            "scryfallId": "93cf5412-c711-41b4-ab3b-7788a0a22228"
           }
         ],
         "Nacho": [
@@ -5055,6 +5055,14 @@
             "scryfallId": "93cf5412-c711-41b4-ab3b-7788a0a22228"
           },
           {
+            "qty": 1,
+            "set": "mm3",
+            "setName": "Modern Masters 2017",
+            "isFoil": false,
+            "collectorNumber": "230",
+            "scryfallId": "27addb51-f447-458a-8b3d-89de0a4c542a"
+          },
+          {
             "qty": 5,
             "set": "rtr",
             "setName": "Return to Ravnica",
@@ -5069,14 +5077,6 @@
             "isFoil": false,
             "collectorNumber": "146",
             "scryfallId": "65bbe27d-c92a-4c65-a997-b21536d7667e"
-          },
-          {
-            "qty": 1,
-            "set": "mm3",
-            "setName": "Modern Masters 2017",
-            "isFoil": false,
-            "collectorNumber": "230",
-            "scryfallId": "27addb51-f447-458a-8b3d-89de0a4c542a"
           }
         ]
       }
@@ -8281,18 +8281,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "neo",
-            "setName": "Kamigawa: Neon Dynasty",
-            "isFoil": false,
-            "collectorNumber": "265",
-            "scryfallId": "d290ec6b-15a6-49e8-abd2-b8c4d0f556eb"
-          },
-          {
             "qty": 2,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
+            "collectorNumber": "243",
+            "scryfallId": "31514c67-4c55-4f28-9872-08e4d9bc6505"
+          },
+          {
+            "qty": 1,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": true,
             "collectorNumber": "243",
             "scryfallId": "31514c67-4c55-4f28-9872-08e4d9bc6505"
           },
@@ -8306,11 +8306,11 @@
           },
           {
             "qty": 1,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": true,
-            "collectorNumber": "243",
-            "scryfallId": "31514c67-4c55-4f28-9872-08e4d9bc6505"
+            "set": "neo",
+            "setName": "Kamigawa: Neon Dynasty",
+            "isFoil": false,
+            "collectorNumber": "265",
+            "scryfallId": "d290ec6b-15a6-49e8-abd2-b8c4d0f556eb"
           }
         ],
         "Nacho": [
@@ -9351,19 +9351,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "rav",
-            "setName": "Ravnica: City of Guilds",
-            "isFoil": false,
-            "collectorNumber": "275",
-            "scryfallId": "7dfe3f03-078f-44fb-89cd-efa3ebfaf637"
-          },
-          {
-            "qty": 1,
             "set": "ima",
             "setName": "Iconic Masters",
             "isFoil": false,
             "collectorNumber": "233",
             "scryfallId": "4c7a4cfa-e306-4024-8ece-8bf2c1d0cce8"
+          },
+          {
+            "qty": 1,
+            "set": "rav",
+            "setName": "Ravnica: City of Guilds",
+            "isFoil": false,
+            "collectorNumber": "275",
+            "scryfallId": "7dfe3f03-078f-44fb-89cd-efa3ebfaf637"
           }
         ],
         "Nacho": [
@@ -11066,19 +11066,19 @@
         "Fausto": [
           {
             "qty": 1,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "48",
+            "scryfallId": "9cff3fae-e072-4068-a1de-27de3d89c532"
+          },
+          {
+            "qty": 1,
             "set": "m11",
             "setName": "Magic 2011",
             "isFoil": false,
             "collectorNumber": "48",
             "scryfallId": "6a6932af-c7e7-49e9-963e-97e680a53da5"
-          },
-          {
-            "qty": 1,
-            "set": "zen",
-            "setName": "Zendikar",
-            "isFoil": false,
-            "collectorNumber": "44",
-            "scryfallId": "9e557f54-3d9d-4610-a0d0-5874feacc76e"
           },
           {
             "qty": 1,
@@ -11090,19 +11090,19 @@
           },
           {
             "qty": 1,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "48",
-            "scryfallId": "9cff3fae-e072-4068-a1de-27de3d89c532"
-          },
-          {
-            "qty": 1,
             "set": "xln",
             "setName": "Ixalan",
             "isFoil": false,
             "collectorNumber": "47",
             "scryfallId": "cf6e5ad6-ffe2-4588-b357-c415c33fbc11"
+          },
+          {
+            "qty": 1,
+            "set": "zen",
+            "setName": "Zendikar",
+            "isFoil": false,
+            "collectorNumber": "44",
+            "scryfallId": "9e557f54-3d9d-4610-a0d0-5874feacc76e"
           }
         ],
         "Nacho": [
@@ -13062,20 +13062,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "89",
-            "scryfallId": "3867704d-d2ef-4185-b53d-84eba6a6776f"
-          },
-          {
             "qty": 2,
             "set": "grn",
             "setName": "Guilds of Ravnica",
             "isFoil": false,
             "collectorNumber": "65",
             "scryfallId": "afebf1a5-eb9a-48c6-a26a-55b75408992b"
+          },
+          {
+            "qty": 1,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "89",
+            "scryfallId": "3867704d-d2ef-4185-b53d-84eba6a6776f"
           }
         ],
         "Nacho": [
@@ -13840,18 +13840,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": true,
-            "collectorNumber": "54",
-            "scryfallId": "e2111753-a930-403f-9d94-a86dfcb069da"
-          },
-          {
             "qty": 3,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
+            "collectorNumber": "54",
+            "scryfallId": "e2111753-a930-403f-9d94-a86dfcb069da"
+          },
+          {
+            "qty": 1,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": true,
             "collectorNumber": "54",
             "scryfallId": "e2111753-a930-403f-9d94-a86dfcb069da"
           }
@@ -14225,18 +14225,18 @@
             "scryfallId": "76ac5b70-47db-4cdb-91e7-e5c18c42e516"
           },
           {
-            "qty": 2,
-            "set": "rix",
-            "setName": "Rivals of Ixalan",
-            "isFoil": false,
-            "collectorNumber": "125",
-            "scryfallId": "d28056c7-c58d-4986-a45c-c9e55aed23a1"
-          },
-          {
             "qty": 1,
             "set": "rix",
             "setName": "Rivals of Ixalan",
             "isFoil": true,
+            "collectorNumber": "125",
+            "scryfallId": "d28056c7-c58d-4986-a45c-c9e55aed23a1"
+          },
+          {
+            "qty": 2,
+            "set": "rix",
+            "setName": "Rivals of Ixalan",
+            "isFoil": false,
             "collectorNumber": "125",
             "scryfallId": "d28056c7-c58d-4986-a45c-c9e55aed23a1"
           }
@@ -15148,19 +15148,19 @@
         "Fausto": [
           {
             "qty": 2,
-            "set": "emn",
-            "setName": "Eldritch Moon",
-            "isFoil": false,
-            "collectorNumber": "53",
-            "scryfallId": "e17cf756-ec41-4934-8906-4276277c1470"
-          },
-          {
-            "qty": 2,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "55",
             "scryfallId": "b8a68347-c0ef-46ff-9705-6d82d004d32c"
+          },
+          {
+            "qty": 2,
+            "set": "emn",
+            "setName": "Eldritch Moon",
+            "isFoil": false,
+            "collectorNumber": "53",
+            "scryfallId": "e17cf756-ec41-4934-8906-4276277c1470"
           }
         ],
         "Nacho": [
@@ -15564,7 +15564,7 @@
             "qty": 1,
             "set": "hou",
             "setName": "Hour of Devastation",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "32",
             "scryfallId": "de1c0ef3-b32c-403a-93cb-29cf05795711"
           },
@@ -15572,7 +15572,7 @@
             "qty": 1,
             "set": "hou",
             "setName": "Hour of Devastation",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "32",
             "scryfallId": "de1c0ef3-b32c-403a-93cb-29cf05795711"
           }
@@ -15604,18 +15604,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 3,
-            "set": "aer",
-            "setName": "Aether Revolt",
-            "isFoil": false,
-            "collectorNumber": "13",
-            "scryfallId": "c2d6f334-0040-42b1-9c72-362e4dcaa65e"
-          },
-          {
             "qty": 1,
             "set": "aer",
             "setName": "Aether Revolt",
             "isFoil": true,
+            "collectorNumber": "13",
+            "scryfallId": "c2d6f334-0040-42b1-9c72-362e4dcaa65e"
+          },
+          {
+            "qty": 3,
+            "set": "aer",
+            "setName": "Aether Revolt",
+            "isFoil": false,
             "collectorNumber": "13",
             "scryfallId": "c2d6f334-0040-42b1-9c72-362e4dcaa65e"
           }
@@ -17755,19 +17755,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "grn",
-            "setName": "Guilds of Ravnica",
-            "isFoil": false,
-            "collectorNumber": "67",
-            "scryfallId": "a1a81554-50d4-4fe0-bf0d-5304f215d19e"
-          },
-          {
-            "qty": 1,
             "set": "isd",
             "setName": "Innistrad",
             "isFoil": false,
             "collectorNumber": "96",
             "scryfallId": "7933987e-7b8c-4d5a-804a-708d6bb6d231"
+          },
+          {
+            "qty": 1,
+            "set": "grn",
+            "setName": "Guilds of Ravnica",
+            "isFoil": false,
+            "collectorNumber": "67",
+            "scryfallId": "a1a81554-50d4-4fe0-bf0d-5304f215d19e"
           }
         ],
         "Nacho": [
@@ -18540,6 +18540,14 @@
       "owners": {
         "Fausto": [
           {
+            "qty": 3,
+            "set": "zen",
+            "setName": "Zendikar",
+            "isFoil": false,
+            "collectorNumber": "121",
+            "scryfallId": "6c0df49a-b60b-4987-aa99-36791a30f453"
+          },
+          {
             "qty": 1,
             "set": "xln",
             "setName": "Ixalan",
@@ -18562,14 +18570,6 @@
             "isFoil": false,
             "collectorNumber": "136",
             "scryfallId": "7827a7f9-132e-40aa-b881-423440a273bd"
-          },
-          {
-            "qty": 3,
-            "set": "zen",
-            "setName": "Zendikar",
-            "isFoil": false,
-            "collectorNumber": "121",
-            "scryfallId": "6c0df49a-b60b-4987-aa99-36791a30f453"
           }
         ],
         "Nacho": [
@@ -19566,8 +19566,8 @@
             "set": "afr",
             "setName": "Adventures in the Forgotten Realms",
             "isFoil": false,
-            "collectorNumber": "179",
-            "scryfallId": "4ab4769d-31ba-40d3-9375-494b93f01183"
+            "collectorNumber": "325",
+            "scryfallId": "7669e373-0173-43db-8b86-abc319c9e8fc"
           }
         ],
         "Nacho": [
@@ -19769,19 +19769,19 @@
         "Fausto": [
           {
             "qty": 2,
-            "set": "grn",
-            "setName": "Guilds of Ravnica",
-            "isFoil": false,
-            "collectorNumber": "37",
-            "scryfallId": "0193dfa3-8409-44be-b4be-6c3cad42d4a4"
-          },
-          {
-            "qty": 2,
             "set": "tsr",
             "setName": "Time Spiral Remastered",
             "isFoil": false,
             "collectorNumber": "307",
             "scryfallId": "f83fbd7f-1757-4dcf-9972-0c8f71843f03"
+          },
+          {
+            "qty": 2,
+            "set": "grn",
+            "setName": "Guilds of Ravnica",
+            "isFoil": false,
+            "collectorNumber": "37",
+            "scryfallId": "0193dfa3-8409-44be-b4be-6c3cad42d4a4"
           }
         ],
         "Nacho": [
@@ -19859,20 +19859,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 2,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "14",
-            "scryfallId": "1b6a2b01-da95-46fa-8673-30ffdfdee0a5"
-          },
-          {
             "qty": 1,
             "set": "mir",
             "setName": "Mirage",
             "isFoil": false,
             "collectorNumber": "10",
             "scryfallId": "71e27cbc-d986-437a-9195-6f5e065a49a2"
+          },
+          {
+            "qty": 2,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "14",
+            "scryfallId": "1b6a2b01-da95-46fa-8673-30ffdfdee0a5"
           },
           {
             "qty": 1,
@@ -20815,20 +20815,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "vow",
-            "setName": "Innistrad: Crimson Vow",
-            "isFoil": false,
-            "collectorNumber": "106",
-            "scryfallId": "f7c0cf16-81ea-45e3-99cc-4424d59bb44b"
-          },
-          {
             "qty": 2,
             "set": "m19",
             "setName": "Core Set 2019",
             "isFoil": false,
             "collectorNumber": "93",
             "scryfallId": "a1f70ee8-7e59-43d6-a7b2-29cb5cd1d8b3"
+          },
+          {
+            "qty": 1,
+            "set": "vow",
+            "setName": "Innistrad: Crimson Vow",
+            "isFoil": false,
+            "collectorNumber": "106",
+            "scryfallId": "f7c0cf16-81ea-45e3-99cc-4424d59bb44b"
           }
         ],
         "Nacho": [
@@ -22041,20 +22041,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 3,
-            "set": "dka",
-            "setName": "Dark Ascension",
-            "isFoil": false,
-            "collectorNumber": "36",
-            "scryfallId": "b715da2e-c816-4c14-8522-811c97c66fed"
-          },
-          {
             "qty": 1,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "57",
             "scryfallId": "d3c81fda-c23d-437c-85f0-62d7b492ea32"
+          },
+          {
+            "qty": 3,
+            "set": "dka",
+            "setName": "Dark Ascension",
+            "isFoil": false,
+            "collectorNumber": "36",
+            "scryfallId": "b715da2e-c816-4c14-8522-811c97c66fed"
           }
         ],
         "Rodrigo Deganutti": [
@@ -22388,7 +22388,7 @@
             "qty": 1,
             "set": "eld",
             "setName": "Throne of Eldraine",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "243",
             "scryfallId": "5c83074d-0c9b-4b58-94ca-d75240485579"
           },
@@ -22396,7 +22396,7 @@
             "qty": 1,
             "set": "eld",
             "setName": "Throne of Eldraine",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "243",
             "scryfallId": "5c83074d-0c9b-4b58-94ca-d75240485579"
           }
@@ -24090,31 +24090,6 @@
         ]
       }
     },
-    "esior, wardwing familiar": {
-      "name": "Esior, Wardwing Familiar",
-      "owners": {
-        "Fausto": [
-          {
-            "qty": 1,
-            "set": "cmr",
-            "setName": "Commander Legends",
-            "isFoil": false,
-            "collectorNumber": "67",
-            "scryfallId": "86958821-76eb-43a5-974b-7c945e826a66"
-          }
-        ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "cmr",
-            "setName": "Commander Legends",
-            "isFoil": false,
-            "collectorNumber": "67",
-            "scryfallId": "86958821-76eb-43a5-974b-7c945e826a66"
-          }
-        ]
-      }
-    },
     "essence capture": {
       "name": "Essence Capture",
       "owners": {
@@ -24209,19 +24184,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": false,
-            "collectorNumber": "47",
-            "scryfallId": "32840097-0531-4c43-b6a8-e76c17420b04"
-          },
-          {
-            "qty": 1,
             "set": "m10",
             "setName": "Magic 2010",
             "isFoil": false,
             "collectorNumber": "51",
             "scryfallId": "c231101e-6620-46fc-a0ad-a53291d12dc2"
+          },
+          {
+            "qty": 1,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": false,
+            "collectorNumber": "47",
+            "scryfallId": "32840097-0531-4c43-b6a8-e76c17420b04"
           }
         ],
         "Nacho": [
@@ -27900,8 +27875,8 @@
             "set": "eld",
             "setName": "Throne of Eldraine",
             "isFoil": false,
-            "collectorNumber": "155",
-            "scryfallId": "06bd1ad2-fb5d-4aef-87d1-13a341c686fa"
+            "collectorNumber": "297",
+            "scryfallId": "489ae8ac-8329-49f0-a301-875f7ba37c97"
           }
         ],
         "Nacho": [
@@ -28029,6 +28004,14 @@
       "owners": {
         "Fausto": [
           {
+            "qty": 2,
+            "set": "akh",
+            "setName": "Amonkhet",
+            "isFoil": false,
+            "collectorNumber": "132",
+            "scryfallId": "f02363a7-4455-4571-bfff-4ce94c7c1e3b"
+          },
+          {
             "qty": 1,
             "set": "otp",
             "setName": "Breaking News",
@@ -28043,14 +28026,6 @@
             "isFoil": false,
             "collectorNumber": "126",
             "scryfallId": "cb28fe03-8269-41de-b766-42c3421aeaef"
-          },
-          {
-            "qty": 2,
-            "set": "akh",
-            "setName": "Amonkhet",
-            "isFoil": false,
-            "collectorNumber": "132",
-            "scryfallId": "f02363a7-4455-4571-bfff-4ce94c7c1e3b"
           }
         ],
         "Nacho": [
@@ -28102,19 +28077,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "akh",
-            "setName": "Amonkhet",
-            "isFoil": false,
-            "collectorNumber": "132",
-            "scryfallId": "f02363a7-4455-4571-bfff-4ce94c7c1e3b"
-          },
-          {
-            "qty": 1,
             "set": "sth",
             "setName": "Stronghold",
             "isFoil": false,
             "collectorNumber": "82",
             "scryfallId": "6b144452-2e91-4e46-abe9-ed76b39f8314"
+          },
+          {
+            "qty": 1,
+            "set": "akh",
+            "setName": "Amonkhet",
+            "isFoil": false,
+            "collectorNumber": "132",
+            "scryfallId": "f02363a7-4455-4571-bfff-4ce94c7c1e3b"
           },
           {
             "qty": 4,
@@ -29995,18 +29970,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 2,
-            "set": "grn",
-            "setName": "Guilds of Ravnica",
-            "isFoil": false,
-            "collectorNumber": "172",
-            "scryfallId": "2bd957a1-a354-48e9-80ad-66e49aa845fc"
-          },
-          {
             "qty": 1,
             "set": "grn",
             "setName": "Guilds of Ravnica",
             "isFoil": true,
+            "collectorNumber": "172",
+            "scryfallId": "2bd957a1-a354-48e9-80ad-66e49aa845fc"
+          },
+          {
+            "qty": 2,
+            "set": "grn",
+            "setName": "Guilds of Ravnica",
+            "isFoil": false,
             "collectorNumber": "172",
             "scryfallId": "2bd957a1-a354-48e9-80ad-66e49aa845fc"
           }
@@ -30180,20 +30155,20 @@
             "scryfallId": "81d69cf2-8643-4926-857e-febbd54d870f"
           },
           {
-            "qty": 4,
-            "set": "grn",
-            "setName": "Guilds of Ravnica",
-            "isFoil": false,
-            "collectorNumber": "247",
-            "scryfallId": "7d3d5162-126d-4430-9884-8e79afa974c2"
-          },
-          {
             "qty": 1,
             "set": "rna",
             "setName": "Ravnica Allegiance",
             "isFoil": false,
             "collectorNumber": "247",
             "scryfallId": "3433a2c2-d252-4cd8-97e8-389875b2cda0"
+          },
+          {
+            "qty": 4,
+            "set": "grn",
+            "setName": "Guilds of Ravnica",
+            "isFoil": false,
+            "collectorNumber": "247",
+            "scryfallId": "7d3d5162-126d-4430-9884-8e79afa974c2"
           }
         ],
         "Nacho": [
@@ -30769,19 +30744,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "war",
-            "setName": "War of the Spark",
-            "isFoil": false,
-            "collectorNumber": "162",
-            "scryfallId": "06ec9e8b-4bd8-4caf-a559-6514b7ab4ca4"
-          },
-          {
-            "qty": 1,
             "set": "a25",
             "setName": "Masters 25",
             "isFoil": false,
             "collectorNumber": "172",
             "scryfallId": "6b712e6e-eb48-4a71-b95d-ce343966b236"
+          },
+          {
+            "qty": 1,
+            "set": "war",
+            "setName": "War of the Spark",
+            "isFoil": false,
+            "collectorNumber": "162",
+            "scryfallId": "06ec9e8b-4bd8-4caf-a559-6514b7ab4ca4"
           }
         ],
         "Nacho": [
@@ -31043,19 +31018,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "m13",
-            "setName": "Magic 2013",
-            "isFoil": false,
-            "collectorNumber": "94",
-            "scryfallId": "4097d5dc-46d3-4054-818f-a4ad8d7effe2"
-          },
-          {
-            "qty": 1,
             "set": "zen",
             "setName": "Zendikar",
             "isFoil": false,
             "collectorNumber": "90",
             "scryfallId": "c27221df-ec7a-4c51-b3a8-34b65b236b49"
+          },
+          {
+            "qty": 1,
+            "set": "m13",
+            "setName": "Magic 2013",
+            "isFoil": false,
+            "collectorNumber": "94",
+            "scryfallId": "4097d5dc-46d3-4054-818f-a4ad8d7effe2"
           }
         ],
         "Nacho": [
@@ -32722,18 +32697,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 5,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "183",
-            "scryfallId": "d76df9d0-56cf-4351-a5e8-e6ae6fc791d1"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "183",
+            "scryfallId": "d76df9d0-56cf-4351-a5e8-e6ae6fc791d1"
+          },
+          {
+            "qty": 5,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "183",
             "scryfallId": "d76df9d0-56cf-4351-a5e8-e6ae6fc791d1"
           }
@@ -32891,20 +32866,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "rtr",
-            "setName": "Return to Ravnica",
-            "isFoil": false,
-            "collectorNumber": "239",
-            "scryfallId": "8fe2fd1a-f7d3-48b4-bad8-be5ee45d6121"
-          },
-          {
             "qty": 2,
             "set": "dgm",
             "setName": "Dragon's Maze",
             "isFoil": false,
             "collectorNumber": "149",
             "scryfallId": "0248cc88-e95c-4667-82a2-40e881acabc2"
+          },
+          {
+            "qty": 3,
+            "set": "rtr",
+            "setName": "Return to Ravnica",
+            "isFoil": false,
+            "collectorNumber": "239",
+            "scryfallId": "8fe2fd1a-f7d3-48b4-bad8-be5ee45d6121"
           }
         ]
       }
@@ -33407,14 +33382,6 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "103",
-            "scryfallId": "0fb714a0-e61b-4ccf-8de6-3a6bf87c8315"
-          },
-          {
-            "qty": 1,
             "set": "m19",
             "setName": "Core Set 2019",
             "isFoil": false,
@@ -33426,6 +33393,14 @@
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": true,
+            "collectorNumber": "103",
+            "scryfallId": "0fb714a0-e61b-4ccf-8de6-3a6bf87c8315"
+          },
+          {
+            "qty": 1,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
             "collectorNumber": "103",
             "scryfallId": "0fb714a0-e61b-4ccf-8de6-3a6bf87c8315"
           }
@@ -33817,20 +33792,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 3,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "174",
-            "scryfallId": "e9a1a70d-c146-453e-84c4-71cae4e0afaa"
-          },
-          {
             "qty": 1,
             "set": "m19",
             "setName": "Core Set 2019",
             "isFoil": false,
             "collectorNumber": "187",
             "scryfallId": "2eebdd18-6930-42e0-b589-fe15820db6e1"
+          },
+          {
+            "qty": 3,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "174",
+            "scryfallId": "e9a1a70d-c146-453e-84c4-71cae4e0afaa"
           }
         ],
         "Nacho": [
@@ -33888,20 +33863,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 3,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "20",
-            "scryfallId": "5c32c4f2-4fa5-4874-8413-eac822121a0b"
-          },
-          {
             "qty": 1,
             "set": "a25",
             "setName": "Masters 25",
             "isFoil": false,
             "collectorNumber": "17",
             "scryfallId": "0e6cb8ea-0dbf-45f8-b1e9-bd219de3fb69"
+          },
+          {
+            "qty": 3,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "20",
+            "scryfallId": "5c32c4f2-4fa5-4874-8413-eac822121a0b"
           }
         ],
         "Nacho": [
@@ -34348,8 +34323,8 @@
             "set": "rna",
             "setName": "Ravnica Allegiance",
             "isFoil": false,
-            "collectorNumber": "250",
-            "scryfallId": "8fffd445-de4f-45de-95b9-6e0855926a6a"
+            "collectorNumber": "249",
+            "scryfallId": "33d10573-1695-4a73-b92d-d478572b85ec"
           }
         ],
         "Nacho": [
@@ -34826,20 +34801,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "305",
-            "scryfallId": "f766418a-eb1d-4536-ae51-7f3e8969bb78"
-          },
-          {
             "qty": 2,
             "set": "rna",
             "setName": "Ravnica Allegiance",
             "isFoil": false,
             "collectorNumber": "10",
             "scryfallId": "5ba5f096-c6ea-4db6-966b-617e3454813f"
+          },
+          {
+            "qty": 1,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "305",
+            "scryfallId": "f766418a-eb1d-4536-ae51-7f3e8969bb78"
           }
         ]
       }
@@ -35053,19 +35028,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "m11",
-            "setName": "Magic 2011",
-            "isFoil": false,
-            "collectorNumber": "56",
-            "scryfallId": "aa10b43f-eb63-4999-92a0-56826031b686"
-          },
-          {
-            "qty": 1,
             "set": "m13",
             "setName": "Magic 2013",
             "isFoil": false,
             "collectorNumber": "53",
             "scryfallId": "af0f7357-08b0-403e-8913-8965662a905e"
+          },
+          {
+            "qty": 1,
+            "set": "m11",
+            "setName": "Magic 2011",
+            "isFoil": false,
+            "collectorNumber": "56",
+            "scryfallId": "aa10b43f-eb63-4999-92a0-56826031b686"
           }
         ],
         "Nacho": [
@@ -36711,19 +36686,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "xln",
-            "setName": "Ixalan",
-            "isFoil": false,
-            "collectorNumber": "148",
-            "scryfallId": "519c5660-4daf-4404-b808-66d1c840ab70"
-          },
-          {
-            "qty": 1,
             "set": "kld",
             "setName": "Kaladesh",
             "isFoil": true,
             "collectorNumber": "118",
             "scryfallId": "0e925954-faa3-4d16-8442-e34af1f85fb6"
+          },
+          {
+            "qty": 1,
+            "set": "xln",
+            "setName": "Ixalan",
+            "isFoil": false,
+            "collectorNumber": "148",
+            "scryfallId": "519c5660-4daf-4404-b808-66d1c840ab70"
           }
         ],
         "Nacho": [
@@ -38298,20 +38273,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": false,
-            "collectorNumber": "19",
-            "scryfallId": "d02bbb43-62ce-4310-a911-6b83798551e2"
-          },
-          {
             "qty": 3,
             "set": "akh",
             "setName": "Amonkhet",
             "isFoil": false,
             "collectorNumber": "18",
             "scryfallId": "1361dc08-ea7a-4cdd-a2ac-7743639c51a5"
+          },
+          {
+            "qty": 1,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": false,
+            "collectorNumber": "19",
+            "scryfallId": "d02bbb43-62ce-4310-a911-6b83798551e2"
           }
         ],
         "Nacho": [
@@ -38390,19 +38365,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "fut",
-            "setName": "Future Sight",
-            "isFoil": false,
-            "collectorNumber": "145",
-            "scryfallId": "3c5136f8-1616-4463-8aa7-122cde6dcddb"
-          },
-          {
-            "qty": 1,
             "set": "tsr",
             "setName": "Time Spiral Remastered",
             "isFoil": false,
             "collectorNumber": "211",
             "scryfallId": "f189aaf0-474a-4701-9bda-e67dc057e347"
+          },
+          {
+            "qty": 1,
+            "set": "fut",
+            "setName": "Future Sight",
+            "isFoil": false,
+            "collectorNumber": "145",
+            "scryfallId": "3c5136f8-1616-4463-8aa7-122cde6dcddb"
           }
         ],
         "Rodrigo Deganutti": [
@@ -38761,19 +38736,19 @@
         "Fausto": [
           {
             "qty": 2,
-            "set": "vis",
-            "setName": "Visions",
-            "isFoil": false,
-            "collectorNumber": "9",
-            "scryfallId": "0350470b-feea-4e15-bdf0-850b71dbeea6"
-          },
-          {
-            "qty": 2,
             "set": "m11",
             "setName": "Magic 2011",
             "isFoil": false,
             "collectorNumber": "18",
             "scryfallId": "c12ec710-23f4-4ce6-90e1-272981a20c3d"
+          },
+          {
+            "qty": 2,
+            "set": "vis",
+            "setName": "Visions",
+            "isFoil": false,
+            "collectorNumber": "9",
+            "scryfallId": "0350470b-feea-4e15-bdf0-850b71dbeea6"
           }
         ],
         "Ruso": [
@@ -38956,20 +38931,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 2,
-            "set": "thb",
-            "setName": "Theros Beyond Death",
-            "isFoil": false,
-            "collectorNumber": "141",
-            "scryfallId": "85a74392-4056-428c-a807-b062957e838e"
-          },
-          {
             "qty": 3,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "145",
             "scryfallId": "7ac778f6-8997-47ee-a676-3eb9f8d1592f"
+          },
+          {
+            "qty": 2,
+            "set": "thb",
+            "setName": "Theros Beyond Death",
+            "isFoil": false,
+            "collectorNumber": "141",
+            "scryfallId": "85a74392-4056-428c-a807-b062957e838e"
           }
         ],
         "Nacho": [
@@ -39218,25 +39193,9 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": false,
-            "collectorNumber": "20",
-            "scryfallId": "eca67eb3-44e7-4315-9808-870057915a84"
-          },
-          {
-            "qty": 1,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": true,
-            "collectorNumber": "24",
-            "scryfallId": "43479f67-57b2-4a99-8928-10fc9dde33b9"
-          },
-          {
-            "qty": 3,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
             "collectorNumber": "24",
             "scryfallId": "43479f67-57b2-4a99-8928-10fc9dde33b9"
           },
@@ -39247,6 +39206,22 @@
             "isFoil": false,
             "collectorNumber": "15",
             "scryfallId": "812cf63f-aa3d-405b-92e1-7ffa31352481"
+          },
+          {
+            "qty": 3,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "24",
+            "scryfallId": "43479f67-57b2-4a99-8928-10fc9dde33b9"
+          },
+          {
+            "qty": 1,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": false,
+            "collectorNumber": "20",
+            "scryfallId": "eca67eb3-44e7-4315-9808-870057915a84"
           }
         ],
         "Nacho": [
@@ -40177,12 +40152,12 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 6,
-            "set": "rtr",
-            "setName": "Return to Ravnica",
+            "qty": 8,
+            "set": "dgm",
+            "setName": "Dragon's Maze",
             "isFoil": false,
-            "collectorNumber": "242",
-            "scryfallId": "6951d84f-2d3c-4203-8d31-e08f4bc707f0"
+            "collectorNumber": "151",
+            "scryfallId": "165ee8d7-d509-41d4-abd2-298b3db3ca46"
           },
           {
             "qty": 1,
@@ -40193,12 +40168,12 @@
             "scryfallId": "65caef6e-70f9-4841-8c4d-457748d292fa"
           },
           {
-            "qty": 8,
-            "set": "dgm",
-            "setName": "Dragon's Maze",
+            "qty": 6,
+            "set": "rtr",
+            "setName": "Return to Ravnica",
             "isFoil": false,
-            "collectorNumber": "151",
-            "scryfallId": "165ee8d7-d509-41d4-abd2-298b3db3ca46"
+            "collectorNumber": "242",
+            "scryfallId": "6951d84f-2d3c-4203-8d31-e08f4bc707f0"
           }
         ]
       }
@@ -40754,7 +40729,7 @@
             "qty": 1,
             "set": "tsr",
             "setName": "Time Spiral Remastered",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "21",
             "scryfallId": "ce06e910-e130-4975-92db-1399ff3d44b7"
           },
@@ -40762,7 +40737,7 @@
             "qty": 1,
             "set": "tsr",
             "setName": "Time Spiral Remastered",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "21",
             "scryfallId": "ce06e910-e130-4975-92db-1399ff3d44b7"
           }
@@ -43185,7 +43160,7 @@
             "qty": 1,
             "set": "war",
             "setName": "War of the Spark",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "96",
             "scryfallId": "594bbe43-a8aa-42aa-bc49-cb4f3bc05cad"
           },
@@ -43193,7 +43168,7 @@
             "qty": 1,
             "set": "war",
             "setName": "War of the Spark",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "96",
             "scryfallId": "594bbe43-a8aa-42aa-bc49-cb4f3bc05cad"
           }
@@ -43946,19 +43921,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "tsr",
-            "setName": "Time Spiral Remastered",
-            "isFoil": false,
-            "collectorNumber": "174",
-            "scryfallId": "ca33c171-ab9e-4908-8f97-82cd83b173c0"
-          },
-          {
-            "qty": 1,
             "set": "tsp",
             "setName": "Time Spiral",
             "isFoil": false,
             "collectorNumber": "168",
             "scryfallId": "1b748290-04b0-48a9-81aa-ab43182cf339"
+          },
+          {
+            "qty": 1,
+            "set": "tsr",
+            "setName": "Time Spiral Remastered",
+            "isFoil": false,
+            "collectorNumber": "174",
+            "scryfallId": "ca33c171-ab9e-4908-8f97-82cd83b173c0"
           }
         ]
       }
@@ -43969,19 +43944,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "e01",
-            "setName": "Archenemy: Nicol Bolas",
-            "isFoil": false,
-            "collectorNumber": "54",
-            "scryfallId": "ccee0b4c-0cb0-4c0f-8ddc-bc74b8b97273"
-          },
-          {
-            "qty": 1,
             "set": "m10",
             "setName": "Magic 2010",
             "isFoil": false,
             "collectorNumber": "146",
             "scryfallId": "435589bb-27c6-4a6d-9d63-394d5092b9d8"
+          },
+          {
+            "qty": 1,
+            "set": "e01",
+            "setName": "Archenemy: Nicol Bolas",
+            "isFoil": false,
+            "collectorNumber": "54",
+            "scryfallId": "ccee0b4c-0cb0-4c0f-8ddc-bc74b8b97273"
           }
         ],
         "Ruso": [
@@ -45184,19 +45159,19 @@
         "Fausto": [
           {
             "qty": 2,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "25",
-            "scryfallId": "9db10390-725e-40f5-885b-a433e7b46f52"
-          },
-          {
-            "qty": 2,
             "set": "grn",
             "setName": "Guilds of Ravnica",
             "isFoil": false,
             "collectorNumber": "21",
             "scryfallId": "5d471de4-a7b2-4e13-9492-3fa94f5867ac"
+          },
+          {
+            "qty": 2,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "25",
+            "scryfallId": "9db10390-725e-40f5-885b-a433e7b46f52"
           }
         ],
         "Nacho": [
@@ -45461,18 +45436,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "bro",
-            "setName": "The Brothers' War",
-            "isFoil": true,
-            "collectorNumber": "57",
-            "scryfallId": "d08eadf5-a86d-4e8d-b65d-79b4f88477b9"
-          },
-          {
             "qty": 3,
             "set": "bro",
             "setName": "The Brothers' War",
             "isFoil": false,
+            "collectorNumber": "57",
+            "scryfallId": "d08eadf5-a86d-4e8d-b65d-79b4f88477b9"
+          },
+          {
+            "qty": 1,
+            "set": "bro",
+            "setName": "The Brothers' War",
+            "isFoil": true,
             "collectorNumber": "57",
             "scryfallId": "d08eadf5-a86d-4e8d-b65d-79b4f88477b9"
           }
@@ -46254,12 +46229,12 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 2,
-            "set": "hou",
-            "setName": "Hour of Devastation",
+            "qty": 1,
+            "set": "m19",
+            "setName": "Core Set 2019",
             "isFoil": false,
-            "collectorNumber": "164",
-            "scryfallId": "d4b420ed-75b8-4779-aaa2-e245e84202d1"
+            "collectorNumber": "239",
+            "scryfallId": "9dfba61f-9a6d-43e3-ad28-f74f737ef186"
           },
           {
             "qty": 1,
@@ -46270,12 +46245,12 @@
             "scryfallId": "9dfba61f-9a6d-43e3-ad28-f74f737ef186"
           },
           {
-            "qty": 1,
-            "set": "m19",
-            "setName": "Core Set 2019",
+            "qty": 2,
+            "set": "hou",
+            "setName": "Hour of Devastation",
             "isFoil": false,
-            "collectorNumber": "239",
-            "scryfallId": "9dfba61f-9a6d-43e3-ad28-f74f737ef186"
+            "collectorNumber": "164",
+            "scryfallId": "d4b420ed-75b8-4779-aaa2-e245e84202d1"
           }
         ],
         "Nacho": [
@@ -46617,20 +46592,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 4,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "231",
-            "scryfallId": "73ac5204-69ef-491d-9ca8-f522b99f1412"
-          },
-          {
             "qty": 1,
             "set": "m19",
             "setName": "Core Set 2019",
             "isFoil": false,
             "collectorNumber": "240",
             "scryfallId": "a2ca16ee-e415-4270-a453-47111d07a07f"
+          },
+          {
+            "qty": 4,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "231",
+            "scryfallId": "73ac5204-69ef-491d-9ca8-f522b99f1412"
           }
         ],
         "Nacho": [
@@ -48241,6 +48216,14 @@
         "Fausto": [
           {
             "qty": 1,
+            "set": "ori",
+            "setName": "Magic Origins",
+            "isFoil": false,
+            "collectorNumber": "188",
+            "scryfallId": "c3b53cc0-ef96-40da-b9b8-d93fdae40cb8"
+          },
+          {
+            "qty": 1,
             "set": "grn",
             "setName": "Guilds of Ravnica",
             "isFoil": false,
@@ -48254,14 +48237,6 @@
             "isFoil": false,
             "collectorNumber": "182",
             "scryfallId": "f7776d0a-e068-4cac-8848-060a2ce15b95"
-          },
-          {
-            "qty": 1,
-            "set": "ori",
-            "setName": "Magic Origins",
-            "isFoil": false,
-            "collectorNumber": "188",
-            "scryfallId": "c3b53cc0-ef96-40da-b9b8-d93fdae40cb8"
           }
         ],
         "Nacho": [
@@ -48326,20 +48301,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "28",
-            "scryfallId": "dc45dcdd-ed92-43f6-b6d2-670b3252ed27"
-          },
-          {
             "qty": 2,
             "set": "m11",
             "setName": "Magic 2011",
             "isFoil": false,
             "collectorNumber": "22",
             "scryfallId": "bf8e0f93-a450-4188-a735-d601a59ab108"
+          },
+          {
+            "qty": 1,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "28",
+            "scryfallId": "dc45dcdd-ed92-43f6-b6d2-670b3252ed27"
           },
           {
             "qty": 1,
@@ -48577,22 +48552,6 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": true,
-            "collectorNumber": "108",
-            "scryfallId": "b9de3feb-5f92-43eb-b5cf-00d2b511fe68"
-          },
-          {
-            "qty": 2,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "108",
-            "scryfallId": "b9de3feb-5f92-43eb-b5cf-00d2b511fe68"
-          },
-          {
             "qty": 2,
             "set": "kld",
             "setName": "Kaladesh",
@@ -48602,11 +48561,27 @@
           },
           {
             "qty": 1,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": true,
+            "collectorNumber": "108",
+            "scryfallId": "b9de3feb-5f92-43eb-b5cf-00d2b511fe68"
+          },
+          {
+            "qty": 1,
             "set": "m11",
             "setName": "Magic 2011",
             "isFoil": false,
             "collectorNumber": "105",
             "scryfallId": "5e117056-030a-4ec6-a669-dbe6c7ccb840"
+          },
+          {
+            "qty": 2,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "108",
+            "scryfallId": "b9de3feb-5f92-43eb-b5cf-00d2b511fe68"
           }
         ],
         "Nacho": [
@@ -49848,20 +49823,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 5,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "109",
-            "scryfallId": "6a2b22bc-e81b-4f27-a52b-9f3edad25439"
-          },
-          {
             "qty": 1,
             "set": "m19",
             "setName": "Core Set 2019",
             "isFoil": false,
             "collectorNumber": "110",
             "scryfallId": "45368bf3-d5e9-43e6-a67d-93c2e93acc72"
+          },
+          {
+            "qty": 5,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "109",
+            "scryfallId": "6a2b22bc-e81b-4f27-a52b-9f3edad25439"
           },
           {
             "qty": 1,
@@ -50180,19 +50155,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "eld",
-            "setName": "Throne of Eldraine",
-            "isFoil": false,
-            "collectorNumber": "58",
-            "scryfallId": "fbe04cb8-a8b9-4241-baae-b398a2509a3a"
-          },
-          {
-            "qty": 1,
             "set": "pr23",
             "setName": "Regional Championship Qualifiers 2023",
             "isFoil": false,
             "collectorNumber": "1",
             "scryfallId": "b6175fea-1de4-4d82-b86c-3c3140a3c286"
+          },
+          {
+            "qty": 1,
+            "set": "eld",
+            "setName": "Throne of Eldraine",
+            "isFoil": false,
+            "collectorNumber": "58",
+            "scryfallId": "fbe04cb8-a8b9-4241-baae-b398a2509a3a"
           }
         ],
         "Nacho": [
@@ -50452,18 +50427,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 2,
-            "set": "aer",
-            "setName": "Aether Revolt",
-            "isFoil": false,
-            "collectorNumber": "118",
-            "scryfallId": "ff693e03-4cc6-4903-8fc4-388d23c2f92f"
-          },
-          {
             "qty": 1,
             "set": "aer",
             "setName": "Aether Revolt",
             "isFoil": true,
+            "collectorNumber": "118",
+            "scryfallId": "ff693e03-4cc6-4903-8fc4-388d23c2f92f"
+          },
+          {
+            "qty": 2,
+            "set": "aer",
+            "setName": "Aether Revolt",
+            "isFoil": false,
             "collectorNumber": "118",
             "scryfallId": "ff693e03-4cc6-4903-8fc4-388d23c2f92f"
           }
@@ -50485,20 +50460,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "190",
-            "scryfallId": "390c40ba-2464-44ae-8d67-93c72ab3c425"
-          },
-          {
             "qty": 4,
             "set": "roe",
             "setName": "Rise of the Eldrazi",
             "isFoil": false,
             "collectorNumber": "199",
             "scryfallId": "c02618f5-ae78-47a9-855a-65a3408fcba4"
+          },
+          {
+            "qty": 1,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "190",
+            "scryfallId": "390c40ba-2464-44ae-8d67-93c72ab3c425"
           }
         ],
         "Nacho": [
@@ -50807,6 +50782,14 @@
       "owners": {
         "Fausto": [
           {
+            "qty": 2,
+            "set": "rix",
+            "setName": "Rivals of Ixalan",
+            "isFoil": false,
+            "collectorNumber": "44",
+            "scryfallId": "31534f45-43e6-4103-bf58-ad8fa688e4b0"
+          },
+          {
             "qty": 1,
             "set": "m10",
             "setName": "Magic 2010",
@@ -50821,14 +50804,6 @@
             "isFoil": false,
             "collectorNumber": "65",
             "scryfallId": "60380ed0-fed1-4d68-9763-56a9ff8ac5e6"
-          },
-          {
-            "qty": 2,
-            "set": "rix",
-            "setName": "Rivals of Ixalan",
-            "isFoil": false,
-            "collectorNumber": "44",
-            "scryfallId": "31534f45-43e6-4103-bf58-ad8fa688e4b0"
           }
         ],
         "Nacho": [
@@ -52348,6 +52323,14 @@
       "owners": {
         "Fausto": [
           {
+            "qty": 1,
+            "set": "m12",
+            "setName": "Magic 2012",
+            "isFoil": false,
+            "collectorNumber": "27",
+            "scryfallId": "9efc5a2a-eb76-410d-98e6-1455108faa52"
+          },
+          {
             "qty": 4,
             "set": "ala",
             "setName": "Shards of Alara",
@@ -52362,14 +52345,6 @@
             "isFoil": false,
             "collectorNumber": "22",
             "scryfallId": "1e2a73ec-39be-4d23-8c25-17d7c174dcee"
-          },
-          {
-            "qty": 1,
-            "set": "m12",
-            "setName": "Magic 2012",
-            "isFoil": false,
-            "collectorNumber": "27",
-            "scryfallId": "9efc5a2a-eb76-410d-98e6-1455108faa52"
           }
         ],
         "Nacho": [
@@ -53458,20 +53433,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 2,
-            "set": "dgm",
-            "setName": "Dragon's Maze",
-            "isFoil": false,
-            "collectorNumber": "153",
-            "scryfallId": "8f4e2006-5bff-4e91-862b-aa76521a99c3"
-          },
-          {
             "qty": 4,
             "set": "rna",
             "setName": "Ravnica Allegiance",
             "isFoil": false,
             "collectorNumber": "253",
             "scryfallId": "f7046b5e-622f-4ae8-9ddd-709ccd61000e"
+          },
+          {
+            "qty": 2,
+            "set": "dgm",
+            "setName": "Dragon's Maze",
+            "isFoil": false,
+            "collectorNumber": "153",
+            "scryfallId": "8f4e2006-5bff-4e91-862b-aa76521a99c3"
           }
         ],
         "Nacho": [
@@ -53512,18 +53487,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "gtc",
-            "setName": "Gatecrash",
-            "isFoil": false,
-            "collectorNumber": "244",
-            "scryfallId": "000d609c-deb7-4bd7-9c1d-e20fb3ed4f5f"
-          },
-          {
             "qty": 1,
             "set": "gtc",
             "setName": "Gatecrash",
             "isFoil": true,
+            "collectorNumber": "244",
+            "scryfallId": "000d609c-deb7-4bd7-9c1d-e20fb3ed4f5f"
+          },
+          {
+            "qty": 3,
+            "set": "gtc",
+            "setName": "Gatecrash",
+            "isFoil": false,
             "collectorNumber": "244",
             "scryfallId": "000d609c-deb7-4bd7-9c1d-e20fb3ed4f5f"
           }
@@ -54243,18 +54218,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": true,
-            "collectorNumber": "258",
-            "scryfallId": "dbc3447e-1329-4ea1-b4ca-b321b0ffec8f"
-          },
-          {
             "qty": 2,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": false,
+            "collectorNumber": "258",
+            "scryfallId": "dbc3447e-1329-4ea1-b4ca-b321b0ffec8f"
+          },
+          {
+            "qty": 1,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": true,
             "collectorNumber": "258",
             "scryfallId": "dbc3447e-1329-4ea1-b4ca-b321b0ffec8f"
           }
@@ -55702,22 +55677,6 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 2,
-            "set": "thb",
-            "setName": "Theros Beyond Death",
-            "isFoil": false,
-            "collectorNumber": "194",
-            "scryfallId": "a8b2f186-4e04-49cb-a206-257cfb7e9361"
-          },
-          {
-            "qty": 1,
-            "set": "rix",
-            "setName": "Rivals of Ixalan",
-            "isFoil": false,
-            "collectorNumber": "143",
-            "scryfallId": "54a0afaa-f99f-4c7a-9fa1-c6a46dfb2a29"
-          },
-          {
             "qty": 3,
             "set": "afr",
             "setName": "Adventures in the Forgotten Realms",
@@ -55726,12 +55685,28 @@
             "scryfallId": "4be85ceb-be98-43ce-9565-a72990797437"
           },
           {
+            "qty": 2,
+            "set": "thb",
+            "setName": "Theros Beyond Death",
+            "isFoil": false,
+            "collectorNumber": "194",
+            "scryfallId": "a8b2f186-4e04-49cb-a206-257cfb7e9361"
+          },
+          {
             "qty": 4,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "188",
             "scryfallId": "4a1a0c7b-ce1c-4284-9362-04b21861f69d"
+          },
+          {
+            "qty": 1,
+            "set": "rix",
+            "setName": "Rivals of Ixalan",
+            "isFoil": false,
+            "collectorNumber": "143",
+            "scryfallId": "54a0afaa-f99f-4c7a-9fa1-c6a46dfb2a29"
           }
         ],
         "Nacho": [
@@ -56579,19 +56554,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "m13",
-            "setName": "Magic 2013",
-            "isFoil": false,
-            "collectorNumber": "181",
-            "scryfallId": "e074cc1d-8f94-4155-974e-574c1dd82e1f"
-          },
-          {
-            "qty": 1,
             "set": "aer",
             "setName": "Aether Revolt",
             "isFoil": false,
             "collectorNumber": "120",
             "scryfallId": "166f0a2d-d660-4ea2-8b2f-143dc1fc0a8e"
+          },
+          {
+            "qty": 1,
+            "set": "m13",
+            "setName": "Magic 2013",
+            "isFoil": false,
+            "collectorNumber": "181",
+            "scryfallId": "e074cc1d-8f94-4155-974e-574c1dd82e1f"
           },
           {
             "qty": 1,
@@ -56784,17 +56759,17 @@
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
-            "isFoil": true,
-            "collectorNumber": "364",
-            "scryfallId": "dad9d807-316a-4707-949c-9b826b971a83"
+            "isFoil": false,
+            "collectorNumber": "211",
+            "scryfallId": "8f6c2a5e-fe13-407c-aadd-c9caf2884ff1"
           },
           {
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
-            "isFoil": false,
-            "collectorNumber": "211",
-            "scryfallId": "8f6c2a5e-fe13-407c-aadd-c9caf2884ff1"
+            "isFoil": true,
+            "collectorNumber": "364",
+            "scryfallId": "dad9d807-316a-4707-949c-9b826b971a83"
           }
         ],
         "Nacho": [
@@ -57026,14 +57001,6 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": false,
-            "collectorNumber": "229",
-            "scryfallId": "06450be5-0634-4aef-bda7-4d4fbb9ec00a"
-          },
-          {
-            "qty": 1,
             "set": "roe",
             "setName": "Rise of the Eldrazi",
             "isFoil": false,
@@ -57047,6 +57014,14 @@
             "isFoil": false,
             "collectorNumber": "256",
             "scryfallId": "cd77a4d0-3d5c-48a5-ad91-b0861021ef8a"
+          },
+          {
+            "qty": 1,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": false,
+            "collectorNumber": "229",
+            "scryfallId": "06450be5-0634-4aef-bda7-4d4fbb9ec00a"
           }
         ],
         "Nacho": [
@@ -57431,20 +57406,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "uma",
-            "setName": "Ultimate Masters",
-            "isFoil": false,
-            "collectorNumber": "179",
-            "scryfallId": "88143d08-081f-4463-aef8-aedd47f86898"
-          },
-          {
             "qty": 2,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "189",
             "scryfallId": "99851c1b-8878-4c1e-906b-f6b70e53d714"
+          },
+          {
+            "qty": 1,
+            "set": "uma",
+            "setName": "Ultimate Masters",
+            "isFoil": false,
+            "collectorNumber": "179",
+            "scryfallId": "88143d08-081f-4463-aef8-aedd47f86898"
           }
         ],
         "Nacho": [
@@ -57742,7 +57717,7 @@
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "365",
             "scryfallId": "97fe8ef0-6de1-4074-b5b5-99c23a31a11b"
           },
@@ -57750,7 +57725,7 @@
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "365",
             "scryfallId": "97fe8ef0-6de1-4074-b5b5-99c23a31a11b"
           }
@@ -58360,19 +58335,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "roe",
-            "setName": "Rise of the Eldrazi",
-            "isFoil": false,
-            "collectorNumber": "161",
-            "scryfallId": "9c2d1a48-efde-4134-95f0-b23f6cf85259"
-          },
-          {
-            "qty": 1,
             "set": "uma",
             "setName": "Ultimate Masters",
             "isFoil": false,
             "collectorNumber": "142",
             "scryfallId": "ca75d458-4947-4075-89b6-e93936c67370"
+          },
+          {
+            "qty": 1,
+            "set": "roe",
+            "setName": "Rise of the Eldrazi",
+            "isFoil": false,
+            "collectorNumber": "161",
+            "scryfallId": "9c2d1a48-efde-4134-95f0-b23f6cf85259"
           }
         ],
         "Jona": [
@@ -58520,20 +58495,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "rtr",
-            "setName": "Return to Ravnica",
-            "isFoil": false,
-            "collectorNumber": "244",
-            "scryfallId": "207048f5-268b-4cdb-b4e7-c8282cac1b28"
-          },
-          {
             "qty": 3,
             "set": "dgm",
             "setName": "Dragon's Maze",
             "isFoil": false,
             "collectorNumber": "154",
             "scryfallId": "1368e7c6-2220-4dad-8129-68336f261af0"
+          },
+          {
+            "qty": 1,
+            "set": "rtr",
+            "setName": "Return to Ravnica",
+            "isFoil": false,
+            "collectorNumber": "244",
+            "scryfallId": "207048f5-268b-4cdb-b4e7-c8282cac1b28"
           }
         ],
         "Nacho": [
@@ -60427,20 +60402,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 3,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "33",
-            "scryfallId": "9620716d-9be8-4ebd-80d2-679373f4f897"
-          },
-          {
             "qty": 1,
             "set": "pm19",
             "setName": "Core Set 2019 Promos",
             "isFoil": true,
             "collectorNumber": "33s",
             "scryfallId": "75cf44fa-85b8-4122-a5c5-1ede6221a97c"
+          },
+          {
+            "qty": 3,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "33",
+            "scryfallId": "9620716d-9be8-4ebd-80d2-679373f4f897"
           }
         ],
         "Nacho": [
@@ -61139,19 +61114,19 @@
         "Fausto": [
           {
             "qty": 4,
-            "set": "eld",
-            "setName": "Throne of Eldraine",
-            "isFoil": false,
-            "collectorNumber": "173",
-            "scryfallId": "c3d5088e-21d0-4255-a14c-ad950133a90e"
-          },
-          {
-            "qty": 4,
             "set": "war",
             "setName": "War of the Spark",
             "isFoil": false,
             "collectorNumber": "175",
             "scryfallId": "085e3129-591b-46ec-ac8b-cff428927c01"
+          },
+          {
+            "qty": 4,
+            "set": "eld",
+            "setName": "Throne of Eldraine",
+            "isFoil": false,
+            "collectorNumber": "173",
+            "scryfallId": "c3d5088e-21d0-4255-a14c-ad950133a90e"
           }
         ],
         "Nacho": [
@@ -63131,7 +63106,7 @@
             "qty": 1,
             "set": "mkm",
             "setName": "Murders at Karlov Manor",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "102",
             "scryfallId": "023b0142-663a-47e7-a9f1-0b565a172b60"
           },
@@ -63139,7 +63114,7 @@
             "qty": 1,
             "set": "mkm",
             "setName": "Murders at Karlov Manor",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "102",
             "scryfallId": "023b0142-663a-47e7-a9f1-0b565a172b60"
           }
@@ -63791,19 +63766,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "m11",
-            "setName": "Magic 2011",
-            "isFoil": false,
-            "collectorNumber": "26",
-            "scryfallId": "d453aab0-5e11-4fac-af69-e7950c486d30"
-          },
-          {
-            "qty": 1,
             "set": "m10",
             "setName": "Magic 2010",
             "isFoil": false,
             "collectorNumber": "28",
             "scryfallId": "4d8528ef-5e7d-46da-a454-395cd38c213f"
+          },
+          {
+            "qty": 1,
+            "set": "m11",
+            "setName": "Magic 2011",
+            "isFoil": false,
+            "collectorNumber": "26",
+            "scryfallId": "d453aab0-5e11-4fac-af69-e7950c486d30"
           }
         ],
         "Nacho": [
@@ -63884,7 +63859,7 @@
             "qty": 1,
             "set": "eld",
             "setName": "Throne of Eldraine",
-            "isFoil": false,
+            "isFoil": true,
             "collectorNumber": "63",
             "scryfallId": "274e3aa4-4b46-4daa-a7a8-400a20c59435"
           },
@@ -63892,7 +63867,7 @@
             "qty": 1,
             "set": "eld",
             "setName": "Throne of Eldraine",
-            "isFoil": true,
+            "isFoil": false,
             "collectorNumber": "63",
             "scryfallId": "274e3aa4-4b46-4daa-a7a8-400a20c59435"
           }
@@ -64282,19 +64257,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "frf",
-            "setName": "Fate Reforged",
-            "isFoil": false,
-            "collectorNumber": "24",
-            "scryfallId": "b7305cd4-a9f1-4801-bdfe-b07869ed5b56"
-          },
-          {
-            "qty": 1,
             "set": "hou",
             "setName": "Hour of Devastation",
             "isFoil": false,
             "collectorNumber": "20",
             "scryfallId": "0f3c501c-4e23-4e56-ad99-1803c8a877ca"
+          },
+          {
+            "qty": 1,
+            "set": "frf",
+            "setName": "Fate Reforged",
+            "isFoil": false,
+            "collectorNumber": "24",
+            "scryfallId": "b7305cd4-a9f1-4801-bdfe-b07869ed5b56"
           }
         ],
         "Nacho": [
@@ -64390,19 +64365,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "soi",
-            "setName": "Shadows over Innistrad",
-            "isFoil": false,
-            "collectorNumber": "133",
-            "scryfallId": "26b69045-2b22-4fba-868a-b91c93eb960a"
-          },
-          {
-            "qty": 1,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": true,
             "collectorNumber": "112",
             "scryfallId": "ef6efdaf-bf1a-4776-8e4b-2970aa2ccd5a"
+          },
+          {
+            "qty": 1,
+            "set": "soi",
+            "setName": "Shadows over Innistrad",
+            "isFoil": false,
+            "collectorNumber": "133",
+            "scryfallId": "26b69045-2b22-4fba-868a-b91c93eb960a"
           },
           {
             "qty": 3,
@@ -65286,19 +65261,19 @@
         "Fausto": [
           {
             "qty": 2,
-            "set": "ktk",
-            "setName": "Khans of Tarkir",
-            "isFoil": false,
-            "collectorNumber": "242",
-            "scryfallId": "0824a960-dd89-45c5-90f0-3ec9eb47d9ce"
-          },
-          {
-            "qty": 2,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "251",
             "scryfallId": "3b9edd33-a64e-4526-a89f-edd31ac4b175"
+          },
+          {
+            "qty": 2,
+            "set": "ktk",
+            "setName": "Khans of Tarkir",
+            "isFoil": false,
+            "collectorNumber": "242",
+            "scryfallId": "0824a960-dd89-45c5-90f0-3ec9eb47d9ce"
           }
         ],
         "Nacho": [
@@ -66914,19 +66889,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "m13",
-            "setName": "Magic 2013",
-            "isFoil": false,
-            "collectorNumber": "33",
-            "scryfallId": "aef0e34f-5065-46af-bea3-d748ca25707c"
-          },
-          {
-            "qty": 1,
             "set": "tsr",
             "setName": "Time Spiral Remastered",
             "isFoil": false,
             "collectorNumber": "41",
             "scryfallId": "8e5627de-fda7-4e39-a6ec-1e895bc353ed"
+          },
+          {
+            "qty": 1,
+            "set": "m13",
+            "setName": "Magic 2013",
+            "isFoil": false,
+            "collectorNumber": "33",
+            "scryfallId": "aef0e34f-5065-46af-bea3-d748ca25707c"
           }
         ]
       }
@@ -68053,22 +68028,6 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 3,
-            "set": "aer",
-            "setName": "Aether Revolt",
-            "isFoil": false,
-            "collectorNumber": "98",
-            "scryfallId": "00365412-41db-427c-9109-8f69c17c326d"
-          },
-          {
-            "qty": 1,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "156",
-            "scryfallId": "bf5a0e1e-5239-41f3-a63f-d9303b1b01fc"
-          },
-          {
             "qty": 1,
             "set": "mkm",
             "setName": "Murders at Karlov Manor",
@@ -68083,6 +68042,22 @@
             "isFoil": false,
             "collectorNumber": "160",
             "scryfallId": "3c866bdb-ff94-4f3f-8429-e72c2cbb94ef"
+          },
+          {
+            "qty": 1,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "156",
+            "scryfallId": "bf5a0e1e-5239-41f3-a63f-d9303b1b01fc"
+          },
+          {
+            "qty": 3,
+            "set": "aer",
+            "setName": "Aether Revolt",
+            "isFoil": false,
+            "collectorNumber": "98",
+            "scryfallId": "00365412-41db-427c-9109-8f69c17c326d"
           }
         ],
         "Nacho": [
@@ -68232,18 +68207,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "afr",
-            "setName": "Adventures in the Forgotten Realms",
-            "isFoil": true,
-            "collectorNumber": "73",
-            "scryfallId": "122d2635-c4f4-44cd-8f82-37e3016e421e"
-          },
-          {
             "qty": 2,
             "set": "afr",
             "setName": "Adventures in the Forgotten Realms",
             "isFoil": false,
+            "collectorNumber": "73",
+            "scryfallId": "122d2635-c4f4-44cd-8f82-37e3016e421e"
+          },
+          {
+            "qty": 1,
+            "set": "afr",
+            "setName": "Adventures in the Forgotten Realms",
+            "isFoil": true,
             "collectorNumber": "73",
             "scryfallId": "122d2635-c4f4-44cd-8f82-37e3016e421e"
           }
@@ -70308,20 +70283,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 4,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "75",
-            "scryfallId": "2babef35-27ab-45aa-88cd-f21dccae5125"
-          },
-          {
             "qty": 2,
             "set": "w17",
             "setName": "Welcome Deck 2017",
             "isFoil": false,
             "collectorNumber": "11",
             "scryfallId": "4177c849-f366-4435-9060-d8785f235388"
+          },
+          {
+            "qty": 4,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "75",
+            "scryfallId": "2babef35-27ab-45aa-88cd-f21dccae5125"
           }
         ],
         "Nacho": [
@@ -70418,19 +70393,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "c19",
-            "setName": "Commander 2019",
-            "isFoil": false,
-            "collectorNumber": "181",
-            "scryfallId": "d7129e47-f502-4df6-b21c-5713c3f8c775"
-          },
-          {
-            "qty": 1,
             "set": "c13",
             "setName": "Commander 2013",
             "isFoil": false,
             "collectorNumber": "170",
             "scryfallId": "2e717eb0-cb71-43dd-87f8-e460d24de68a"
+          },
+          {
+            "qty": 1,
+            "set": "c19",
+            "setName": "Commander 2019",
+            "isFoil": false,
+            "collectorNumber": "181",
+            "scryfallId": "d7129e47-f502-4df6-b21c-5713c3f8c775"
           }
         ],
         "Nacho": [
@@ -71726,19 +71701,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "fut",
-            "setName": "Future Sight",
-            "isFoil": false,
-            "collectorNumber": "109",
-            "scryfallId": "91431126-05b3-4c2e-aff7-41c2866265f6"
-          },
-          {
-            "qty": 1,
             "set": "uma",
             "setName": "Ultimate Masters",
             "isFoil": false,
             "collectorNumber": "149",
             "scryfallId": "91e67cab-496b-4b07-a045-b332d378ae74"
+          },
+          {
+            "qty": 1,
+            "set": "fut",
+            "setName": "Future Sight",
+            "isFoil": false,
+            "collectorNumber": "109",
+            "scryfallId": "91431126-05b3-4c2e-aff7-41c2866265f6"
           }
         ]
       }
@@ -74502,11 +74477,11 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "tmp",
-            "setName": "Tempest",
+            "set": "ice",
+            "setName": "Ice Age",
             "isFoil": false,
-            "collectorNumber": "206",
-            "scryfallId": "f92548d9-cba6-495f-bef1-73e4519fe336"
+            "collectorNumber": "217",
+            "scryfallId": "5a002e6d-ea59-4694-b3e5-075d6020b0d9"
           },
           {
             "qty": 2,
@@ -74518,11 +74493,11 @@
           },
           {
             "qty": 1,
-            "set": "ice",
-            "setName": "Ice Age",
+            "set": "tmp",
+            "setName": "Tempest",
             "isFoil": false,
-            "collectorNumber": "217",
-            "scryfallId": "5a002e6d-ea59-4694-b3e5-075d6020b0d9"
+            "collectorNumber": "206",
+            "scryfallId": "f92548d9-cba6-495f-bef1-73e4519fe336"
           }
         ],
         "Nacho": [
@@ -75442,19 +75417,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": false,
-            "collectorNumber": "100",
-            "scryfallId": "61a8cb98-7ee7-4f90-bfba-0a406a5e6d6b"
-          },
-          {
-            "qty": 1,
             "set": "znr",
             "setName": "Zendikar Rising",
             "isFoil": false,
             "collectorNumber": "128",
             "scryfallId": "0d3f531a-ce45-4cba-be24-6db749e38abd"
+          },
+          {
+            "qty": 1,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": false,
+            "collectorNumber": "100",
+            "scryfallId": "61a8cb98-7ee7-4f90-bfba-0a406a5e6d6b"
           }
         ],
         "Nacho": [
@@ -76000,14 +75975,6 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "m19",
-            "setName": "Core Set 2019",
-            "isFoil": false,
-            "collectorNumber": "161",
-            "scryfallId": "1e618ab0-b092-499c-b5e9-d374433ff19c"
-          },
-          {
             "qty": 2,
             "set": "xln",
             "setName": "Ixalan",
@@ -76022,6 +75989,14 @@
             "isFoil": false,
             "collectorNumber": "163",
             "scryfallId": "064a6f1c-a058-4cc8-b467-5dbecb5eeb99"
+          },
+          {
+            "qty": 1,
+            "set": "m19",
+            "setName": "Core Set 2019",
+            "isFoil": false,
+            "collectorNumber": "161",
+            "scryfallId": "1e618ab0-b092-499c-b5e9-d374433ff19c"
           }
         ],
         "Nacho": [
@@ -76460,20 +76435,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "ema",
-            "setName": "Eternal Masters",
-            "isFoil": false,
-            "collectorNumber": "245",
-            "scryfallId": "6ecc7fdf-ff3e-4c09-9d5c-f08cf986689b"
-          },
-          {
             "qty": 2,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "252",
             "scryfallId": "804db4ef-712f-4a39-a00f-51e99b05274c"
+          },
+          {
+            "qty": 1,
+            "set": "ema",
+            "setName": "Eternal Masters",
+            "isFoil": false,
+            "collectorNumber": "245",
+            "scryfallId": "6ecc7fdf-ff3e-4c09-9d5c-f08cf986689b"
           },
           {
             "qty": 1,
@@ -77495,20 +77470,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 12,
-            "set": "zen",
-            "setName": "Zendikar",
-            "isFoil": false,
-            "collectorNumber": "226",
-            "scryfallId": "e56aca36-bb51-45e3-9ef9-9f9f2aa1e088"
-          },
-          {
             "qty": 4,
             "set": "f11",
             "setName": "Friday Night Magic 2011",
             "isFoil": true,
             "collectorNumber": "9",
             "scryfallId": "ce85799d-f8f1-43d6-b8f5-0759723ebd1a"
+          },
+          {
+            "qty": 12,
+            "set": "zen",
+            "setName": "Zendikar",
+            "isFoil": false,
+            "collectorNumber": "226",
+            "scryfallId": "e56aca36-bb51-45e3-9ef9-9f9f2aa1e088"
           }
         ]
       }
@@ -79263,19 +79238,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": false,
-            "collectorNumber": "258",
-            "scryfallId": "ef1b12d2-2f4f-4cfd-9728-edf8232c99e7"
-          },
-          {
-            "qty": 1,
             "set": "neo",
             "setName": "Kamigawa: Neon Dynasty",
             "isFoil": false,
             "collectorNumber": "279",
             "scryfallId": "d5af3569-3e66-4a50-aca0-c17c799dca28"
+          },
+          {
+            "qty": 1,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": false,
+            "collectorNumber": "258",
+            "scryfallId": "ef1b12d2-2f4f-4cfd-9728-edf8232c99e7"
           }
         ],
         "Nacho": [
@@ -80639,18 +80614,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "war",
-            "setName": "War of the Spark",
-            "isFoil": true,
-            "collectorNumber": "107",
-            "scryfallId": "3c305ccb-62f5-496a-a205-e818e34ead82"
-          },
-          {
             "qty": 2,
             "set": "war",
             "setName": "War of the Spark",
             "isFoil": false,
+            "collectorNumber": "107",
+            "scryfallId": "3c305ccb-62f5-496a-a205-e818e34ead82"
+          },
+          {
+            "qty": 1,
+            "set": "war",
+            "setName": "War of the Spark",
+            "isFoil": true,
             "collectorNumber": "107",
             "scryfallId": "3c305ccb-62f5-496a-a205-e818e34ead82"
           }
@@ -81261,6 +81236,14 @@
       "owners": {
         "Fausto": [
           {
+            "qty": 1,
+            "set": "neo",
+            "setName": "Kamigawa: Neon Dynasty",
+            "isFoil": false,
+            "collectorNumber": "280",
+            "scryfallId": "68f822b7-efc5-42c8-93ea-7dd17b4c3e7a"
+          },
+          {
             "qty": 4,
             "set": "m20",
             "setName": "Core Set 2020",
@@ -81275,14 +81258,6 @@
             "isFoil": false,
             "collectorNumber": "174",
             "scryfallId": "685ef7b5-ffad-4342-9a3a-f01a6d67d5e2"
-          },
-          {
-            "qty": 1,
-            "set": "neo",
-            "setName": "Kamigawa: Neon Dynasty",
-            "isFoil": false,
-            "collectorNumber": "280",
-            "scryfallId": "68f822b7-efc5-42c8-93ea-7dd17b4c3e7a"
           }
         ],
         "Nacho": [
@@ -81557,19 +81532,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "rix",
-            "setName": "Rivals of Ixalan",
-            "isFoil": false,
-            "collectorNumber": "184",
-            "scryfallId": "393e2aa2-110e-4824-a9c9-5a76cb2bec23"
-          },
-          {
-            "qty": 1,
             "set": "thb",
             "setName": "Theros Beyond Death",
             "isFoil": false,
             "collectorNumber": "240",
             "scryfallId": "590926db-279c-494a-b92d-680b8abf9699"
+          },
+          {
+            "qty": 1,
+            "set": "rix",
+            "setName": "Rivals of Ixalan",
+            "isFoil": false,
+            "collectorNumber": "184",
+            "scryfallId": "393e2aa2-110e-4824-a9c9-5a76cb2bec23"
           }
         ],
         "Nacho": [
@@ -81753,19 +81728,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "tsp",
-            "setName": "Time Spiral",
-            "isFoil": false,
-            "collectorNumber": "138",
-            "scryfallId": "4903171e-76b2-437d-8965-e871e47a3482"
-          },
-          {
-            "qty": 1,
             "set": "tsr",
             "setName": "Time Spiral Remastered",
             "isFoil": false,
             "collectorNumber": "147",
             "scryfallId": "278421ff-5324-44e5-b24f-dfbf9aa9b604"
+          },
+          {
+            "qty": 1,
+            "set": "tsp",
+            "setName": "Time Spiral",
+            "isFoil": false,
+            "collectorNumber": "138",
+            "scryfallId": "4903171e-76b2-437d-8965-e871e47a3482"
           }
         ],
         "Nacho": [
@@ -82811,19 +82786,19 @@
           },
           {
             "qty": 1,
-            "set": "soi",
-            "setName": "Shadows over Innistrad",
-            "isFoil": false,
-            "collectorNumber": "188",
-            "scryfallId": "40440487-5ff2-43da-aa06-c649bf972ef1"
-          },
-          {
-            "qty": 1,
             "set": "a25",
             "setName": "Masters 25",
             "isFoil": false,
             "collectorNumber": "155",
             "scryfallId": "116b3375-f937-4d53-afa2-0711d8e59379"
+          },
+          {
+            "qty": 1,
+            "set": "soi",
+            "setName": "Shadows over Innistrad",
+            "isFoil": false,
+            "collectorNumber": "188",
+            "scryfallId": "40440487-5ff2-43da-aa06-c649bf972ef1"
           }
         ],
         "Nacho": [
@@ -83623,11 +83598,11 @@
         "Fausto": [
           {
             "qty": 4,
-            "set": "m20",
-            "setName": "Core Set 2020",
+            "set": "m12",
+            "setName": "Magic 2012",
             "isFoil": false,
-            "collectorNumber": "78",
-            "scryfallId": "7a960516-3864-4a7a-8117-d25dec0dd665"
+            "collectorNumber": "79",
+            "scryfallId": "88439b79-f6f4-4d01-8404-a1e02f2aeb55"
           },
           {
             "qty": 3,
@@ -83639,11 +83614,11 @@
           },
           {
             "qty": 4,
-            "set": "m12",
-            "setName": "Magic 2012",
+            "set": "m20",
+            "setName": "Core Set 2020",
             "isFoil": false,
-            "collectorNumber": "79",
-            "scryfallId": "88439b79-f6f4-4d01-8404-a1e02f2aeb55"
+            "collectorNumber": "78",
+            "scryfallId": "7a960516-3864-4a7a-8117-d25dec0dd665"
           },
           {
             "qty": 1,
@@ -84120,19 +84095,19 @@
         "Fausto": [
           {
             "qty": 4,
-            "set": "mm2",
-            "setName": "Modern Masters 2015",
-            "isFoil": false,
-            "collectorNumber": "66",
-            "scryfallId": "59f26d0a-e9f3-442f-b5c6-8016cf736432"
-          },
-          {
-            "qty": 4,
             "set": "nph",
             "setName": "New Phyrexia",
             "isFoil": false,
             "collectorNumber": "48",
             "scryfallId": "70305148-23bd-41dd-9de5-13cf5ae591ae"
+          },
+          {
+            "qty": 4,
+            "set": "mm2",
+            "setName": "Modern Masters 2015",
+            "isFoil": false,
+            "collectorNumber": "66",
+            "scryfallId": "59f26d0a-e9f3-442f-b5c6-8016cf736432"
           }
         ],
         "Guillo": [
@@ -84674,18 +84649,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "m20",
-            "setName": "Core Set 2020",
-            "isFoil": true,
-            "collectorNumber": "241",
-            "scryfallId": "57db6ba8-f6c1-41be-8bee-93e573d052d7"
-          },
-          {
             "qty": 2,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
+            "collectorNumber": "241",
+            "scryfallId": "57db6ba8-f6c1-41be-8bee-93e573d052d7"
+          },
+          {
+            "qty": 1,
+            "set": "m20",
+            "setName": "Core Set 2020",
+            "isFoil": true,
             "collectorNumber": "241",
             "scryfallId": "57db6ba8-f6c1-41be-8bee-93e573d052d7"
           }
@@ -84908,19 +84883,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "mm2",
-            "setName": "Modern Masters 2015",
-            "isFoil": false,
-            "collectorNumber": "168",
-            "scryfallId": "6203e3d4-8998-41d6-9f7e-b68af0f1f8b5"
-          },
-          {
-            "qty": 1,
             "set": "zen",
             "setName": "Zendikar",
             "isFoil": false,
             "collectorNumber": "193",
             "scryfallId": "e8bd8b10-de86-4bb6-b49f-6ccb5297c81c"
+          },
+          {
+            "qty": 1,
+            "set": "mm2",
+            "setName": "Modern Masters 2015",
+            "isFoil": false,
+            "collectorNumber": "168",
+            "scryfallId": "6203e3d4-8998-41d6-9f7e-b68af0f1f8b5"
           }
         ]
       }
@@ -87601,18 +87576,18 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "eld",
-            "setName": "Throne of Eldraine",
-            "isFoil": true,
-            "collectorNumber": "183",
-            "scryfallId": "3538eba1-475a-4388-8a72-55ab7cd1027e"
-          },
-          {
             "qty": 3,
             "set": "eld",
             "setName": "Throne of Eldraine",
             "isFoil": false,
+            "collectorNumber": "183",
+            "scryfallId": "3538eba1-475a-4388-8a72-55ab7cd1027e"
+          },
+          {
+            "qty": 1,
+            "set": "eld",
+            "setName": "Throne of Eldraine",
+            "isFoil": true,
             "collectorNumber": "183",
             "scryfallId": "3538eba1-475a-4388-8a72-55ab7cd1027e"
           }
@@ -87683,19 +87658,19 @@
         "Fausto": [
           {
             "qty": 1,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": false,
-            "collectorNumber": "70",
-            "scryfallId": "5e227a63-abea-494e-9d66-6ff0a3da14ca"
-          },
-          {
-            "qty": 1,
             "set": "dgm",
             "setName": "Dragon's Maze",
             "isFoil": false,
             "collectorNumber": "20",
             "scryfallId": "86ea454f-b640-4a89-937f-bae05556292a"
+          },
+          {
+            "qty": 1,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": false,
+            "collectorNumber": "70",
+            "scryfallId": "5e227a63-abea-494e-9d66-6ff0a3da14ca"
           }
         ],
         "Nacho": [
@@ -88415,19 +88390,19 @@
         "Fausto": [
           {
             "qty": 3,
-            "set": "emn",
-            "setName": "Eldritch Moon",
-            "isFoil": false,
-            "collectorNumber": "178",
-            "scryfallId": "748f263e-efef-4033-8950-c58fd024a87f"
-          },
-          {
-            "qty": 3,
             "set": "m20",
             "setName": "Core Set 2020",
             "isFoil": false,
             "collectorNumber": "203",
             "scryfallId": "2c419a2b-4389-49bc-91f1-a613ffcbfa0b"
+          },
+          {
+            "qty": 3,
+            "set": "emn",
+            "setName": "Eldritch Moon",
+            "isFoil": false,
+            "collectorNumber": "178",
+            "scryfallId": "748f263e-efef-4033-8950-c58fd024a87f"
           }
         ],
         "Nacho": [
@@ -89184,20 +89159,20 @@
       "owners": {
         "Fausto": [
           {
-            "qty": 1,
-            "set": "10e",
-            "setName": "Tenth Edition",
-            "isFoil": false,
-            "collectorNumber": "62",
-            "scryfallId": "d7dbb437-9c76-4b87-99ba-1e24047dc3a6"
-          },
-          {
             "qty": 4,
             "set": "eld",
             "setName": "Throne of Eldraine",
             "isFoil": false,
             "collectorNumber": "37",
             "scryfallId": "3d1a3fec-39de-4223-9da2-22749a58cd62"
+          },
+          {
+            "qty": 1,
+            "set": "10e",
+            "setName": "Tenth Edition",
+            "isFoil": false,
+            "collectorNumber": "62",
+            "scryfallId": "d7dbb437-9c76-4b87-99ba-1e24047dc3a6"
           }
         ],
         "Nacho": [
@@ -100468,7 +100443,7 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 8,
+            "qty": 4,
             "set": "apc",
             "setName": "Apocalypse",
             "isFoil": false,
@@ -120842,19 +120817,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "f14",
-            "setName": "Friday Night Magic 2014",
-            "isFoil": true,
-            "collectorNumber": "4",
-            "scryfallId": "e3727c95-e411-4a98-95b5-cc4064f60ed2"
-          },
-          {
-            "qty": 1,
             "set": "m14",
             "setName": "Magic 2014",
             "isFoil": false,
             "collectorNumber": "227",
             "scryfallId": "1ad5a84b-ae9b-4ed1-a4de-b91bbf8ed0a5"
+          },
+          {
+            "qty": 1,
+            "set": "f14",
+            "setName": "Friday Night Magic 2014",
+            "isFoil": true,
+            "collectorNumber": "4",
+            "scryfallId": "e3727c95-e411-4a98-95b5-cc4064f60ed2"
           }
         ]
       }
@@ -124812,18 +124787,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": false,
-            "collectorNumber": "255",
-            "scryfallId": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
-          },
-          {
             "qty": 1,
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": true,
+            "collectorNumber": "255",
+            "scryfallId": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
+          },
+          {
+            "qty": 3,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": false,
             "collectorNumber": "255",
             "scryfallId": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57"
           }
@@ -128144,19 +128119,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "ima",
-            "setName": "Iconic Masters",
-            "isFoil": false,
-            "collectorNumber": "130",
-            "scryfallId": "d585cf04-b823-49c1-a33a-9cd8f3116eda"
-          },
-          {
-            "qty": 1,
             "set": "mma",
             "setName": "Modern Masters",
             "isFoil": false,
             "collectorNumber": "114",
             "scryfallId": "ff2a382b-f63a-4520-ab6e-a5428a5e61db"
+          },
+          {
+            "qty": 1,
+            "set": "ima",
+            "setName": "Iconic Masters",
+            "isFoil": false,
+            "collectorNumber": "130",
+            "scryfallId": "d585cf04-b823-49c1-a33a-9cd8f3116eda"
           }
         ]
       }
@@ -141156,18 +141131,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 8,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "102",
-            "scryfallId": "46daa9ac-0ac7-4df9-b9d2-e03ab5b56c72"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "102",
+            "scryfallId": "46daa9ac-0ac7-4df9-b9d2-e03ab5b56c72"
+          },
+          {
+            "qty": 8,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "102",
             "scryfallId": "46daa9ac-0ac7-4df9-b9d2-e03ab5b56c72"
           }
@@ -153359,18 +153334,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": true,
-            "collectorNumber": "188",
-            "scryfallId": "612cf954-f86c-4629-99df-4874d56fded3"
-          },
-          {
             "qty": 5,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
+            "collectorNumber": "188",
+            "scryfallId": "612cf954-f86c-4629-99df-4874d56fded3"
+          },
+          {
+            "qty": 1,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": true,
             "collectorNumber": "188",
             "scryfallId": "612cf954-f86c-4629-99df-4874d56fded3"
           }
@@ -163223,19 +163198,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 2,
-            "set": "c14",
-            "setName": "Commander 2014",
-            "isFoil": false,
-            "collectorNumber": "306",
-            "scryfallId": "4e12bfa5-1740-4caa-9265-c28af8d052a0"
-          },
-          {
-            "qty": 2,
             "set": "nph",
             "setName": "New Phyrexia",
             "isFoil": false,
             "collectorNumber": "165",
             "scryfallId": "db36c8e7-0c13-4f0d-9947-68cb0e9ea239"
+          },
+          {
+            "qty": 2,
+            "set": "c14",
+            "setName": "Commander 2014",
+            "isFoil": false,
+            "collectorNumber": "306",
+            "scryfallId": "4e12bfa5-1740-4caa-9265-c28af8d052a0"
           }
         ]
       }
@@ -173189,19 +173164,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "con",
-            "setName": "Conflux",
-            "isFoil": false,
-            "collectorNumber": "144",
-            "scryfallId": "568df642-3ad7-401c-a133-edb56970c3a1"
-          },
-          {
-            "qty": 1,
             "set": "h09",
             "setName": "Premium Deck Series: Slivers",
             "isFoil": true,
             "collectorNumber": "33",
             "scryfallId": "c6dbe3ae-b48d-4186-afdd-95cd7d65a84e"
+          },
+          {
+            "qty": 1,
+            "set": "con",
+            "setName": "Conflux",
+            "isFoil": false,
+            "collectorNumber": "144",
+            "scryfallId": "568df642-3ad7-401c-a133-edb56970c3a1"
           }
         ]
       }
@@ -178982,20 +178957,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 5,
-            "set": "isd",
-            "setName": "Innistrad",
-            "isFoil": false,
-            "collectorNumber": "246",
-            "scryfallId": "a48e7a7a-574f-4850-9697-8cb276a5812c"
-          },
-          {
             "qty": 3,
             "set": "ima",
             "setName": "Iconic Masters",
             "isFoil": false,
             "collectorNumber": "248",
             "scryfallId": "e03f2594-c6e8-4758-86b4-885d1dba3a91"
+          },
+          {
+            "qty": 5,
+            "set": "isd",
+            "setName": "Innistrad",
+            "isFoil": false,
+            "collectorNumber": "246",
+            "scryfallId": "a48e7a7a-574f-4850-9697-8cb276a5812c"
           },
           {
             "qty": 2,
@@ -191710,20 +191685,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "f12",
-            "setName": "Friday Night Magic 2012",
-            "isFoil": true,
-            "collectorNumber": "3",
-            "scryfallId": "f8442521-57b8-4353-b6d0-61f1837567e1"
-          },
-          {
             "qty": 3,
             "set": "wwk",
             "setName": "Worldwake",
             "isFoil": false,
             "collectorNumber": "145",
             "scryfallId": "fdcf5c0f-9d18-406d-a930-c179a781264f"
+          },
+          {
+            "qty": 1,
+            "set": "f12",
+            "setName": "Friday Night Magic 2012",
+            "isFoil": true,
+            "collectorNumber": "3",
+            "scryfallId": "f8442521-57b8-4353-b6d0-61f1837567e1"
           }
         ]
       }
@@ -204956,18 +204931,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "m11",
-            "setName": "Magic 2011",
-            "isFoil": true,
-            "collectorNumber": "160",
-            "scryfallId": "b39aea56-5c56-4241-81c9-928c3253d7c9"
-          },
-          {
             "qty": 4,
             "set": "m11",
             "setName": "Magic 2011",
             "isFoil": false,
+            "collectorNumber": "160",
+            "scryfallId": "b39aea56-5c56-4241-81c9-928c3253d7c9"
+          },
+          {
+            "qty": 1,
+            "set": "m11",
+            "setName": "Magic 2011",
+            "isFoil": true,
             "collectorNumber": "160",
             "scryfallId": "b39aea56-5c56-4241-81c9-928c3253d7c9"
           }
@@ -228243,19 +228218,19 @@
           },
           {
             "qty": 1,
-            "set": "pkld",
-            "setName": "Kaladesh Promos",
-            "isFoil": true,
-            "collectorNumber": "136s",
-            "scryfallId": "eb895f4d-8d3a-450a-9611-c5704decd444"
-          },
-          {
-            "qty": 1,
             "set": "kld",
             "setName": "Kaladesh",
             "isFoil": true,
             "collectorNumber": "136",
             "scryfallId": "b3525ad1-3c17-4959-ab61-ae0e784c526a"
+          },
+          {
+            "qty": 1,
+            "set": "pkld",
+            "setName": "Kaladesh Promos",
+            "isFoil": true,
+            "collectorNumber": "136s",
+            "scryfallId": "eb895f4d-8d3a-450a-9611-c5704decd444"
           }
         ]
       }
@@ -233319,6 +233294,14 @@
             "qty": 1,
             "set": "m12",
             "setName": "Magic 2012",
+            "isFoil": false,
+            "collectorNumber": "147",
+            "scryfallId": "e04c24cb-3c3b-4a35-9694-db512bf394fa"
+          },
+          {
+            "qty": 1,
+            "set": "m12",
+            "setName": "Magic 2012",
             "isFoil": true,
             "collectorNumber": "147",
             "scryfallId": "e04c24cb-3c3b-4a35-9694-db512bf394fa"
@@ -233330,14 +233313,6 @@
             "isFoil": false,
             "collectorNumber": "146",
             "scryfallId": "f1e4a028-6462-4373-9864-a8adfc78d52b"
-          },
-          {
-            "qty": 1,
-            "set": "m12",
-            "setName": "Magic 2012",
-            "isFoil": false,
-            "collectorNumber": "147",
-            "scryfallId": "e04c24cb-3c3b-4a35-9694-db512bf394fa"
           }
         ]
       }
@@ -235398,20 +235373,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 5,
-            "set": "f12",
-            "setName": "Friday Night Magic 2012",
-            "isFoil": true,
-            "collectorNumber": "11",
-            "scryfallId": "c39677b8-9a43-4e62-a83a-4a9d6372310b"
-          },
-          {
             "qty": 1,
             "set": "avr",
             "setName": "Avacyn Restored",
             "isFoil": true,
             "collectorNumber": "149",
             "scryfallId": "c983e879-d9d2-47cc-9958-506711ca80cd"
+          },
+          {
+            "qty": 5,
+            "set": "f12",
+            "setName": "Friday Night Magic 2012",
+            "isFoil": true,
+            "collectorNumber": "11",
+            "scryfallId": "c39677b8-9a43-4e62-a83a-4a9d6372310b"
           }
         ]
       }
@@ -236956,20 +236931,20 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "roe",
-            "setName": "Rise of the Eldrazi",
-            "isFoil": false,
-            "collectorNumber": "227",
-            "scryfallId": "315924c9-77e3-405b-9bbf-852ed563c6e3"
-          },
-          {
             "qty": 1,
             "set": "ddp",
             "setName": "Duel Decks: Zendikar vs. Eldrazi",
             "isFoil": false,
             "collectorNumber": "68",
             "scryfallId": "c42049e2-fe4e-4fe9-9599-faf1af50b97d"
+          },
+          {
+            "qty": 2,
+            "set": "roe",
+            "setName": "Rise of the Eldrazi",
+            "isFoil": false,
+            "collectorNumber": "227",
+            "scryfallId": "315924c9-77e3-405b-9bbf-852ed563c6e3"
           }
         ]
       }
@@ -249116,19 +249091,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 2,
-            "set": "ice",
-            "setName": "Ice Age",
-            "isFoil": false,
-            "collectorNumber": "379",
-            "scryfallId": "ccd3afb3-5574-4f2d-adbe-969a428f1c63"
-          },
-          {
-            "qty": 2,
             "set": "csp",
             "setName": "Coldsnap",
             "isFoil": false,
             "collectorNumber": "154",
             "scryfallId": "0dc9a6d1-a1ca-4b8f-894d-71c2a9933f79"
+          },
+          {
+            "qty": 2,
+            "set": "ice",
+            "setName": "Ice Age",
+            "isFoil": false,
+            "collectorNumber": "379",
+            "scryfallId": "ccd3afb3-5574-4f2d-adbe-969a428f1c63"
           }
         ]
       }
@@ -250504,6 +250479,21 @@
             "isFoil": false,
             "collectorNumber": "197",
             "scryfallId": "a4fab67f-00c2-4125-9262-d21a29411797"
+          }
+        ]
+      }
+    },
+    "esior, wardwing familiar": {
+      "name": "Esior, Wardwing Familiar",
+      "owners": {
+        "Rodrigo Deganutti": [
+          {
+            "qty": 1,
+            "set": "cmr",
+            "setName": "Commander Legends",
+            "isFoil": false,
+            "collectorNumber": "67",
+            "scryfallId": "86958821-76eb-43a5-974b-7c945e826a66"
           }
         ]
       }
@@ -253694,18 +253684,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "105",
-            "scryfallId": "6dff14cd-b60b-48f4-9d9f-c9019b55df4c"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "105",
+            "scryfallId": "6dff14cd-b60b-48f4-9d9f-c9019b55df4c"
+          },
+          {
+            "qty": 3,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "105",
             "scryfallId": "6dff14cd-b60b-48f4-9d9f-c9019b55df4c"
           }
@@ -253817,18 +253807,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "99",
-            "scryfallId": "5793b8eb-2fc5-454d-8fa2-20346fef167a"
-          },
-          {
             "qty": 1,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": true,
+            "collectorNumber": "99",
+            "scryfallId": "5793b8eb-2fc5-454d-8fa2-20346fef167a"
+          },
+          {
+            "qty": 2,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": false,
             "collectorNumber": "99",
             "scryfallId": "5793b8eb-2fc5-454d-8fa2-20346fef167a"
           }
@@ -254601,18 +254591,18 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": true,
-            "collectorNumber": "107",
-            "scryfallId": "ea174cea-40e5-424e-9734-e39aae6c6b17"
-          },
-          {
             "qty": 8,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
+            "collectorNumber": "107",
+            "scryfallId": "ea174cea-40e5-424e-9734-e39aae6c6b17"
+          },
+          {
+            "qty": 1,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": true,
             "collectorNumber": "107",
             "scryfallId": "ea174cea-40e5-424e-9734-e39aae6c6b17"
           }
@@ -260686,14 +260676,6 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "10e",
-            "setName": "Tenth Edition",
-            "isFoil": true,
-            "collectorNumber": "213",
-            "scryfallId": "723fb62e-735a-4ca6-9d38-f1c3944fe69a"
-          },
-          {
             "qty": 7,
             "set": "p08",
             "setName": "Magic Player Rewards 2008",
@@ -260708,6 +260690,14 @@
             "isFoil": false,
             "collectorNumber": "51",
             "scryfallId": "f23dff46-e040-4cba-890a-97c2899701f2"
+          },
+          {
+            "qty": 1,
+            "set": "10e",
+            "setName": "Tenth Edition",
+            "isFoil": true,
+            "collectorNumber": "213",
+            "scryfallId": "723fb62e-735a-4ca6-9d38-f1c3944fe69a"
           },
           {
             "qty": 2,
@@ -264159,7 +264149,7 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
+            "qty": 1,
             "set": "csp",
             "setName": "Coldsnap",
             "isFoil": false,
@@ -281730,7 +281720,7 @@
         ],
         "Bruno (Sta Fe)": [
           {
-            "qty": 5,
+            "qty": 2,
             "set": "avr",
             "setName": "Avacyn Restored",
             "isFoil": false,
@@ -290119,8 +290109,8 @@
             "set": "pdtk",
             "setName": "Dragons of Tarkir Promos",
             "isFoil": true,
-            "collectorNumber": "162s",
-            "scryfallId": "0b0f5ee8-9ee3-45d6-8028-77d9a8c1a401"
+            "collectorNumber": "162",
+            "scryfallId": "06287e93-0da9-4526-88a9-7dda7662e777"
           }
         ]
       }
@@ -290604,19 +290594,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "p8ed",
-            "setName": "Eighth Edition Promos",
-            "isFoil": true,
-            "collectorNumber": "216★",
-            "scryfallId": "1e0b6ca1-9008-48dc-8103-2fe4def3c345"
-          },
-          {
-            "qty": 1,
             "set": "8ed",
             "setName": "Eighth Edition",
             "isFoil": false,
             "collectorNumber": "216",
             "scryfallId": "d805f1f4-ac45-404d-b52c-4d5eb019e24a"
+          },
+          {
+            "qty": 1,
+            "set": "p8ed",
+            "setName": "Eighth Edition Promos",
+            "isFoil": true,
+            "collectorNumber": "216★",
+            "scryfallId": "1e0b6ca1-9008-48dc-8103-2fe4def3c345"
           }
         ]
       }
@@ -291258,19 +291248,19 @@
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
-            "set": "proe",
-            "setName": "Rise of the Eldrazi Promos",
-            "isFoil": true,
-            "collectorNumber": "156★",
-            "scryfallId": "72c0427d-4666-407d-b5f6-03836dff52ae"
-          },
-          {
-            "qty": 1,
             "set": "roe",
             "setName": "Rise of the Eldrazi",
             "isFoil": false,
             "collectorNumber": "156",
             "scryfallId": "b2159a7d-e37a-4c43-a7b9-1e7179a7e43b"
+          },
+          {
+            "qty": 1,
+            "set": "proe",
+            "setName": "Rise of the Eldrazi Promos",
+            "isFoil": true,
+            "collectorNumber": "156★",
+            "scryfallId": "72c0427d-4666-407d-b5f6-03836dff52ae"
           }
         ]
       }
@@ -291748,17 +291738,17 @@
             "qty": 2,
             "set": "hob",
             "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "97",
-            "scryfallId": "7c5c6f1c-35cf-4172-b5a1-b73222b0723b"
+            "isFoil": true,
+            "collectorNumber": "203",
+            "scryfallId": "ccf2923e-5358-4e40-bc64-2953ac2d1692"
           },
           {
             "qty": 2,
             "set": "hob",
             "setName": "The Hobbit",
-            "isFoil": true,
-            "collectorNumber": "97",
-            "scryfallId": "7c5c6f1c-35cf-4172-b5a1-b73222b0723b"
+            "isFoil": false,
+            "collectorNumber": "203",
+            "scryfallId": "ccf2923e-5358-4e40-bc64-2953ac2d1692"
           }
         ]
       }
@@ -291888,20 +291878,20 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
-            "set": "bng",
-            "setName": "Born of the Gods",
-            "isFoil": false,
-            "collectorNumber": "94",
-            "scryfallId": "66ea1aeb-bd42-4960-b40f-e7c2fd1efb5c"
-          },
-          {
             "qty": 5,
             "set": "pbng",
             "setName": "Born of the Gods Promos",
             "isFoil": true,
             "collectorNumber": "94★",
             "scryfallId": "9cf2cea6-0356-4036-9472-cf45ee225702"
+          },
+          {
+            "qty": 3,
+            "set": "bng",
+            "setName": "Born of the Gods",
+            "isFoil": false,
+            "collectorNumber": "94",
+            "scryfallId": "66ea1aeb-bd42-4960-b40f-e7c2fd1efb5c"
           }
         ]
       }
@@ -292355,20 +292345,20 @@
             "scryfallId": "e8371c83-d7c5-4432-8511-cb3c1dc7d59f"
           },
           {
-            "qty": 1,
-            "set": "m14",
-            "setName": "Magic 2014",
-            "isFoil": false,
-            "collectorNumber": "134",
-            "scryfallId": "ca08d3ce-a3a7-49ca-aa2f-4dcdacbf923d"
-          },
-          {
             "qty": 2,
             "set": "pm12",
             "setName": "Magic 2012 Promos",
             "isFoil": true,
             "collectorNumber": "126★",
             "scryfallId": "c7c319cd-74ed-4ad8-ac0f-efb932bf5813"
+          },
+          {
+            "qty": 1,
+            "set": "m14",
+            "setName": "Magic 2014",
+            "isFoil": false,
+            "collectorNumber": "134",
+            "scryfallId": "ca08d3ce-a3a7-49ca-aa2f-4dcdacbf923d"
           }
         ]
       }
@@ -292626,18 +292616,18 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "mmq",
-            "setName": "Mercadian Masques",
-            "isFoil": false,
-            "collectorNumber": "172",
-            "scryfallId": "dafea45d-be00-428d-a127-70e6a14efe3f"
-          },
-          {
             "qty": 1,
             "set": "mmq",
             "setName": "Mercadian Masques",
             "isFoil": true,
+            "collectorNumber": "172",
+            "scryfallId": "dafea45d-be00-428d-a127-70e6a14efe3f"
+          },
+          {
+            "qty": 2,
+            "set": "mmq",
+            "setName": "Mercadian Masques",
+            "isFoil": false,
             "collectorNumber": "172",
             "scryfallId": "dafea45d-be00-428d-a127-70e6a14efe3f"
           }
@@ -299881,20 +299871,20 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "ddf",
-            "setName": "Duel Decks: Elspeth vs. Tezzeret",
-            "isFoil": false,
-            "collectorNumber": "75",
-            "scryfallId": "754c84c8-455d-4562-99b6-dd1c22fcb5bc"
-          },
-          {
             "qty": 2,
             "set": "mrd",
             "setName": "Mirrodin",
             "isFoil": false,
             "collectorNumber": "284",
             "scryfallId": "c96d7230-c7ca-4613-ae7e-88a0e6270b98"
+          },
+          {
+            "qty": 1,
+            "set": "ddf",
+            "setName": "Duel Decks: Elspeth vs. Tezzeret",
+            "isFoil": false,
+            "collectorNumber": "75",
+            "scryfallId": "754c84c8-455d-4562-99b6-dd1c22fcb5bc"
           }
         ]
       }
@@ -299964,7 +299954,7 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 3,
+            "qty": 2,
             "set": "nem",
             "setName": "Nemesis",
             "isFoil": false,
@@ -299979,20 +299969,20 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 1,
-            "set": "wwk",
-            "setName": "Worldwake",
-            "isFoil": false,
-            "collectorNumber": "140",
-            "scryfallId": "4e396df7-9931-43f6-b009-27cf93c4a3e5"
-          },
-          {
             "qty": 2,
             "set": "10e",
             "setName": "Tenth Edition",
             "isFoil": false,
             "collectorNumber": "356",
             "scryfallId": "8a8042ec-5306-4851-9854-f05ed7e1acf6"
+          },
+          {
+            "qty": 1,
+            "set": "wwk",
+            "setName": "Worldwake",
+            "isFoil": false,
+            "collectorNumber": "140",
+            "scryfallId": "4e396df7-9931-43f6-b009-27cf93c4a3e5"
           }
         ]
       }
@@ -300047,18 +300037,18 @@
       "owners": {
         "Bruno (Sta Fe)": [
           {
-            "qty": 2,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": true,
-            "collectorNumber": "186",
-            "scryfallId": "2fbd0584-81a7-4c47-8af1-1c8635899a97"
-          },
-          {
             "qty": 4,
             "set": "hob",
             "setName": "The Hobbit",
             "isFoil": false,
+            "collectorNumber": "186",
+            "scryfallId": "2fbd0584-81a7-4c47-8af1-1c8635899a97"
+          },
+          {
+            "qty": 2,
+            "set": "hob",
+            "setName": "The Hobbit",
+            "isFoil": true,
             "collectorNumber": "186",
             "scryfallId": "2fbd0584-81a7-4c47-8af1-1c8635899a97"
           }

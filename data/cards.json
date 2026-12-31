@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T13:39:39.124Z",
+  "lastUpdated": "2026-12-31T13:53:20.016Z",
   "owners": [
     {
       "name": "Fausto",
@@ -29,7 +29,7 @@
     {
       "name": "Licha",
       "hasPhone": true,
-      "cardCount": 86
+      "cardCount": 98
     },
     {
       "name": "Lucho",
@@ -39,7 +39,7 @@
     {
       "name": "Rodrigo Deganutti",
       "hasPhone": true,
-      "cardCount": 1746
+      "cardCount": 1731
     },
     {
       "name": "Guille A.",
@@ -24397,7 +24397,7 @@
         ],
         "Licha": [
           {
-            "qty": 3,
+            "qty": 2,
             "set": "plst",
             "setName": "The List",
             "isFoil": false,
@@ -34686,16 +34686,6 @@
             "isFoil": false,
             "collectorNumber": "11",
             "scryfallId": "a53eb840-039d-4c45-b701-d58cb26b1a6c"
-          }
-        ],
-        "Licha": [
-          {
-            "qty": 1,
-            "set": "fra",
-            "setName": "Reality Fracture",
-            "isFoil": false,
-            "collectorNumber": "360",
-            "scryfallId": "cdf66481-bbc2-4fba-a88c-c19122bbb31a"
           }
         ]
       }
@@ -56746,6 +56736,16 @@
             "isFoil": false,
             "collectorNumber": "364",
             "scryfallId": "dad9d807-316a-4707-949c-9b826b971a83"
+          }
+        ],
+        "Licha": [
+          {
+            "qty": 2,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": true,
+            "collectorNumber": "211",
+            "scryfallId": "8f6c2a5e-fe13-407c-aadd-c9caf2884ff1"
           }
         ],
         "Lucho": [
@@ -89851,6 +89851,16 @@
             "scryfallId": "84319dfb-eaf7-4b98-8c4f-30f5e779591b"
           }
         ],
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "2xm",
+            "setName": "Double Masters",
+            "isFoil": true,
+            "collectorNumber": "114",
+            "scryfallId": "24da9431-7e52-44f5-bc18-2f2d8a4ca81e"
+          }
+        ],
         "Jona": [
           {
             "qty": 1,
@@ -92344,16 +92354,6 @@
             "isFoil": false,
             "collectorNumber": "14",
             "scryfallId": "262d6907-f598-433a-8a11-cb8fd96a4adf"
-          }
-        ],
-        "Licha": [
-          {
-            "qty": 1,
-            "set": "hob",
-            "setName": "The Hobbit",
-            "isFoil": false,
-            "collectorNumber": "29",
-            "scryfallId": "3aa29fe8-1687-486f-b4df-c04977869ab1"
           }
         ],
         "Rodrigo Deganutti": [
@@ -106183,16 +106183,6 @@
             "isFoil": false,
             "collectorNumber": "303",
             "scryfallId": "3d99f4cd-7f6d-4f1a-a1d9-f8c3b6645038"
-          }
-        ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "clb",
-            "setName": "Commander Legends: Battle for Baldur's Gate",
-            "isFoil": false,
-            "collectorNumber": "442",
-            "scryfallId": "44c435b6-4010-4bb6-b645-67732b1ebeab"
           }
         ],
         "Guille A.": [
@@ -127938,12 +127928,12 @@
         ],
         "Licha": [
           {
-            "qty": 1,
-            "set": "msc",
-            "setName": "Marvel Super Heroes Commander",
+            "qty": 2,
+            "set": "soc",
+            "setName": "Secrets of Strixhaven Commander",
             "isFoil": false,
-            "collectorNumber": "247",
-            "scryfallId": "afc12892-4978-4442-ace5-c4dea5c0ee00"
+            "collectorNumber": "375",
+            "scryfallId": "25a1cd4f-be6c-4e05-93ba-9e393cec76df"
           }
         ],
         "Rodrigo Deganutti": [
@@ -134919,16 +134909,6 @@
             "collectorNumber": "101",
             "scryfallId": "812d0f15-f738-4644-9d29-2589d7e66915"
           }
-        ],
-        "Licha": [
-          {
-            "qty": 4,
-            "set": "thb",
-            "setName": "Theros Beyond Death",
-            "isFoil": false,
-            "collectorNumber": "101",
-            "scryfallId": "812d0f15-f738-4644-9d29-2589d7e66915"
-          }
         ]
       }
     },
@@ -141300,16 +141280,6 @@
             "collectorNumber": "188",
             "scryfallId": "83b58eef-869d-487d-a765-bfb1891d7317"
           }
-        ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "gpt",
-            "setName": "Guildpact",
-            "isFoil": false,
-            "collectorNumber": "159",
-            "scryfallId": "666f455e-3a3d-475d-b67a-a1fdd74820eb"
-          }
         ]
       }
     },
@@ -147563,16 +147533,6 @@
             "scryfallId": "660cf964-ae3d-46c1-932f-b65d91643776"
           }
         ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "ori",
-            "setName": "Magic Origins",
-            "isFoil": false,
-            "collectorNumber": "248",
-            "scryfallId": "924d4025-a6f7-4ab0-8f0d-f4ba9ed0a232"
-          }
-        ],
         "Alex": [
           {
             "qty": 1,
@@ -148183,16 +148143,6 @@
             "set": "sos",
             "setName": "Secrets of Strixhaven",
             "isFoil": false,
-            "collectorNumber": "200",
-            "scryfallId": "5fe70295-e550-4577-a341-dab6c25aabfd"
-          }
-        ],
-        "Licha": [
-          {
-            "qty": 1,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": true,
             "collectorNumber": "200",
             "scryfallId": "5fe70295-e550-4577-a341-dab6c25aabfd"
           }
@@ -181648,7 +181598,7 @@
         ],
         "Licha": [
           {
-            "qty": 3,
+            "qty": 2,
             "set": "plst",
             "setName": "The List",
             "isFoil": false,
@@ -215952,16 +215902,6 @@
             "scryfallId": "89d94c28-ea2e-4a3d-935f-6b2d9f2efc7a"
           }
         ],
-        "Licha": [
-          {
-            "qty": 3,
-            "set": "j22",
-            "setName": "Jumpstart 2022",
-            "isFoil": false,
-            "collectorNumber": "651",
-            "scryfallId": "31eee7a7-af13-4de5-9f4b-5f803335cfc5"
-          }
-        ],
         "Lucho": [
           {
             "qty": 1,
@@ -218768,16 +218708,6 @@
             "collectorNumber": "212",
             "scryfallId": "bcfaa19e-995e-447d-a0a2-46e5d117d5ec"
           }
-        ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "rna",
-            "setName": "Ravnica Allegiance",
-            "isFoil": false,
-            "collectorNumber": "212",
-            "scryfallId": "bcfaa19e-995e-447d-a0a2-46e5d117d5ec"
-          }
         ]
       }
     },
@@ -220030,6 +219960,16 @@
             "isFoil": false,
             "collectorNumber": "308",
             "scryfallId": "54fe029f-e173-4a16-bdb4-394847b4e50b"
+          }
+        ],
+        "Licha": [
+          {
+            "qty": 4,
+            "set": "psos",
+            "setName": "Secrets of Strixhaven Promos",
+            "isFoil": true,
+            "collectorNumber": "263p",
+            "scryfallId": "26e53f39-f119-461e-8214-9ceea0bf5483"
           }
         ],
         "Rodrigo Deganutti": [
@@ -223513,16 +223453,6 @@
         "Angie": [
           {
             "qty": 1,
-            "set": "eoe",
-            "setName": "Edge of Eternities",
-            "isFoil": false,
-            "collectorNumber": "24",
-            "scryfallId": "635245e9-c27f-4a51-a6f1-bae62e696542"
-          }
-        ],
-        "Licha": [
-          {
-            "qty": 2,
             "set": "eoe",
             "setName": "Edge of Eternities",
             "isFoil": false,
@@ -232827,6 +232757,21 @@
         ]
       }
     },
+    "basri ket": {
+      "name": "Basri Ket",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "m21",
+            "setName": "Core Set 2021",
+            "isFoil": true,
+            "collectorNumber": "286",
+            "scryfallId": "ca854101-5a9b-455d-bf47-ad8f3d57afa7"
+          }
+        ]
+      }
+    },
     "scavenging ooze": {
       "name": "Scavenging Ooze",
       "owners": {
@@ -232862,8 +232807,23 @@
         ]
       }
     },
-    "ghalta, primal hunger": {
-      "name": "Ghalta, Primal Hunger",
+    "selfless savior": {
+      "name": "Selfless Savior",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 2,
+            "set": "m21",
+            "setName": "Core Set 2021",
+            "isFoil": false,
+            "collectorNumber": "36",
+            "scryfallId": "6911759c-7177-402c-a95a-f9f46efaf521"
+          }
+        ]
+      }
+    },
+    "drakuseth, maw of flames": {
+      "name": "Drakuseth, Maw of Flames",
       "owners": {
         "Licha": [
           {
@@ -232871,18 +232831,8 @@
             "set": "fdn",
             "setName": "Foundations",
             "isFoil": false,
-            "collectorNumber": "222",
-            "scryfallId": "6a9c39e4-a8cf-42dd-8d0e-45634b335546"
-          }
-        ],
-        "Manuel Venturini (Sta Fe)": [
-          {
-            "qty": 1,
-            "set": "rix",
-            "setName": "Rivals of Ixalan",
-            "isFoil": false,
-            "collectorNumber": "130",
-            "scryfallId": "0104b5b3-9376-4ad7-9a77-3e564e9c42e6"
+            "collectorNumber": "193",
+            "scryfallId": "029b1edb-e1de-4f1c-81df-8d17f4920318"
           }
         ]
       }
@@ -232923,6 +232873,31 @@
             "isFoil": false,
             "collectorNumber": "310",
             "scryfallId": "be938240-214d-4726-ba2a-aaedc5bbe7ba"
+          }
+        ]
+      }
+    },
+    "shivan reef": {
+      "name": "Shivan Reef",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 4,
+            "set": "soc",
+            "setName": "Secrets of Strixhaven Commander",
+            "isFoil": false,
+            "collectorNumber": "404",
+            "scryfallId": "e13d0982-2542-4770-8e93-637478a0f84a"
+          }
+        ],
+        "Rodrigo Deganutti": [
+          {
+            "qty": 1,
+            "set": "9ed",
+            "setName": "Ninth Edition",
+            "isFoil": false,
+            "collectorNumber": "324",
+            "scryfallId": "eea38777-e67d-40a5-9301-d4e6d3819899"
           }
         ]
       }
@@ -232995,6 +232970,21 @@
         ]
       }
     },
+    "knight of autumn": {
+      "name": "Knight of Autumn",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "grn",
+            "setName": "Guilds of Ravnica",
+            "isFoil": false,
+            "collectorNumber": "183",
+            "scryfallId": "3028075c-5fc5-4942-a984-1ffcf7a8933d"
+          }
+        ]
+      }
+    },
     "thousand-year storm": {
       "name": "Thousand-Year Storm",
       "owners": {
@@ -233020,6 +233010,21 @@
         ]
       }
     },
+    "spirebluff canal": {
+      "name": "Spirebluff Canal",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": false,
+            "collectorNumber": "249",
+            "scryfallId": "4e587ea7-0632-4789-ba75-3c410da2bb96"
+          }
+        ]
+      }
+    },
     "voice of resurgence": {
       "name": "Voice of Resurgence",
       "owners": {
@@ -233031,6 +233036,21 @@
             "isFoil": false,
             "collectorNumber": "14",
             "scryfallId": "5ace0449-74a0-476b-8215-af18040d47e9"
+          }
+        ]
+      }
+    },
+    "reckless rage": {
+      "name": "Reckless Rage",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 4,
+            "set": "plst",
+            "setName": "The List",
+            "isFoil": false,
+            "collectorNumber": "RIX-110",
+            "scryfallId": "7413d321-d39f-442d-afe7-755c855864e2"
           }
         ]
       }
@@ -233050,27 +233070,47 @@
         ]
       }
     },
-    "youthful valkyrie": {
-      "name": "Youthful Valkyrie",
+    "the world tree": {
+      "name": "The World Tree",
       "owners": {
         "Licha": [
           {
             "qty": 1,
-            "set": "fdn",
-            "setName": "Foundations",
+            "set": "plst",
+            "setName": "The List",
             "isFoil": false,
-            "collectorNumber": "149",
-            "scryfallId": "9d795f79-c3a5-4ea1-a5cf-1ce73d6837b6"
+            "collectorNumber": "KHM-275",
+            "scryfallId": "d93769a3-9419-4f60-8a75-495050ba4fa3"
           }
-        ],
-        "Rodrigo Deganutti": [
+        ]
+      }
+    },
+    "jorn, god of winter // kaldring, the rimestaff": {
+      "name": "Jorn, God of Winter // Kaldring, the Rimestaff",
+      "owners": {
+        "Licha": [
           {
             "qty": 1,
-            "set": "fdn",
-            "setName": "Foundations",
+            "set": "khm",
+            "setName": "Kaldheim",
             "isFoil": false,
-            "collectorNumber": "149",
-            "scryfallId": "9d795f79-c3a5-4ea1-a5cf-1ce73d6837b6"
+            "collectorNumber": "179",
+            "scryfallId": "c697548f-925b-405e-970a-4e78067d5c8e"
+          }
+        ]
+      }
+    },
+    "prosperous innkeeper": {
+      "name": "Prosperous Innkeeper",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 2,
+            "set": "afr",
+            "setName": "Adventures in the Forgotten Realms",
+            "isFoil": false,
+            "collectorNumber": "402",
+            "scryfallId": "ea414698-5f87-461b-b1b2-b317b929280f"
           }
         ]
       }
@@ -233090,6 +233130,76 @@
         ]
       }
     },
+    "gleeful demolition": {
+      "name": "Gleeful Demolition",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "one",
+            "setName": "Phyrexia: All Will Be One",
+            "isFoil": false,
+            "collectorNumber": "134",
+            "scryfallId": "a3e4efa6-5783-4a51-99c6-116d1a8f01cf"
+          }
+        ],
+        "Rodrigo Deganutti": [
+          {
+            "qty": 1,
+            "set": "one",
+            "setName": "Phyrexia: All Will Be One",
+            "isFoil": true,
+            "collectorNumber": "134",
+            "scryfallId": "a3e4efa6-5783-4a51-99c6-116d1a8f01cf"
+          }
+        ]
+      }
+    },
+    "invasion of innistrad // deluge of the dead": {
+      "name": "Invasion of Innistrad // Deluge of the Dead",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "mom",
+            "setName": "March of the Machine",
+            "isFoil": false,
+            "collectorNumber": "115",
+            "scryfallId": "77720d2e-2b7b-492b-852c-eea5061eb31b"
+          }
+        ]
+      }
+    },
+    "monstrous rage": {
+      "name": "Monstrous Rage",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 3,
+            "set": "soa",
+            "setName": "Secrets of Strixhaven Mystical Archive",
+            "isFoil": false,
+            "collectorNumber": "45",
+            "scryfallId": "4b2e000b-a147-443b-9138-9ff2d16c0422"
+          }
+        ]
+      }
+    },
+    "sandstorm salvager": {
+      "name": "Sandstorm Salvager",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "pbig",
+            "setName": "The Big Score Promos",
+            "isFoil": true,
+            "collectorNumber": "19p",
+            "scryfallId": "20619a08-1d10-4e55-a174-20d6b8097538"
+          }
+        ]
+      }
+    },
     "leyline of hope": {
       "name": "Leyline of Hope",
       "owners": {
@@ -233101,6 +233211,21 @@
             "isFoil": false,
             "collectorNumber": "18",
             "scryfallId": "40960e47-3065-485e-aede-29a62411034e"
+          }
+        ]
+      }
+    },
+    "high-society hunter": {
+      "name": "High-Society Hunter",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "fdn",
+            "setName": "Foundations",
+            "isFoil": false,
+            "collectorNumber": "61",
+            "scryfallId": "51da4a4b-ea12-4169-a7cf-eb4427f13e84"
           }
         ]
       }
@@ -233150,6 +233275,21 @@
         ]
       }
     },
+    "barrensteppe siege": {
+      "name": "Barrensteppe Siege",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "ptdm",
+            "setName": "Tarkir: Dragonstorm Promos",
+            "isFoil": false,
+            "collectorNumber": "171p",
+            "scryfallId": "d0eaa671-1629-4496-9f0c-83247eec35d6"
+          }
+        ]
+      }
+    },
     "taigam, master opportunist": {
       "name": "Taigam, Master Opportunist",
       "owners": {
@@ -233176,6 +233316,21 @@
             "isFoil": false,
             "collectorNumber": "127p",
             "scryfallId": "4e89720b-6a67-4a08-907e-0e55aecdf341"
+          }
+        ]
+      }
+    },
+    "hollowmurk siege": {
+      "name": "Hollowmurk Siege",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "ptdm",
+            "setName": "Tarkir: Dragonstorm Promos",
+            "isFoil": true,
+            "collectorNumber": "192p",
+            "scryfallId": "b623baaf-9c33-4cc8-9c95-7c2946c45de9"
           }
         ]
       }
@@ -233210,6 +233365,76 @@
         ]
       }
     },
+    "aang's iceberg": {
+      "name": "Aang's Iceberg",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "tla",
+            "setName": "Avatar: The Last Airbender",
+            "isFoil": false,
+            "collectorNumber": "5",
+            "scryfallId": "720fbd87-b1c1-4b3b-97a1-46b943b115e3"
+          }
+        ],
+        "Lucho": [
+          {
+            "qty": 1,
+            "set": "tla",
+            "setName": "Avatar: The Last Airbender",
+            "isFoil": false,
+            "collectorNumber": "5",
+            "scryfallId": "720fbd87-b1c1-4b3b-97a1-46b943b115e3"
+          }
+        ]
+      }
+    },
+    "sokka, bold boomeranger": {
+      "name": "Sokka, Bold Boomeranger",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "tla",
+            "setName": "Avatar: The Last Airbender",
+            "isFoil": true,
+            "collectorNumber": "240",
+            "scryfallId": "4a1f1472-55b4-450d-8e4d-7297130a0cf3"
+          }
+        ]
+      }
+    },
+    "bristlebane battler": {
+      "name": "Bristlebane Battler",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "pecl",
+            "setName": "Lorwyn Eclipsed Promos",
+            "isFoil": true,
+            "collectorNumber": "168p",
+            "scryfallId": "bee6b7ba-bc2d-4d73-846a-f6b315a03f9d"
+          }
+        ]
+      }
+    },
+    "triceraton commander": {
+      "name": "Triceraton Commander",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "tmt",
+            "setName": "Teenage Mutant Ninja Turtles",
+            "isFoil": true,
+            "collectorNumber": "25",
+            "scryfallId": "6445b690-71ce-4371-ae9c-bac0e70dda81"
+          }
+        ]
+      }
+    },
     "the dawning archaic": {
       "name": "The Dawning Archaic",
       "owners": {
@@ -233221,6 +233446,36 @@
             "isFoil": false,
             "collectorNumber": "1p",
             "scryfallId": "8613f27f-fc9e-4efc-93f9-3dc644e6b692"
+          }
+        ]
+      }
+    },
+    "traumatic critique": {
+      "name": "Traumatic Critique",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 2,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": false,
+            "collectorNumber": "239",
+            "scryfallId": "2a812fa7-4599-4e25-97db-20ffc6bc0b26"
+          }
+        ]
+      }
+    },
+    "flow state": {
+      "name": "Flow State",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 4,
+            "set": "sos",
+            "setName": "Secrets of Strixhaven",
+            "isFoil": false,
+            "collectorNumber": "49",
+            "scryfallId": "47d6093b-b1b6-4956-8bfd-02cce899f832"
           }
         ]
       }
@@ -233335,6 +233590,51 @@
         ]
       }
     },
+    "theorist's proxy": {
+      "name": "Theorist's Proxy",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 2,
+            "set": "pfra",
+            "setName": "Reality Fracture Promos",
+            "isFoil": false,
+            "collectorNumber": "44p",
+            "scryfallId": "bc21bbc1-8d05-4b0f-9bce-dcce4302400d"
+          }
+        ]
+      }
+    },
+    "vraska, soul of stone": {
+      "name": "Vraska, Soul of Stone",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "fra",
+            "setName": "Reality Fracture",
+            "isFoil": false,
+            "collectorNumber": "277",
+            "scryfallId": "f3869752-eade-4e7a-8dd1-68cafb9e10be"
+          }
+        ]
+      }
+    },
+    "lyra, archangel of dawn": {
+      "name": "Lyra, Archangel of Dawn",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "pfra",
+            "setName": "Reality Fracture Promos",
+            "isFoil": false,
+            "collectorNumber": "201p",
+            "scryfallId": "9fbdad8b-7fac-4d1e-876a-9e91ce114705"
+          }
+        ]
+      }
+    },
     "cruel calculations": {
       "name": "Cruel Calculations",
       "owners": {
@@ -233385,102 +233685,32 @@
         ]
       }
     },
-    "eye of jace": {
-      "name": "Eye of Jace",
+    "null summoner": {
+      "name": "Null Summoner",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 2,
+            "set": "fra",
+            "setName": "Reality Fracture",
+            "isFoil": false,
+            "collectorNumber": "142",
+            "scryfallId": "3afdc75a-1bf5-4f2f-84eb-d82f77a095cd"
+          }
+        ]
+      }
+    },
+    "way of the mentor": {
+      "name": "Way of the Mentor",
       "owners": {
         "Licha": [
           {
             "qty": 1,
             "set": "fra",
             "setName": "Reality Fracture",
-            "isFoil": false,
-            "collectorNumber": "170",
-            "scryfallId": "0edba64a-39cf-4a8d-ba20-4f7da10b6c3d"
-          }
-        ]
-      }
-    },
-    "shivan reef": {
-      "name": "Shivan Reef",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 4,
-            "set": "soc",
-            "setName": "Secrets of Strixhaven Commander",
-            "isFoil": false,
-            "collectorNumber": "404",
-            "scryfallId": "e13d0982-2542-4770-8e93-637478a0f84a"
-          }
-        ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "9ed",
-            "setName": "Ninth Edition",
-            "isFoil": false,
-            "collectorNumber": "324",
-            "scryfallId": "eea38777-e67d-40a5-9301-d4e6d3819899"
-          }
-        ]
-      }
-    },
-    "flow state": {
-      "name": "Flow State",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 4,
-            "set": "sos",
-            "setName": "Secrets of Strixhaven",
-            "isFoil": false,
-            "collectorNumber": "49",
-            "scryfallId": "47d6093b-b1b6-4956-8bfd-02cce899f832"
-          }
-        ]
-      }
-    },
-    "basri ket": {
-      "name": "Basri Ket",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 1,
-            "set": "m21",
-            "setName": "Core Set 2021",
             "isFoil": true,
-            "collectorNumber": "286",
-            "scryfallId": "ca854101-5a9b-455d-bf47-ad8f3d57afa7"
-          }
-        ]
-      }
-    },
-    "sandstorm salvager": {
-      "name": "Sandstorm Salvager",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 1,
-            "set": "pbig",
-            "setName": "The Big Score Promos",
-            "isFoil": true,
-            "collectorNumber": "19p",
-            "scryfallId": "20619a08-1d10-4e55-a174-20d6b8097538"
-          }
-        ]
-      }
-    },
-    "bristlebane battler": {
-      "name": "Bristlebane Battler",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 1,
-            "set": "pecl",
-            "setName": "Lorwyn Eclipsed Promos",
-            "isFoil": true,
-            "collectorNumber": "168p",
-            "scryfallId": "bee6b7ba-bc2d-4d73-846a-f6b315a03f9d"
+            "collectorNumber": "208",
+            "scryfallId": "1a59d5b1-12d6-486b-bd29-ca371359addd"
           }
         ]
       }
@@ -233510,6 +233740,21 @@
         ]
       }
     },
+    "eye of jace": {
+      "name": "Eye of Jace",
+      "owners": {
+        "Licha": [
+          {
+            "qty": 1,
+            "set": "fra",
+            "setName": "Reality Fracture",
+            "isFoil": false,
+            "collectorNumber": "170",
+            "scryfallId": "0edba64a-39cf-4a8d-ba20-4f7da10b6c3d"
+          }
+        ]
+      }
+    },
     "lich's relic": {
       "name": "Lich's Relic",
       "owners": {
@@ -233521,106 +233766,6 @@
             "isFoil": true,
             "collectorNumber": "57",
             "scryfallId": "b105511d-5022-4a84-b6ce-4bb433e93a62"
-          }
-        ]
-      }
-    },
-    "selfless savior": {
-      "name": "Selfless Savior",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 3,
-            "set": "m21",
-            "setName": "Core Set 2021",
-            "isFoil": false,
-            "collectorNumber": "36",
-            "scryfallId": "6911759c-7177-402c-a95a-f9f46efaf521"
-          }
-        ]
-      }
-    },
-    "lyra dawnbringer": {
-      "name": "Lyra Dawnbringer",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 2,
-            "set": "fdn",
-            "setName": "Foundations",
-            "isFoil": false,
-            "collectorNumber": "738",
-            "scryfallId": "f9fa30b6-3a33-46fd-8b32-ac1cfa41500d"
-          }
-        ]
-      }
-    },
-    "prosperous innkeeper": {
-      "name": "Prosperous Innkeeper",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 2,
-            "set": "afr",
-            "setName": "Adventures in the Forgotten Realms",
-            "isFoil": false,
-            "collectorNumber": "402",
-            "scryfallId": "ea414698-5f87-461b-b1b2-b317b929280f"
-          }
-        ]
-      }
-    },
-    "gleeful demolition": {
-      "name": "Gleeful Demolition",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 2,
-            "set": "one",
-            "setName": "Phyrexia: All Will Be One",
-            "isFoil": false,
-            "collectorNumber": "134",
-            "scryfallId": "a3e4efa6-5783-4a51-99c6-116d1a8f01cf"
-          }
-        ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "one",
-            "setName": "Phyrexia: All Will Be One",
-            "isFoil": true,
-            "collectorNumber": "134",
-            "scryfallId": "a3e4efa6-5783-4a51-99c6-116d1a8f01cf"
-          }
-        ]
-      }
-    },
-    "theorist's proxy": {
-      "name": "Theorist's Proxy",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 2,
-            "set": "pfra",
-            "setName": "Reality Fracture Promos",
-            "isFoil": false,
-            "collectorNumber": "44p",
-            "scryfallId": "bc21bbc1-8d05-4b0f-9bce-dcce4302400d"
-          }
-        ]
-      }
-    },
-    "null summoner": {
-      "name": "Null Summoner",
-      "owners": {
-        "Licha": [
-          {
-            "qty": 2,
-            "set": "fra",
-            "setName": "Reality Fracture",
-            "isFoil": false,
-            "collectorNumber": "142",
-            "scryfallId": "3afdc75a-1bf5-4f2f-84eb-d82f77a095cd"
           }
         ]
       }
@@ -236519,16 +236664,6 @@
             "scryfallId": "dd3e42ee-ab13-460b-90fd-86e677abce4f"
           }
         ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "cmr",
-            "setName": "Commander Legends",
-            "isFoil": false,
-            "collectorNumber": "473",
-            "scryfallId": "dd3e42ee-ab13-460b-90fd-86e677abce4f"
-          }
-        ],
         "Bruno (Sta Fe)": [
           {
             "qty": 1,
@@ -239072,21 +239207,6 @@
             "isFoil": false,
             "collectorNumber": "17",
             "scryfallId": "88cc6328-a035-4f74-b786-390e5c7c324c"
-          }
-        ]
-      }
-    },
-    "aang's iceberg": {
-      "name": "Aang's Iceberg",
-      "owners": {
-        "Lucho": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "5",
-            "scryfallId": "720fbd87-b1c1-4b3b-97a1-46b943b115e3"
           }
         ]
       }
@@ -241982,21 +242102,6 @@
         ]
       }
     },
-    "arcane lighthouse": {
-      "name": "Arcane Lighthouse",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "c14",
-            "setName": "Commander 2014",
-            "isFoil": false,
-            "collectorNumber": "59",
-            "scryfallId": "977e3112-b141-44c0-9e8d-d7a0b93092b9"
-          }
-        ]
-      }
-    },
     "gisela, blade of goldnight": {
       "name": "Gisela, Blade of Goldnight",
       "owners": {
@@ -242256,21 +242361,6 @@
             "isFoil": false,
             "collectorNumber": "131",
             "scryfallId": "e70c645d-d170-4a91-a6bb-0175ec900e93"
-          }
-        ]
-      }
-    },
-    "aurelia, the warleader": {
-      "name": "Aurelia, the Warleader",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "gtc",
-            "setName": "Gatecrash",
-            "isFoil": false,
-            "collectorNumber": "143",
-            "scryfallId": "4ec18e35-05e4-4bfc-b32b-c3e71c95a71d"
           }
         ]
       }
@@ -242701,21 +242791,6 @@
             "isFoil": false,
             "collectorNumber": "98",
             "scryfallId": "c310df89-d894-40ab-ae34-7d0bfd19a1af"
-          }
-        ]
-      }
-    },
-    "concealed courtyard": {
-      "name": "Concealed Courtyard",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 2,
-            "set": "kld",
-            "setName": "Kaladesh",
-            "isFoil": false,
-            "collectorNumber": "245",
-            "scryfallId": "c8769e97-aee8-4466-a9d7-0f4245ae4a97"
           }
         ]
       }
@@ -244270,21 +244345,6 @@
         ]
       }
     },
-    "patron wizard": {
-      "name": "Patron Wizard",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "plst",
-            "setName": "The List",
-            "isFoil": false,
-            "collectorNumber": "ODY-89",
-            "scryfallId": "8d7dca82-d981-41b4-ac14-a85e6a6b8433"
-          }
-        ]
-      }
-    },
     "field surgeon": {
       "name": "Field Surgeon",
       "owners": {
@@ -244401,6 +244461,21 @@
             "isFoil": false,
             "collectorNumber": "118",
             "scryfallId": "086fc7fb-efcf-4676-8455-39b63edaec6a"
+          }
+        ]
+      }
+    },
+    "youthful valkyrie": {
+      "name": "Youthful Valkyrie",
+      "owners": {
+        "Rodrigo Deganutti": [
+          {
+            "qty": 1,
+            "set": "fdn",
+            "setName": "Foundations",
+            "isFoil": false,
+            "collectorNumber": "149",
+            "scryfallId": "9d795f79-c3a5-4ea1-a5cf-1ce73d6837b6"
           }
         ]
       }
@@ -247526,21 +247601,6 @@
         ]
       }
     },
-    "eldrazi repurposer": {
-      "name": "Eldrazi Repurposer",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 2,
-            "set": "mh3",
-            "setName": "Modern Horizons 3",
-            "isFoil": false,
-            "collectorNumber": "150",
-            "scryfallId": "37f79ba7-7b65-4387-b498-f770816ce8dd"
-          }
-        ]
-      }
-    },
     "fanged flames": {
       "name": "Fanged Flames",
       "owners": {
@@ -247567,21 +247627,6 @@
             "isFoil": false,
             "collectorNumber": "183",
             "scryfallId": "4663e9e3-1989-4ddb-9508-9cc055d2ebe9"
-          }
-        ]
-      }
-    },
-    "malevolent rumble": {
-      "name": "Malevolent Rumble",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "mh3",
-            "setName": "Modern Horizons 3",
-            "isFoil": false,
-            "collectorNumber": "161",
-            "scryfallId": "a178cfe8-f9fa-4255-88d0-54a0bed079f5"
           }
         ]
       }
@@ -248246,21 +248291,6 @@
         ]
       }
     },
-    "saproling": {
-      "name": "Saproling",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tclb",
-            "setName": "Battle for Baldur's Gate Tokens",
-            "isFoil": false,
-            "collectorNumber": "14",
-            "scryfallId": "f7cbc9fc-42d2-4d1a-b6c0-29a35cfd1588"
-          }
-        ]
-      }
-    },
     "court street denizen": {
       "name": "Court Street Denizen",
       "owners": {
@@ -248826,6 +248856,21 @@
             "isFoil": false,
             "collectorNumber": "69",
             "scryfallId": "0a11ee0d-ff8d-4648-8b4e-29440c135c30"
+          }
+        ]
+      }
+    },
+    "concealed courtyard": {
+      "name": "Concealed Courtyard",
+      "owners": {
+        "Rodrigo Deganutti": [
+          {
+            "qty": 1,
+            "set": "kld",
+            "setName": "Kaladesh",
+            "isFoil": false,
+            "collectorNumber": "245",
+            "scryfallId": "c8769e97-aee8-4466-a9d7-0f4245ae4a97"
           }
         ]
       }
@@ -250150,21 +250195,6 @@
         ]
       }
     },
-    "agent of the iron throne": {
-      "name": "Agent of the Iron Throne",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "clb",
-            "setName": "Commander Legends: Battle for Baldur's Gate",
-            "isFoil": false,
-            "collectorNumber": "107",
-            "scryfallId": "5a5984d3-1e76-4d97-9373-b59cfa9c38ae"
-          }
-        ]
-      }
-    },
     "cadira, caller of the small": {
       "name": "Cadira, Caller of the Small",
       "owners": {
@@ -250501,21 +250531,6 @@
             "isFoil": false,
             "collectorNumber": "15",
             "scryfallId": "9995e0e6-7c9c-4fef-8fd2-8fb1622e6ec8"
-          }
-        ]
-      }
-    },
-    "omo, queen of vesuva": {
-      "name": "Omo, Queen of Vesuva",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "m3c",
-            "setName": "Modern Horizons 3 Commander",
-            "isFoil": false,
-            "collectorNumber": "2",
-            "scryfallId": "e5d1c814-4c22-4917-95ae-dffaf491db32"
           }
         ]
       }
@@ -278649,6 +278664,21 @@
             "isFoil": false,
             "collectorNumber": "162",
             "scryfallId": "8b118200-55e0-4d06-9e7e-ecde2814d24e"
+          }
+        ]
+      }
+    },
+    "ghalta, primal hunger": {
+      "name": "Ghalta, Primal Hunger",
+      "owners": {
+        "Manuel Venturini (Sta Fe)": [
+          {
+            "qty": 1,
+            "set": "rix",
+            "setName": "Rivals of Ixalan",
+            "isFoil": false,
+            "collectorNumber": "130",
+            "scryfallId": "0104b5b3-9376-4ad7-9a77-3e564e9c42e6"
           }
         ]
       }

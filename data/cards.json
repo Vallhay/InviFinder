@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T13:53:20.016Z",
+  "lastUpdated": "2027-01-01T14:29:43.331Z",
   "owners": [
     {
       "name": "Fausto",
@@ -39,7 +39,7 @@
     {
       "name": "Rodrigo Deganutti",
       "hasPhone": true,
-      "cardCount": 1731
+      "cardCount": 1720
     },
     {
       "name": "Guille A.",
@@ -52944,16 +52944,6 @@
             "isFoil": false,
             "collectorNumber": "104",
             "scryfallId": "67bcf3fd-fca0-4cdb-b625-bac5fadd00e3"
-          }
-        ],
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "eld",
-            "setName": "Throne of Eldraine",
-            "isFoil": false,
-            "collectorNumber": "59",
-            "scryfallId": "c3669391-8f64-4904-b432-0f0582f30449"
           }
         ],
         "Manuel Venturini (Sta Fe)": [
@@ -249045,21 +249035,6 @@
         ]
       }
     },
-    "god-pharaoh's statue": {
-      "name": "God-Pharaoh's Statue",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "war",
-            "setName": "War of the Spark",
-            "isFoil": false,
-            "collectorNumber": "238",
-            "scryfallId": "7dce06ba-c1e1-45ec-82a7-fc10b0fa8870"
-          }
-        ]
-      }
-    },
     "living twister": {
       "name": "Living Twister",
       "owners": {
@@ -251936,181 +251911,6 @@
             "isFoil": false,
             "collectorNumber": "141",
             "scryfallId": "f5e92cdd-75df-499e-94f7-22287f1000b3"
-          }
-        ]
-      }
-    },
-    "airbending lesson": {
-      "name": "Airbending Lesson",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "8",
-            "scryfallId": "e2bcd0a6-e94d-4a21-a334-a57459c1b8cc"
-          }
-        ]
-      }
-    },
-    "earth village ruffians": {
-      "name": "Earth Village Ruffians",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "219",
-            "scryfallId": "56d4e0b7-232f-4953-84a3-e6f17781aa45"
-          }
-        ]
-      }
-    },
-    "giant koi": {
-      "name": "Giant Koi",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "53",
-            "scryfallId": "3938ec1f-979c-48e5-bb13-bebace006a8f"
-          }
-        ]
-      }
-    },
-    "pillar launch": {
-      "name": "Pillar Launch",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "189",
-            "scryfallId": "f177e9cc-0c41-417d-9215-5ff23a1a0657"
-          }
-        ],
-        "Nicolas Deraco": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "189",
-            "scryfallId": "f177e9cc-0c41-417d-9215-5ff23a1a0657"
-          }
-        ]
-      }
-    },
-    "dai li agents": {
-      "name": "Dai Li Agents",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "214",
-            "scryfallId": "9ddb8715-341b-400a-b6eb-f3f90518157c"
-          }
-        ],
-        "Nicolas Deraco": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "214",
-            "scryfallId": "9ddb8715-341b-400a-b6eb-f3f90518157c"
-          }
-        ]
-      }
-    },
-    "invasion submersible": {
-      "name": "Invasion Submersible",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "57",
-            "scryfallId": "af5299f5-1633-4c07-ade5-fd47e29ea4aa"
-          }
-        ],
-        "Nicolas Deraco": [
-          {
-            "qty": 2,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "57",
-            "scryfallId": "af5299f5-1633-4c07-ade5-fd47e29ea4aa"
-          }
-        ]
-      }
-    },
-    "fire nation cadets": {
-      "name": "Fire Nation Cadets",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "134",
-            "scryfallId": "1a3a862c-9c9a-41cd-94d1-2d0cff22a6cd"
-          }
-        ]
-      }
-    },
-    "platypus-bear": {
-      "name": "Platypus-Bear",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "236",
-            "scryfallId": "7ebf742a-3995-4b22-9dc7-b05f57889683"
-          }
-        ],
-        "Nicolas Deraco": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "236",
-            "scryfallId": "7ebf742a-3995-4b22-9dc7-b05f57889683"
-          }
-        ]
-      }
-    },
-    "swampsnare trap": {
-      "name": "Swampsnare Trap",
-      "owners": {
-        "Rodrigo Deganutti": [
-          {
-            "qty": 1,
-            "set": "tla",
-            "setName": "Avatar: The Last Airbender",
-            "isFoil": false,
-            "collectorNumber": "120",
-            "scryfallId": "6348b6bf-08a7-45f0-8b2d-2827ab89f21c"
           }
         ]
       }
@@ -271448,6 +271248,21 @@
         ]
       }
     },
+    "dai li agents": {
+      "name": "Dai Li Agents",
+      "owners": {
+        "Nicolas Deraco": [
+          {
+            "qty": 1,
+            "set": "tla",
+            "setName": "Avatar: The Last Airbender",
+            "isFoil": false,
+            "collectorNumber": "214",
+            "scryfallId": "9ddb8715-341b-400a-b6eb-f3f90518157c"
+          }
+        ]
+      }
+    },
     "deadly precision": {
       "name": "Deadly Precision",
       "owners": {
@@ -271911,6 +271726,21 @@
         ]
       }
     },
+    "invasion submersible": {
+      "name": "Invasion Submersible",
+      "owners": {
+        "Nicolas Deraco": [
+          {
+            "qty": 2,
+            "set": "tla",
+            "setName": "Avatar: The Last Airbender",
+            "isFoil": false,
+            "collectorNumber": "57",
+            "scryfallId": "af5299f5-1633-4c07-ade5-fd47e29ea4aa"
+          }
+        ]
+      }
+    },
     "kiora of salt and sand": {
       "name": "Kiora of Salt and Sand",
       "owners": {
@@ -272057,6 +271887,36 @@
             "isFoil": false,
             "collectorNumber": "31",
             "scryfallId": "f936d64a-0db4-49c1-8a57-6d99e012a555"
+          }
+        ]
+      }
+    },
+    "pillar launch": {
+      "name": "Pillar Launch",
+      "owners": {
+        "Nicolas Deraco": [
+          {
+            "qty": 1,
+            "set": "tla",
+            "setName": "Avatar: The Last Airbender",
+            "isFoil": false,
+            "collectorNumber": "189",
+            "scryfallId": "f177e9cc-0c41-417d-9215-5ff23a1a0657"
+          }
+        ]
+      }
+    },
+    "platypus-bear": {
+      "name": "Platypus-Bear",
+      "owners": {
+        "Nicolas Deraco": [
+          {
+            "qty": 1,
+            "set": "tla",
+            "setName": "Avatar: The Last Airbender",
+            "isFoil": false,
+            "collectorNumber": "236",
+            "scryfallId": "7ebf742a-3995-4b22-9dc7-b05f57889683"
           }
         ]
       }
